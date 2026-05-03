@@ -106,14 +106,6 @@ ready to test.
 
 ## Building
 
-See `CLAUDE.md` for full environment details.  Short version — rebuild on
-octamus1 (CentOS 7) after applying source changes:
-
-```tcsh
-ssh octamus1 'sh /programs/ccp4-8.0-src/builddir/refmac5.8/restore_ccp4src.sh'
-cp /programs/ccp4-8.0-src/builddir/refmac5.8/refmac5 /programs/ccp4-8.0/bin/refmac5-newhess
-```
-
-The installed binary (`/programs/ccp4-8.0/bin/refmac5-newhess`) works after
-sourcing `/programs/ccp4-8.0/bin/ccp4.setup-csh`.  RPATH is embedded so no
-`LD_LIBRARY_PATH` override is needed.
+Apply the changes from this repo to the Refmac5 source tree and rebuild normally
+with the standard CCP4 build system.  The two files that need to be replaced are
+`fast_hessian_tabulation.f` and `subag_scale_hessian.f`.
