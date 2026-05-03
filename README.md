@@ -105,6 +105,30 @@ current behaviour.  To recover an equivalent X-ray contribution when using the
 modified binary, `weight matrix 6–10` gives approximately the same actual weight as
 `weight matrix 2` with the current binary.
 
+## Possible connection to hydrogen refinement instability
+
+We offer the following as speculation, but believe it is worth raising.
+
+The shift amplification described above is not purely an occupancy effect.  The
+Newton-Raphson shift scales as 1/(occ × f), where f is the atomic scattering
+factor.  At low resolution f ≈ Z (the atomic number), so the amplification is
+proportional to 1/(occ × Z).  This means that even at full occupancy, hydrogen
+atoms (Z = 1) receive approximately 6–8× larger coordinate and B-factor shifts
+than carbon, nitrogen, or oxygen atoms for exactly the same reason: the Hessian
+accumulates f² (through the PP_D_INT or equivalent integral over reciprocal
+space) while the gradient accumulates only f¹.  This 1/Z factor is present in
+any program that uses the same style of normal-matrix accumulation, and it is
+independent of the occupancy issue discussed above.
+
+We therefore conjecture that the long-standing difficulty with hydrogen atom
+refinement in crystallographic software generally — not only in Refmac5 — may
+have the same root cause.  In multi-conformer structures the two factors
+compound: hydrogen atoms at occ = 1/k receive shifts amplified by k/Z relative
+to a fully-occupied heavy atom.  Whether this is the dominant source of
+instability, or whether improved preconditioning or per-element shift scaling
+could mitigate it, we leave as an open question for those with deeper knowledge
+of the implementations.
+
 ## Source files
 
 The modified versions of the two source files are in this repository.  A diff
