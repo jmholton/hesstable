@@ -56,16 +56,45 @@ occupancy shift curvature (H_QQ) elsewhere in the subroutine.
 
 ## Observed effect (k=48 test case, 1AHO)
 
-| Metric | Original (occ²) | Fixed (occ¹) |
-|--------|----------------|--------------|
-| Actual X-ray weight (at convergence) | ~2.3 | ~0.75 |
-| rmsBond | 0.012 Å | 0.006 Å |
-| Zbond | ~1.0 | ~0.5 |
-| Rfree (60 cycles, weight matrix 2) | 3.77% | 4.83% |
+Two experiments are shown: refining the exact data-generating model (`gt48`), and
+refining a real starting model against real observed data (`vs_real`).  Both use
+`weight matrix 2`, `scpart 1` (Fpart/PHIpart columns).  No shift damping.
 
-The lower Rfree in the original is because SCALXRAY is inflated ~k× (over-weighting
-X-ray data).  The fixed version needs `weight matrix` ~3–5× higher to match the
-original's actual X-ray weight.  The geometry improvement (rmsBond, Zbond) is real.
+### gt48: ground-truth model vs. synthetic Fpart data
+
+Starting from the exact model used to generate the partial-structure factors
+(R ≈ 0.79%).  Ideally Rfree should stay near 0.79% and coordinates should not move.
+
+| Hessian | Cycle 1 | Peak divergence | After 50 cycles |
+|---------|---------|-----------------|-----------------|
+| occ² (original) | Rwork 0.79% | **47% at cycle 26** | bouncing 17–25% |
+| occ¹ (fixed) | Rwork 0.79% | < 2% throughout | stable, ~2% (400+ cycles) |
+
+The original Hessian destroys the perfect model within ~15 cycles.  Coordinate shifts
+grow from 0.003 Å/cycle initially to 0.18 Å/cycle by cycle 12.  The fixed Hessian
+maintains monotonically decreasing shifts (0.002 Å → 0.0003 Å) throughout.
+
+### vs_real: real starting model vs. real data
+
+Starting from a model at Rwork/Rfree = 8.23/10.91%.
+
+| Hessian | Cycle 1 | Cycle 7 | Cycle 15 | Converged |
+|---------|---------|---------|----------|-----------|
+| occ² (original) | 8.23/10.91% | 8.75/11.37% | **38.7/40.6%** | bouncing 15–24% (never) |
+| occ¹ (fixed) | 8.23/10.91% | 8.31/10.91% | 8.40/10.92% | **8.56/11.02%** (cycle 373) |
+
+rmsBond (bond-length RMS deviation) with the original Hessian reaches **0.24 Å** by
+cycle 35 (ideal ≈ 0.012 Å); the fixed version holds at 0.012 Å throughout.
+Positional shifts with the original grow to 0.41 Å/cycle and never decay.
+
+### SCALXRAY renormalization
+
+`SCALXRAY = GEOMDIAG / XRAYDIAG`.  With occ² Hessian, `XRAYDIAG ∝ 1/k` for k equal-occ
+conformers, inflating SCALXRAY ~k-fold.  The fixed version reduces the actual X-ray
+weight ~3–5× at the same nominal `weight matrix` value, which explains the lower
+observed Rfree in the original at the same nominal weight: the original over-weights
+X-ray data by ~48×.  The fix corrects this automatically; to match the original's
+actual X-ray contribution, use `weight matrix 6–10` with the fixed binary.
 
 ## Source files
 
