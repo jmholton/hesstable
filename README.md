@@ -1,52 +1,60 @@
-# hesstable — Refmac5 Hessian fix for multi-conformer structures
+# hesstable — Proposed Hessian modification for multi-conformer refinement in Refmac5
 
-## Problem
+We are writing to share an observation about Refmac5 behaviour when refining
+structures with many alternate conformers at low occupancy, and to propose a
+small modification that we have found helpful.  We greatly appreciate the work
+that goes into Refmac5 and hope this is useful.
+
+## Observation
 
 When refining a structure with k alternate conformers each at occupancy occ = 1/k,
-Refmac5's Newton-Raphson shifts are amplified by a factor of ~k for every atom.
-For k = 48 conformers (occ ≈ 0.021) this means shifts are ~48× too large,
-causing bond collapse, sp² plane buckling, and refinement divergence.
+Newton-Raphson coordinate and B-factor shifts grow in proportion to 1/occ.  For
+k = 48 conformers (occ ≈ 0.021) this means shifts are approximately 48× larger
+than expected, leading to refinement instability.
 
-**Root cause**: The X-ray Hessian diagonal (curvature) scales as occ², while the
-gradient scales as occ¹, so the shift = grad/curv ∝ 1/occ.  The occ² scaling is
-an artefact of the finite-difference approximation used in the normal-matrix
-accumulation; the physically correct curvature scales as occ¹.
+**The likely cause**: the X-ray Hessian diagonal (curvature) scales as occ², while
+the gradient scales as occ¹, so the shift = grad/curv ∝ 1/occ.  We believe the
+occ² scaling arises from the finite-difference approximation used in normal-matrix
+accumulation; the physically correct curvature for a partially-occupied atom should
+scale as occ¹.
 
-A secondary effect: SCALXRAY = GEOMDIAG / XRAYDIAG.  With occ² Hessian, XRAYDIAG
-∝ 1/k, inflating SCALXRAY by ~k and over-weighting X-ray data relative to
-geometry restraints.
+A secondary consequence: SCALXRAY = GEOMDIAG / XRAYDIAG.  With an occ² Hessian,
+XRAYDIAG ∝ 1/k for k equal-occ conformers, inflating SCALXRAY ~k-fold and
+over-weighting X-ray data relative to geometry restraints.
 
-## Fix
+## Proposed modification
 
-Change the Hessian diagonal from occ² to occ¹ in two code paths:
+We found that changing the Hessian diagonal from occ² to occ¹ in two code paths
+resolves the instability.  The changes are minimal and do not affect any other
+part of the normal-matrix calculation.
 
 ### `fast_hessian_tabulation.f` (lines 722, 724)
 
 Used when the fast tabulation approximation is active.
 
 ```fortran
-! Before:
+! Current:
 H_XX  = OCCUP_mod(ATOM_IND,im)**2 * PP_D_INT * VOLUME4
 H_UU(1) = OCCUP_mod(ATOM_IND,im)**2 * BB_D_INT * VOLUME4 * pisq8**2.
 
-! After:
+! Proposed:
 H_XX  = OCCUP_mod(ATOM_IND,im) * PP_D_INT * VOLUME4
 H_UU(1) = OCCUP_mod(ATOM_IND,im) * BB_D_INT * VOLUME4 * pisq8**2.
 ```
 
-The anisotropic U branches (lines ~726–730) are changed analogously.
-Lines for H_UQ (occ¹) and H_QQ (occ⁰) are correct as-is and are not changed.
+The anisotropic U branches (lines ~726–730) are modified analogously.
+Lines for H_UQ (occ¹) and H_QQ (occ⁰) appear correct as-is and are not changed.
 
 ### `subag_scale_hessian.f` (lines 2632–2633)
 
 Used when fast tabulation is not active (HDIAG_R path).
 
 ```fortran
-! Before:
+! Current:
 HXX1 = OCCUP2*HXX1*CC2
 HUU1 = OCCUP2*HUU1*CC4
 
-! After:
+! Proposed:
 HXX1 = OCCUP(IA)*HXX1*CC2
 HUU1 = OCCUP(IA)*HUU1*CC4
 ```
@@ -54,25 +62,26 @@ HUU1 = OCCUP(IA)*HUU1*CC4
 `OCCUP2 = OCCUP(IA)*OCCUP(IA)` is retained because it is still used for the
 occupancy shift curvature (H_QQ) elsewhere in the subroutine.
 
-## Observed effect (k=48 test case, 1AHO)
+## Results (k=48 test case, 1AHO)
 
-Two experiments are shown: refining the exact data-generating model (`gt48`), and
+We tested two scenarios: refining the exact data-generating model (`gt48`), and
 refining a real starting model against real observed data (`vs_real`).  Both use
-`weight matrix 2`, `scpart 1` (Fpart/PHIpart columns).  No shift damping.
+`weight matrix 2`, `scpart 1` (Fpart/PHIpart columns), no shift damping.
 
 ### gt48: ground-truth model vs. synthetic Fpart data
 
 Starting from the exact model used to generate the partial-structure factors
-(R ≈ 0.79%).  Ideally Rfree should stay near 0.79% and coordinates should not move.
+(R ≈ 0.79%).  Ideally R should remain near 0.79% and coordinates should not move.
 
-| Hessian | Cycle 1 | Peak divergence | After 50 cycles |
-|---------|---------|-----------------|-----------------|
-| occ² (original) | Rwork 0.79% | **47% at cycle 26** | bouncing 17–25% |
-| occ¹ (fixed) | Rwork 0.79% | < 2% throughout | stable, ~2% (400+ cycles) |
+| Hessian | Cycle 1 | Peak | After 50 cycles |
+|---------|---------|------|-----------------|
+| occ² (current) | Rwork 0.79% | **47% at cycle 26** | bouncing 17–25% |
+| occ¹ (proposed) | Rwork 0.79% | < 2% throughout | stable, ~2% (400+ cycles) |
 
-The original Hessian destroys the perfect model within ~15 cycles.  Coordinate shifts
-grow from 0.003 Å/cycle initially to 0.18 Å/cycle by cycle 12.  The fixed Hessian
-maintains monotonically decreasing shifts (0.002 Å → 0.0003 Å) throughout.
+With the current Hessian, the perfect starting model deteriorates within ~15 cycles.
+Coordinate shifts grow from 0.003 Å/cycle to 0.18 Å/cycle by cycle 12.  With the
+proposed modification, shifts decrease monotonically (0.002 Å → 0.0003 Å) as
+expected for a well-behaved refinement.
 
 ### vs_real: real starting model vs. real data
 
@@ -80,32 +89,29 @@ Starting from a model at Rwork/Rfree = 8.23/10.91%.
 
 | Hessian | Cycle 1 | Cycle 7 | Cycle 15 | Converged |
 |---------|---------|---------|----------|-----------|
-| occ² (original) | 8.23/10.91% | 8.75/11.37% | **38.7/40.6%** | bouncing 15–24% (never) |
-| occ¹ (fixed) | 8.23/10.91% | 8.31/10.91% | 8.40/10.92% | **8.56/11.02%** (cycle 373) |
+| occ² (current) | 8.23/10.91% | 8.75/11.37% | **38.7/40.6%** | bouncing 15–24% (never) |
+| occ¹ (proposed) | 8.23/10.91% | 8.31/10.91% | 8.40/10.92% | **8.56/11.02%** (cycle 373) |
 
-rmsBond (bond-length RMS deviation) with the original Hessian reaches **0.24 Å** by
-cycle 35 (ideal ≈ 0.012 Å); the fixed version holds at 0.012 Å throughout.
-Positional shifts with the original grow to 0.41 Å/cycle and never decay.
+With the current Hessian, bond-length RMS deviation (rmsBond) reaches **0.24 Å** by
+cycle 35 (ideal ≈ 0.012 Å); with the proposed modification it holds at 0.012 Å
+throughout.  Positional shifts with the current Hessian grow to 0.41 Å/cycle and
+never decay.
 
-### SCALXRAY renormalization
+### SCALXRAY
 
-`SCALXRAY = GEOMDIAG / XRAYDIAG`.  With occ² Hessian, `XRAYDIAG ∝ 1/k` for k equal-occ
-conformers, inflating SCALXRAY ~k-fold.  The fixed version reduces the actual X-ray
-weight ~3–5× at the same nominal `weight matrix` value, which explains the lower
-observed Rfree in the original at the same nominal weight: the original over-weights
-X-ray data by ~48×.  The fix corrects this automatically; to match the original's
-actual X-ray contribution, use `weight matrix 6–10` with the fixed binary.
+With the proposed occ¹ Hessian, XRAYDIAG increases ~k-fold, so the actual X-ray
+weight at a given nominal `weight matrix` value decreases ~k-fold compared to the
+current behaviour.  To recover an equivalent X-ray contribution when using the
+modified binary, `weight matrix 6–10` gives approximately the same actual weight as
+`weight matrix 2` with the current binary.
 
 ## Source files
 
-Refmac5 source tree: `/programs/ccp4-8.0-src/checkout/refmac5.8/`
-
-The files in this repo are the **fixed** versions.  The source tree has been
-reverted to the originals for stability; apply the diff from this repo when
-ready to test.
+The modified versions of the two source files are in this repository.  A diff
+against the current Refmac5 source illustrates the changes concisely.
 
 ## Building
 
-Apply the changes from this repo to the Refmac5 source tree and rebuild normally
-with the standard CCP4 build system.  The two files that need to be replaced are
+Apply the changes from this repo to the Refmac5 source tree and rebuild with the
+standard CCP4 build system.  The two files to replace are
 `fast_hessian_tabulation.f` and `subag_scale_hessian.f`.
