@@ -134,6 +134,13 @@ of the implementations.
 The modified versions of the two source files are in this repository.  A diff
 against the current Refmac5 source illustrates the changes concisely.
 
+## Example
+
+The `example/` directory contains the input PDB and MTZ files used to generate
+the divergence statistics reported above, along with two short driver scripts
+(`run_gt48.sh`, `run_vs_real.sh`) that reproduce the gt48 and vs_real cases.
+See `example/README.md` for details.
+
 ## Building
 
 Apply the changes from this repo to the Refmac5 source tree and rebuild with the
