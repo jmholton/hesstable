@@ -1,0 +1,2005 @@
+<html>
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<html> <!-- CCP4 HTML LOGFILE -->
+<hr>
+<!--SUMMARY_END--></FONT></B>
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<pre>
+ 
+ ###############################################################
+ ###############################################################
+ ###############################################################
+ ### CCP4 8.0.019: Refmac          version 5.8.0425 : 10/24/23##
+ ###############################################################
+ User: jamesh  Run date: 29/ 4/2026 Run time: 16:39:35 
+
+
+ Please reference: Collaborative Computational Project, Number 4. 2011.
+ "Overview of the CCP4 suite and current developments". Acta Cryst. D67, 235-242.
+ as well as any specific reference in the program write-up.
+
+<!--SUMMARY_END--></FONT></B>
+ $TEXT:Reference1: $$ Primary reference $$ 
+   "Overview of refinement procedures within REFMAC5: utilizing data from different sources"
+   O.Kovalevskiy, R.A.Nicholls, F.Long, G.N.Murshudov,(2018) 
+   Acta Crystallogr. D74, 492-505
+
+ $$
+ $SUMMARY :Reference1:  $$ Refmac: $$
+ :TEXT:Reference1: $$
+
+ $TEXT:Reference1: $$ Primary reference for EM $$ 
+   "Current approaches for the fitting and refinement of atomic models into cryo-EM maps using CCP-EM
+   R.A. Nicholls, M. Tykac, O.Kovalevskiy, G.N.Murshudov,(2018) 
+   Acta Crystallogr. D74, 215-227
+
+ $$
+ $SUMMARY :Reference2:  $$ Refmac: $$
+ :TEXT:Reference1: $$
+
+ $TEXT:Reference1: $$ Secondary reference $$ 
+   "REFMAC5 for the refinement of macromolecular crystal structures:"
+   G.N.Murshudov, P.Skubak, A.A.Lebedev, N.S.Pannu, R.A.Steiner, R.A.Nicholls, M.D.Winn, F.Long and A.A.Vagin,(2011) 
+   Acta Crystallogr. D67, 355-367
+
+ $$
+ $SUMMARY :Reference3:  $$ Refmac: $$
+ :TEXT:Reference1: $$
+
+ $TEXT:Reference2: $$ Secondary reference $$ 
+   "Refinement of Macromolecular Structures by the  Maximum-Likelihood Method:"
+   G.N. Murshudov, A.A.Vagin and E.J.Dodson,(1997)
+   Acta Crystallogr. D53, 240-255
+   EU  Validation contract: BIO2CT-92-0524
+
+ $$
+ $SUMMARY :Reference4:  $$ Refmac: $$
+ :TEXT:Reference2: $$
+
+  Data line--- LABIN FP=FP SIGFP=SIGFP FPART1=Fpart PHIP1=PHIpart FREE=FreeR_flag
+  Data line--- solvent no
+  Data line--- weight matrix 2
+  Data line--- scpart 1
+  Data line--- make hout Y
+  Data line--- make hydr Y
+  Data line--- DAMP 0.5 0.5 0.5
+  Data line--- NCYC 5
+  Data line--- END
+
+ OPENED INPUT MTZ FILE 
+ Logical Name: HKLIN   Filename: ../refme_real.mtz 
+
+
+    ****                     Input and Default parameters#                      ****
+
+
+Input coordinate file.  Logical name - XYZIN actual file name  - ../gt48.pdb
+Output coordinate file. Logical name - XYZOUT actual file name - refmacout.pdb
+Input reflection file.  Logical name - HKLIN actual file name  - ../refme_real.mtz
+Output reflection file. Logical name - HKLOUT actual file name - ./refmacout.mtz
+
+Cell from mtz :    45.900    40.700    30.100    90.000    90.000    90.000
+Space group from mtz: number -   19; name - P 21 21 21
+
+  Refinement type                        : Restrained
+
+    ****                           Makecif parameters                           ****
+
+Dictionary files for restraints : /programs/ccp4-8.0/lib/data/monomers/mon*cif
+Parameters for neW entry and VDW: /programs/ccp4-8.0/lib/data/monomers/ener_lib.cif
+    Apart from amino acids and DNA/RNA all monomers will be checked to see if atom names and connectivity is correct
+    Hydrogens in input coordinate file will be kept
+    hydrogens will be written to the output file
+    Links between monomers will be checked. Only those links present in the coordinate file will be used
+    Standard sugar links will be analysed and used
+    For new ligands "ideal restraint" values will be taken from the energetic libary ener_lib.cif
+    Symmetry related links will be analysed and used
+    Cis peptides will be found and used automatically
+
+
+  Residual                               : Rice Maximum Likelihood for Fs
+
+    ****                    Least-square scaling parameters                     ****
+
+Overall scale
+Overall B value
+Overall anisotropic B with tr(B) = 0.0
+
+
+    ****                 Map sharpening parameters and methods                  ****
+
+No map sharpening will be performed
+
+  Method of minimisation                 : Sparse Matrix
+  Experimental sigmas used for weighting
+  Number of Bins and width:    20       0.0537
+  Refinement of individual isotropic Bfactors
+  Refinement resln        :    30.4525  0.9647
+  Estimated number of reflections :      46233
+  Free R exclusion - flag equals:     0
+  Weighting by comparison of trace of matrix
+  Weighting parameters   :     2.0000
+  Refinement cycles       :          5
+  Scaling type                           :
+          Wilson scaling type with Guassians
+
+  Estimation of D/Sigma in resolution bins
+  using  free set of reflns with experimental sigmas
+  using  free set of reflns with experimental sigmas
+
+  Number of external partial structures   1
+ Partial structures flagged 1 scaled independently from FC
+  Scaling and SigmaA resln:    30.4525  0.9647
+
+  Damping factors:     0.5000  0.5000  0.5000
+
+
+    ****                    Geometry restraints and weights                     ****
+
+
+                                              Sigma:
+ Bonding distances
+          Weight =  1.00
+
+ Bond angles
+          Weight =  1.00
+
+ Planar groups (all and main chain)
+          WEIGHT= 1.00 1.00
+
+ Chiral centers
+          Weight= 1.00
+
+ NON-BONDED CONTACTS
+          Overall weight                          =  1.00
+          Sigma for simple VDW                    =  0.20
+          Sigma for VDW trhough torsion angle     =  0.20
+          Sigma for HBOND                         =  0.20
+          Sigma for metal-ion                     =  0.20
+          Sigma for DUMMY and other atom          =  0.30
+          Distance for donor-accepetor = vdw1+vdw2+(-0.30)
+          Distance for acceptor - H    = vdw1+     ( 0.10)
+          VDW distance through torsion = vdw1+vdw2+(-0.30)
+          Distance for DUMMY-others    = vdw1+vdw2+(-0.70)
+
+ TORSION ANGLES
+          Weight= 1.00
+
+ THERMAL FACTORS
+          Weight= 1.00
+     Main chain bond (1-2 neighbour)          1.5A**2
+     Main chain angle (1-3 neighbour)         2.0A**2
+     Side chain bond                          3.0A**2
+     Side chain angle                         4.5A**2
+
+ RESTRAINTS AGAINST EXCESSIVE SHIFTS
+     Positional parameters                   0.00A
+     Thermal parameters                      0.00A
+     Occupancy parameters                    0.00
+
+ RADIUS OF CONFIDENCE
+     Positional parameters 0.00A
+     Thermal parameters    0.00A**2
+     Occupancy parameters  0.00
+
+Monitoring style is "MEDIUM". Complete information will be printed out in the
+first and last cycle. In all other cycles minimum information will be printed out
+Sigma cutoffs for printing out outliers
+If deviation of restraint parameter > alpha*sigma then information will be printed out
+Distance outliers      10.000
+Angle outliers         10.000
+Torsion outliers       10.000
+Chiral volume outliers 10.000
+Plane outliers         10.000
+Non-bonding outliers   10.000
+B value  outliers      10.000
+---------------------------------------------------------------
+
+ Input file :../gt48.pdb
+  NUMBER OF MONOMERS IN THE LIBRARY          : 35204
+                with complete description    : 35204
+  NUMBER OF MODIFICATIONS                    :   127
+  NUMBER OF LINKS                            :   109
+  I am reading libraries. Please wait.
+      - energy parameters
+      - monomer"s description (links & mod )
+  set_mod
+  Number of atoms    :   45762
+  Number of residues :    3330
+  Number of chains   :      49
+ ---------
+  I am reading library. Please wait.
+                mon_lib.cif
+
+
+                ******Default connectivity*******
+
+
+                    **** Automatic generation of links ****
+
+   Link info given in this sectoion is for information only
+   If you want to use this links then either add them into the pdb/mmcif file or use make link yes option
+
+
+ Status     Link   Mon1  At1  alt1  ch1   res1  Mon2  At2  alt2  Ch2   Res2  distM   distI
+Existing:   disulf  CYS   SG    A  A       12  CYS   SG    A  A       63   1.968   2.031
+Existing:   disulf  CYS   SG    A  A       16  CYS   SG    A  A       36   2.046   2.031
+Existing:   disulf  CYS   SG    A  A       22  CYS   SG    A  A       46   2.046   2.031
+Existing:   disulf  CYS   SG    A  A       26  CYS   SG    A  A       48   2.007   2.031
+Existing:   disulf  CYS   SG    B  B       12  CYS   SG    B  B       63   2.039   2.031
+Existing:   disulf  CYS   SG    B  B       16  CYS   SG    B  B       36   2.003   2.031
+Existing:   disulf  CYS   SG    B  B       22  CYS   SG    B  B       46   2.044   2.031
+Existing:   disulf  CYS   SG    B  B       26  CYS   SG    B  B       48   2.036   2.031
+Existing:   disulf  CYS   SG    C  C       12  CYS   SG    C  C       63   2.066   2.031
+Existing:   disulf  CYS   SG    C  C       16  CYS   SG    C  C       36   2.056   2.031
+Existing:   disulf  CYS   SG    C  C       22  CYS   SG    C  C       46   2.033   2.031
+Existing:   disulf  CYS   SG    C  C       26  CYS   SG    C  C       48   2.034   2.031
+Existing:   disulf  CYS   SG    D  D       12  CYS   SG    D  D       63   2.028   2.031
+Existing:   disulf  CYS   SG    D  D       16  CYS   SG    D  D       36   2.053   2.031
+Existing:   disulf  CYS   SG    D  D       22  CYS   SG    D  D       46   2.085   2.031
+Existing:   disulf  CYS   SG    D  D       26  CYS   SG    D  D       48   1.957   2.031
+Existing:   disulf  CYS   SG    E  E       12  CYS   SG    E  E       63   2.084   2.031
+Existing:   disulf  CYS   SG    E  E       16  CYS   SG    E  E       36   2.004   2.031
+Existing:   disulf  CYS   SG    E  E       22  CYS   SG    E  E       46   1.921   2.031
+Existing:   disulf  CYS   SG    E  E       26  CYS   SG    E  E       48   1.952   2.031
+Existing:   disulf  CYS   SG    F  F       12  CYS   SG    F  F       63   1.966   2.031
+Existing:   disulf  CYS   SG    F  F       16  CYS   SG    F  F       36   2.057   2.031
+Existing:   disulf  CYS   SG    F  F       22  CYS   SG    F  F       46   2.042   2.031
+Existing:   disulf  CYS   SG    F  F       26  CYS   SG    F  F       48   1.972   2.031
+Existing:   disulf  CYS   SG    G  G       12  CYS   SG    G  G       63   2.049   2.031
+Existing:   disulf  CYS   SG    G  G       16  CYS   SG    G  G       36   2.053   2.031
+Existing:   disulf  CYS   SG    G  G       22  CYS   SG    G  G       46   2.366   2.031
+Existing:   disulf  CYS   SG    G  G       26  CYS   SG    G  G       48   1.991   2.031
+Existing:   disulf  CYS   SG    H  H       12  CYS   SG    H  H       63   2.058   2.031
+Existing:   disulf  CYS   SG    H  H       16  CYS   SG    H  H       36   1.860   2.031
+Existing:   disulf  CYS   SG    H  H       22  CYS   SG    H  H       46   1.994   2.031
+Existing:   disulf  CYS   SG    H  H       26  CYS   SG    H  H       48   2.005   2.031
+Existing:   disulf  CYS   SG    I  I       12  CYS   SG    I  I       63   2.065   2.031
+Existing:   disulf  CYS   SG    I  I       16  CYS   SG    I  I       36   2.035   2.031
+Existing:   disulf  CYS   SG    I  I       22  CYS   SG    I  I       46   2.034   2.031
+Existing:   disulf  CYS   SG    I  I       26  CYS   SG    I  I       48   2.061   2.031
+Existing:   disulf  CYS   SG    J  J       12  CYS   SG    J  J       63   2.029   2.031
+Existing:   disulf  CYS   SG    J  J       16  CYS   SG    J  J       36   2.022   2.031
+Existing:   disulf  CYS   SG    J  J       22  CYS   SG    J  J       46   2.024   2.031
+Existing:   disulf  CYS   SG    J  J       26  CYS   SG    J  J       48   2.047   2.031
+Existing:   disulf  CYS   SG    K  K       12  CYS   SG    K  K       63   2.033   2.031
+Existing:   disulf  CYS   SG    K  K       16  CYS   SG    K  K       36   2.028   2.031
+Existing:   disulf  CYS   SG    K  K       22  CYS   SG    K  K       46   2.027   2.031
+Existing:   disulf  CYS   SG    K  K       26  CYS   SG    K  K       48   2.041   2.031
+Existing:   disulf  CYS   SG    L  L       12  CYS   SG    L  L       63   2.058   2.031
+Existing:   disulf  CYS   SG    L  L       16  CYS   SG    L  L       36   2.019   2.031
+Existing:   disulf  CYS   SG    L  L       22  CYS   SG    L  L       46   2.043   2.031
+Existing:   disulf  CYS   SG    L  L       26  CYS   SG    L  L       48   2.063   2.031
+Existing:   disulf  CYS   SG    M  M       12  CYS   SG    M  M       63   2.057   2.031
+Existing:   disulf  CYS   SG    M  M       16  CYS   SG    M  M       36   1.892   2.031
+Existing:   disulf  CYS   SG    M  M       22  CYS   SG    M  M       46   2.023   2.031
+Existing:   disulf  CYS   SG    M  M       26  CYS   SG    M  M       48   2.077   2.031
+Existing:   disulf  CYS   SG    N  N       12  CYS   SG    N  N       63   2.007   2.031
+Existing:   disulf  CYS   SG    N  N       16  CYS   SG    N  N       36   2.053   2.031
+Existing:   disulf  CYS   SG    N  N       22  CYS   SG    N  N       46   1.916   2.031
+Existing:   disulf  CYS   SG    N  N       26  CYS   SG    N  N       48   2.072   2.031
+Existing:   disulf  CYS   SG    O  O       12  CYS   SG    O  O       63   1.967   2.031
+Existing:   disulf  CYS   SG    O  O       16  CYS   SG    O  O       36   2.039   2.031
+Existing:   disulf  CYS   SG    O  O       22  CYS   SG    O  O       46   2.038   2.031
+Existing:   disulf  CYS   SG    O  O       26  CYS   SG    O  O       48   2.075   2.031
+Existing:   disulf  CYS   SG    P  P       12  CYS   SG    P  P       63   2.050   2.031
+Existing:   disulf  CYS   SG    P  P       16  CYS   SG    P  P       36   2.031   2.031
+Existing:   disulf  CYS   SG    P  P       22  CYS   SG    P  P       46   2.039   2.031
+Existing:   disulf  CYS   SG    P  P       26  CYS   SG    P  P       48   2.041   2.031
+Existing:   disulf  CYS   SG    Q  Q       12  CYS   SG    Q  Q       63   2.091   2.031
+Existing:   disulf  CYS   SG    Q  Q       16  CYS   SG    Q  Q       36   2.047   2.031
+Existing:   disulf  CYS   SG    Q  Q       22  CYS   SG    Q  Q       46   2.019   2.031
+Existing:   disulf  CYS   SG    Q  Q       26  CYS   SG    Q  Q       48   2.043   2.031
+Existing:   disulf  CYS   SG    R  R       12  CYS   SG    R  R       63   2.018   2.031
+Existing:   disulf  CYS   SG    R  R       16  CYS   SG    R  R       36   2.045   2.031
+Existing:   disulf  CYS   SG    R  R       22  CYS   SG    R  R       46   2.042   2.031
+Existing:   disulf  CYS   SG    R  R       26  CYS   SG    R  R       48   2.046   2.031
+Existing:   disulf  CYS   SG    S  S       12  CYS   SG    S  S       63   2.053   2.031
+Existing:   disulf  CYS   SG    S  S       16  CYS   SG    S  S       36   2.031   2.031
+Existing:   disulf  CYS   SG    S  S       22  CYS   SG    S  S       46   2.026   2.031
+Existing:   disulf  CYS   SG    S  S       26  CYS   SG    S  S       48   1.999   2.031
+Existing:   disulf  CYS   SG    T  T       12  CYS   SG    T  T       63   2.037   2.031
+Existing:   disulf  CYS   SG    T  T       16  CYS   SG    T  T       36   2.043   2.031
+Existing:   disulf  CYS   SG    T  T       22  CYS   SG    T  T       46   2.036   2.031
+Existing:   disulf  CYS   SG    T  T       26  CYS   SG    T  T       48   2.063   2.031
+Existing:   disulf  CYS   SG    U  U       12  CYS   SG    U  U       63   2.033   2.031
+Existing:   disulf  CYS   SG    U  U       16  CYS   SG    U  U       36   1.884   2.031
+Existing:   disulf  CYS   SG    U  U       22  CYS   SG    U  U       46   2.036   2.031
+Existing:   disulf  CYS   SG    U  U       26  CYS   SG    U  U       48   2.162   2.031
+Existing:   disulf  CYS   SG    V  V       12  CYS   SG    V  V       63   1.985   2.031
+Existing:   disulf  CYS   SG    V  V       16  CYS   SG    V  V       36   2.025   2.031
+Existing:   disulf  CYS   SG    V  V       22  CYS   SG    V  V       46   2.031   2.031
+Existing:   disulf  CYS   SG    V  V       26  CYS   SG    V  V       48   1.992   2.031
+Existing:   disulf  CYS   SG    W  W       12  CYS   SG    W  W       63   2.049   2.031
+Existing:   disulf  CYS   SG    W  W       16  CYS   SG    W  W       36   2.037   2.031
+Existing:   disulf  CYS   SG    W  W       22  CYS   SG    W  W       46   2.039   2.031
+Existing:   disulf  CYS   SG    W  W       26  CYS   SG    W  W       48   2.058   2.031
+Existing:   disulf  CYS   SG    X  X       12  CYS   SG    X  X       63   1.977   2.031
+Existing:   disulf  CYS   SG    X  X       16  CYS   SG    X  X       36   2.042   2.031
+Existing:   disulf  CYS   SG    X  X       22  CYS   SG    X  X       46   2.044   2.031
+Existing:   disulf  CYS   SG    X  X       26  CYS   SG    X  X       48   1.986   2.031
+Existing:   disulf  CYS   SG    Y  Y       12  CYS   SG    Y  Y       63   2.067   2.031
+Existing:   disulf  CYS   SG    Y  Y       16  CYS   SG    Y  Y       36   2.052   2.031
+Existing:   disulf  CYS   SG    Y  Y       22  CYS   SG    Y  Y       46   2.039   2.031
+Existing:   disulf  CYS   SG    Y  Y       26  CYS   SG    Y  Y       48   2.021   2.031
+Existing:   disulf  CYS   SG    Z  Z       12  CYS   SG    Z  Z       63   2.052   2.031
+Existing:   disulf  CYS   SG    Z  Z       16  CYS   SG    Z  Z       36   2.047   2.031
+Existing:   disulf  CYS   SG    Z  Z       22  CYS   SG    Z  Z       46   2.039   2.031
+Existing:   disulf  CYS   SG    Z  Z       26  CYS   SG    Z  Z       48   2.029   2.031
+Existing:   disulf  CYS   SG    a  a       12  CYS   SG    a  a       63   2.048   2.031
+Existing:   disulf  CYS   SG    a  a       16  CYS   SG    a  a       36   2.022   2.031
+Existing:   disulf  CYS   SG    a  a       22  CYS   SG    a  a       46   2.009   2.031
+Existing:   disulf  CYS   SG    a  a       26  CYS   SG    a  a       48   2.065   2.031
+Existing:   disulf  CYS   SG    b  b       12  CYS   SG    b  b       63   2.018   2.031
+Existing:   disulf  CYS   SG    b  b       16  CYS   SG    b  b       36   2.055   2.031
+Existing:   disulf  CYS   SG    b  b       22  CYS   SG    b  b       46   2.045   2.031
+Existing:   disulf  CYS   SG    b  b       26  CYS   SG    b  b       48   2.016   2.031
+Existing:   disulf  CYS   SG    c  c       12  CYS   SG    c  c       63   2.090   2.031
+Existing:   disulf  CYS   SG    c  c       16  CYS   SG    c  c       36   2.038   2.031
+Existing:   disulf  CYS   SG    c  c       22  CYS   SG    c  c       46   2.046   2.031
+Existing:   disulf  CYS   SG    c  c       26  CYS   SG    c  c       48   2.052   2.031
+Existing:   disulf  CYS   SG    d  d       12  CYS   SG    d  d       63   2.023   2.031
+Existing:   disulf  CYS   SG    d  d       16  CYS   SG    d  d       36   2.045   2.031
+Existing:   disulf  CYS   SG    d  d       22  CYS   SG    d  d       46   1.993   2.031
+Existing:   disulf  CYS   SG    d  d       26  CYS   SG    d  d       48   2.040   2.031
+Existing:   disulf  CYS   SG    e  e       12  CYS   SG    e  e       63   2.033   2.031
+Existing:   disulf  CYS   SG    e  e       16  CYS   SG    e  e       36   1.994   2.031
+Existing:   disulf  CYS   SG    e  e       22  CYS   SG    e  e       46   2.065   2.031
+Existing:   disulf  CYS   SG    e  e       26  CYS   SG    e  e       48   2.031   2.031
+Existing:   disulf  CYS   SG    f  f       12  CYS   SG    f  f       63   2.045   2.031
+Existing:   disulf  CYS   SG    f  f       16  CYS   SG    f  f       36   2.030   2.031
+Existing:   disulf  CYS   SG    f  f       22  CYS   SG    f  f       46   2.045   2.031
+Existing:   disulf  CYS   SG    f  f       26  CYS   SG    f  f       48   2.076   2.031
+Existing:   disulf  CYS   SG    g  g       12  CYS   SG    g  g       63   1.977   2.031
+Existing:   disulf  CYS   SG    g  g       16  CYS   SG    g  g       36   2.046   2.031
+Existing:   disulf  CYS   SG    g  g       22  CYS   SG    g  g       46   2.046   2.031
+Existing:   disulf  CYS   SG    g  g       26  CYS   SG    g  g       48   2.100   2.031
+Existing:   disulf  CYS   SG    h  h       12  CYS   SG    h  h       63   2.032   2.031
+Existing:   disulf  CYS   SG    h  h       16  CYS   SG    h  h       36   2.051   2.031
+Existing:   disulf  CYS   SG    h  h       22  CYS   SG    h  h       46   2.043   2.031
+Existing:   disulf  CYS   SG    h  h       26  CYS   SG    h  h       48   2.040   2.031
+Existing:   disulf  CYS   SG    i  i       12  CYS   SG    i  i       63   2.019   2.031
+Existing:   disulf  CYS   SG    i  i       16  CYS   SG    i  i       36   2.082   2.031
+Existing:   disulf  CYS   SG    i  i       22  CYS   SG    i  i       46   2.037   2.031
+Existing:   disulf  CYS   SG    i  i       26  CYS   SG    i  i       48   1.852   2.031
+Existing:   disulf  CYS   SG    j  j       12  CYS   SG    j  j       63   2.025   2.031
+Existing:   disulf  CYS   SG    j  j       16  CYS   SG    j  j       36   2.021   2.031
+Existing:   disulf  CYS   SG    j  j       22  CYS   SG    j  j       46   2.026   2.031
+Existing:   disulf  CYS   SG    j  j       26  CYS   SG    j  j       48   2.043   2.031
+Existing:   disulf  CYS   SG    k  k       12  CYS   SG    k  k       63   2.024   2.031
+Existing:   disulf  CYS   SG    k  k       16  CYS   SG    k  k       36   2.051   2.031
+Existing:   disulf  CYS   SG    k  k       22  CYS   SG    k  k       46   2.044   2.031
+Existing:   disulf  CYS   SG    k  k       26  CYS   SG    k  k       48   2.036   2.031
+Existing:   disulf  CYS   SG    l  l       12  CYS   SG    l  l       63   2.034   2.031
+Existing:   disulf  CYS   SG    l  l       16  CYS   SG    l  l       36   2.028   2.031
+Existing:   disulf  CYS   SG    l  l       22  CYS   SG    l  l       46   2.062   2.031
+Existing:   disulf  CYS   SG    l  l       26  CYS   SG    l  l       48   2.026   2.031
+Existing:   disulf  CYS   SG    m  m       12  CYS   SG    m  m       63   2.047   2.031
+Existing:   disulf  CYS   SG    m  m       16  CYS   SG    m  m       36   2.045   2.031
+Existing:   disulf  CYS   SG    m  m       22  CYS   SG    m  m       46   2.025   2.031
+Existing:   disulf  CYS   SG    m  m       26  CYS   SG    m  m       48   2.051   2.031
+Existing:   disulf  CYS   SG    n  n       12  CYS   SG    n  n       63   1.979   2.031
+Existing:   disulf  CYS   SG    n  n       16  CYS   SG    n  n       36   2.029   2.031
+Existing:   disulf  CYS   SG    n  n       22  CYS   SG    n  n       46   2.024   2.031
+Existing:   disulf  CYS   SG    n  n       26  CYS   SG    n  n       48   2.051   2.031
+Existing:   disulf  CYS   SG    o  o       12  CYS   SG    o  o       63   2.011   2.031
+Existing:   disulf  CYS   SG    o  o       16  CYS   SG    o  o       36   2.034   2.031
+Existing:   disulf  CYS   SG    o  o       22  CYS   SG    o  o       46   2.070   2.031
+Existing:   disulf  CYS   SG    o  o       26  CYS   SG    o  o       48   2.052   2.031
+Existing:   disulf  CYS   SG    p  p       12  CYS   SG    p  p       63   2.027   2.031
+Existing:   disulf  CYS   SG    p  p       16  CYS   SG    p  p       36   2.011   2.031
+Existing:   disulf  CYS   SG    p  p       22  CYS   SG    p  p       46   2.042   2.031
+Existing:   disulf  CYS   SG    p  p       26  CYS   SG    p  p       48   2.038   2.031
+Existing:   disulf  CYS   SG    q  q       12  CYS   SG    q  q       63   2.012   2.031
+Existing:   disulf  CYS   SG    q  q       16  CYS   SG    q  q       36   2.050   2.031
+Existing:   disulf  CYS   SG    q  q       22  CYS   SG    q  q       46   2.020   2.031
+Existing:   disulf  CYS   SG    q  q       26  CYS   SG    q  q       48   1.967   2.031
+Existing:   disulf  CYS   SG    r  r       12  CYS   SG    r  r       63   2.058   2.031
+Existing:   disulf  CYS   SG    r  r       16  CYS   SG    r  r       36   2.090   2.031
+Existing:   disulf  CYS   SG    r  r       22  CYS   SG    r  r       46   2.031   2.031
+Existing:   disulf  CYS   SG    r  r       26  CYS   SG    r  r       48   2.053   2.031
+Existing:   disulf  CYS   SG    s  s       12  CYS   SG    s  s       63   1.986   2.031
+Existing:   disulf  CYS   SG    s  s       16  CYS   SG    s  s       36   2.081   2.031
+Existing:   disulf  CYS   SG    s  s       22  CYS   SG    s  s       46   2.014   2.031
+Existing:   disulf  CYS   SG    s  s       26  CYS   SG    s  s       48   2.021   2.031
+Existing:   disulf  CYS   SG    t  t       12  CYS   SG    t  t       63   2.025   2.031
+Existing:   disulf  CYS   SG    t  t       16  CYS   SG    t  t       36   2.060   2.031
+Existing:   disulf  CYS   SG    t  t       22  CYS   SG    t  t       46   2.042   2.031
+Existing:   disulf  CYS   SG    t  t       26  CYS   SG    t  t       48   2.065   2.031
+Existing:   disulf  CYS   SG    u  u       12  CYS   SG    u  u       63   2.046   2.031
+Existing:   disulf  CYS   SG    u  u       16  CYS   SG    u  u       36   2.049   2.031
+Existing:   disulf  CYS   SG    u  u       22  CYS   SG    u  u       46   2.040   2.031
+Existing:   disulf  CYS   SG    u  u       26  CYS   SG    u  u       48   2.041   2.031
+Existing:   disulf  CYS   SG    v  v       12  CYS   SG    v  v       63   2.031   2.031
+Existing:   disulf  CYS   SG    v  v       16  CYS   SG    v  v       36   1.988   2.031
+Existing:   disulf  CYS   SG    v  v       22  CYS   SG    v  v       46   2.061   2.031
+Existing:   disulf  CYS   SG    v  v       26  CYS   SG    v  v       48   2.039   2.031
+  --------------------------------
+  --- title of input coord file ---
+
+  PDB_code:xxxx
+  PDB_name:----
+  PDB_date:01-SEP-25
+  --------------------------------
+  Number of chains                  :      49
+  Total number of monomers          :    3330
+  Number of atoms                   :   45762
+  Number of missing atoms           :       0
+  Number of rebuilt atoms           :       0
+  Number of unknown atoms           :       0
+  Number of deleted atoms           :       0
+
+  Number of bonds restraints    :   46176
+  Number of angles restraints   :   82992
+  Number of torsions restraints :   20400
+  Number of chiralities         :    3216
+  Number of planar groups       :    8064
+
+ Scattering factors file : /programs/ccp4-8.0/lib/data/atomsf.lib
+
+
+_ccp4_form_factor.scat_method    'Sum of Gaussians'
+_ccp4_form_factor.scat_data_source  X-ray
+
+
+ loop_
+     _atom_type_symbol
+     _atom_type_scat_Cromer_Mann_a1
+     _atom_type_scat_Cromer_Mann_b1
+     _atom_type_scat_Cromer_Mann_a2
+     _atom_type_scat_Cromer_Mann_b2
+     _atom_type_scat_Cromer_Mann_a3
+     _atom_type_scat_Cromer_Mann_b3
+     _atom_type_scat_Cromer_Mann_a4
+     _atom_type_scat_Cromer_Mann_b4
+     _atom_type_scat_Cromer_Mann_c
+
+
+  N     12.2220   0.0057   3.1346   9.8933   2.0141  28.9975   1.1672   0.5826 -11.5379
+  C      2.3103  20.8439   1.0201  10.2075   1.5888   0.5687   0.8651  51.6512   0.2156
+  O      3.0487  13.2771   2.2870   5.7011   1.5464   0.3239   0.8671  32.9089   0.2508
+  H      0.4930  10.5109   0.3229  26.1257   0.1402   3.1424   0.0408  57.7997   0.0030
+  S      6.9054   1.4679   5.2035  22.2151   1.4379   0.2536   1.5863  56.1720   0.8669
+
+
+ Number of distances         :           0
+ Number of angles            :           0
+ Number of torsions          :           0
+ Number of planes            :           0
+ Number of chirals           :           0
+ Number of intervals         :           0
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+                        Standard  External       All
+                Bonds:     46176         0     46176
+               Angles:     82992         0     82992
+              Chirals:      3216         0      3216
+               Planes:      8064         0      8064
+             Torsions:     20400         0     20400
+            Intervals:         0         0         0
+--------------------------------------------------------------------------------
+
+
+  Number of harmonic restraints       =            0
+  Number of atoms in special position =            0
+ -----------------------------------------------------
+
+
+    ****                           Info from mtz file                           ****
+
+FreeR flag                            0
+Number of "free" reflections       1767
+Number of   all  reflections      34623
+--------------------------------------------------------------------------------
+ Number of reflections in file      34623
+ Number of reflections read          34623
+
+   Current auto weighting coefficient =    4.91169405    
+
+
+
+######  TLS Group Definitions ######
+
+
+
+     CGMAT cycle number =        1
+
+ Limits of asymmetric unit      : 1.00 1.00 0.25
+ Grid spacing to be used        :   160  140  100
+ Maximuum H,K,L                 :    48   43   32
+ Minimum acceptable grid spacing:   101   90   66
+ Weight matrix    2.00000000    
+ Actual weight    639.651550      is applied to the X-ray term
+Norm of X_ray positional gradient                452.
+Norm of Geom. positional gradient                71.4
+Norm of X_ray B-factor gradient                 0.184E+04
+Norm of Geom. B-factor gradient                  431.
+Product of X_ray and Geom posit. gradients     -0.110E+10
+ Cosine of angle between them                      -0.248
+Product of X_ray and Geom B-fact gradients     -0.204E+11
+ Cosine of angle between them                      -0.562
+
+
+Residuals: XRAY=     0.5136E+08 GEOM=     0.9904E+05 TOTAL=     0.5146E+08
+ function value    51463464.0    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.013     0.012
+Bond distances: others                        21264     0.007     0.016
+Bond angles  : refined atoms                  33696     1.885     1.842
+Bond angles  : others                         49296     0.931     1.787
+Torsion angles, period  1. refined             3024     8.557     5.000
+Torsion angles, period  2. refined              144    11.546     5.000
+Torsion angles, period  3. refined             3792    15.696    10.000
+Torsion angles, period  6. refined             1248    17.015    10.000
+Chiral centres: refined atoms                  3216     0.099     0.200
+Planar groups: refined atoms                  30240     0.011     0.020
+Planar groups: others                          6144     0.005     0.020
+M. chain bond B values: refined atoms         12240     0.608     0.453
+M. chain bond B values: others                12240     0.608     0.453
+M. chain angle B values: refined atoms        15216     0.821     0.818
+M. chain angle B values: others               15217     0.821     0.818
+S. chain bond B values: refined atoms         12672     0.603     0.483
+S. chain bond B values: others                12673     0.603     0.483
+S. chain angle B values: refined atoms        18480     0.820     0.880
+S. chain angle B values: others               18481     0.820     0.880
+Long range B values: refined atoms            12768     1.055     3.743
+Long range B values: others                   12769     1.055     3.743
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0891, B  =   -0.0792
+Partial structure    1: scale =     0.9521, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+    ****                Things for loggraph, R factor and others                ****
+
+
+$TABLE: Cycle    1. Rfactor analysis, F distribution v resln  :
+$GRAPHS:Cycle    1. <Rfactor> v. resln :N:1,6,7,11,12:
+:Cycle    1. <Fobs> and <Fc> v. resln :N:1,4,5,9,10:
+:Cycle    1. % observed v. resln :N:1,3:
+$$
+M(4SSQ/LL) NR_used %_obs M(Fo_used) M(Fc_used) Rf_used WR_used
+NR_free M(Fo_free) M(Fc_free) Rf_free   WR_free $$
+$$
+ 0.031     405  86.30   153.3   168.6  0.16  0.18      17   158.7   180.3  0.20  0.20
+ 0.084     684  93.90   170.1   175.4  0.10  0.12      39   142.4   152.7  0.14  0.15
+ 0.138     922  98.67   122.3   124.7  0.09  0.11      46   138.0   137.2  0.08  0.11
+ 0.191    1032  98.37   101.9   101.8  0.08  0.09      57   102.1    99.6  0.10  0.13
+ 0.245    1192  98.59    83.8    82.4  0.06  0.07      66    94.2    92.7  0.08  0.09
+ 0.298    1260  97.30    66.2    64.9  0.06  0.06      75    69.6    67.8  0.08  0.08
+ 0.352    1380  96.33    53.7    52.2  0.05  0.05      64    54.1    51.9  0.08  0.07
+ 0.405    1475  96.88    47.0    45.7  0.06  0.05      76    46.9    45.4  0.10  0.10
+ 0.459    1538  96.63    40.9    39.9  0.05  0.05      96    41.5    40.8  0.07  0.06
+ 0.513    1616  95.34    35.8    35.0  0.05  0.04      84    34.6    33.5  0.09  0.08
+ 0.566    1696  94.68    31.4    31.0  0.05  0.04      84    27.2    26.5  0.08  0.08
+ 0.620    1729  94.12    29.3    29.0  0.05  0.04     112    29.7    29.2  0.08  0.08
+ 0.673    1796  94.21    27.4    27.0  0.05  0.04     106    26.4    26.3  0.09  0.08
+ 0.727    1873  93.28    26.1    26.1  0.05  0.04      99    25.1    24.8  0.10  0.07
+ 0.780    1895  91.66    23.8    24.0  0.07  0.05      95    25.1    25.7  0.10  0.08
+ 0.834    1859  87.09    21.4    21.7  0.12  0.09     104    23.4    24.1  0.14  0.11
+ 0.887    1868  84.19    18.5    18.8  0.14  0.10      97    18.5    19.2  0.21  0.14
+ 0.941    1821  80.46    16.4    16.6  0.18  0.13      94    16.0    16.1  0.21  0.15
+ 0.994    1862  79.72    14.9    15.0  0.20  0.15      99    15.3    15.1  0.22  0.17
+ 1.048    1495  63.32    13.8    13.9  0.23  0.19      93    13.7    13.8  0.27  0.23
+$$
+
+    ****                      Fom and SigmaA vs resolution                      ****
+
+ $TABLE: Cycle    1. FSC and  Fom(<cos(DelPhi)>-acentric, centric, overall v resln:
+ $GRAPHS:Cycle    1. M(Fom) v. resln :N:1,3,5,7,8,9,10,11,12:
+ $$
+ <4SSQ/LL> NREFa  FOMa  NREFc FOMc NREFall FOMall  SigmaA_Fc1 FSCfree  FSCwork CorrFoFcFree CorrFoFcWork$$
+ $$
+  0.0308    264   0.915    141   0.812    405   0.879  0.927  0.9920  0.9893  0.9851  0.9610
+  0.0843    531   0.941    153   0.873    684   0.926  0.954  0.9904  0.9933  0.9730  0.9754
+  0.1378    749   0.964    173   0.894    922   0.951  0.978  0.9955  0.9936  0.9791  0.9750
+  0.1913    874   0.969    158   0.922   1032   0.962  0.995  0.9950  0.9953  0.9799  0.9807
+  0.2449   1025   0.973    167   0.938   1192   0.968  1.010  0.9969  0.9972  0.9887  0.9891
+  0.2984   1095   0.973    165   0.960   1260   0.972  1.015  0.9959  0.9981  0.9736  0.9924
+  0.3519   1222   0.975    158   0.945   1380   0.972  1.020  0.9966  0.9985  0.9839  0.9939
+  0.4055   1319   0.970    156   0.956   1475   0.968  1.022  0.9881  0.9983  0.9452  0.9930
+  0.4590   1386   0.975    152   0.966   1538   0.974  1.018  0.9971  0.9985  0.9857  0.9930
+  0.5125   1463   0.978    153   0.964   1616   0.977  1.014  0.9955  0.9985  0.9784  0.9937
+  0.5660   1544   0.978    152   0.964   1696   0.977  1.006  0.9953  0.9986  0.9818  0.9938
+  0.6196   1583   0.973    146   0.963   1729   0.972  1.002  0.9957  0.9985  0.9805  0.9935
+  0.6731   1651   0.971    145   0.952   1796   0.970  0.999  0.9950  0.9984  0.9787  0.9932
+  0.7266   1734   0.971    139   0.941   1873   0.969  0.989  0.9930  0.9982  0.9715  0.9914
+  0.7802   1754   0.963    141   0.939   1895   0.961  0.975  0.9942  0.9967  0.9713  0.9835
+  0.8337   1734   0.934    125   0.921   1859   0.933  0.949  0.9878  0.9906  0.9333  0.9501
+  0.8872   1737   0.901    131   0.845   1868   0.897  0.924  0.9751  0.9862  0.8100  0.9259
+  0.9407   1700   0.873    121   0.767   1821   0.866  0.910  0.9680  0.9784  0.8002  0.8794
+  0.9943   1733   0.855    129   0.852   1862   0.855  0.894  0.9642  0.9722  0.7476  0.8400
+  1.0478   1394   0.811    101   0.718   1495   0.805  0.857  0.9507  0.9642  0.6784  0.7982
+ $$
+Resolution limits                    =     15.830     0.965
+Number of used reflections           =      29398
+Percentage observed                  =    89.4535
+Percentage of free reflections       =     5.1708
+Overall R factor                     =     0.0823
+Free R factor                        =     0.1091
+Average Fourier shell correlation    =     0.9918
+AverageFree Fourier shell correlation=     0.9871
+Overall weighted R factor            =     0.0666
+Free weighted R factor               =     0.0941
+Overall weighted R2 factor           =     0.0893
+Free weighted R2 factor              =     0.1151
+Average correlation coefficient      =     0.9568
+Overall correlation coefficient      =     0.9893
+Free correlation coefficient         =     0.9847
+DPI based on free R factor           =     0.1015
+Overall figure of merit              =     0.9382
+ML based su of positional parameters =     0.2448
+ML based su of thermal parameters    =     4.5205
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts   -7.63589560E-06   9.26465988E-02   7.01287156E-03
+   51463464.0       0.00000000       1.00000000       1.00000000     T
+ fvalues    80300.6250       99043.1797       51463464.0       1.00000003E+32
+
+
+     CGMAT cycle number =        2
+
+ Weight matrix    1.99999988    
+ Actual weight    620.876465      is applied to the X-ray term
+
+
+ function value    49689644.0    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.017     0.012
+Bond distances: others                        21264     0.005     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0893, B  =   -0.1071
+Partial structure    1: scale =     0.9463, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.13 B22 =  -0.35 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0814
+Free R factor                        =     0.1098
+Average Fourier shell correlation    =     0.9921
+AverageFree Fourier shell correlation=     0.9870
+Average correlation coefficient      =     0.9579
+Overall figure of merit              =     0.9411
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    6.53980751E-05   9.06485021E-02   1.02017345E-02
+   49689644.0       51463464.0       1.00000000       1.00000000     F
+ fvalues    79837.7812       120245.734       49689644.0       51463464.0    
+
+
+     CGMAT cycle number =        3
+
+ Weight matrix    2.00000024    
+ Actual weight    657.168579      is applied to the X-ray term
+
+
+ function value    53261468.0    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.018     0.012
+Bond distances: others                        21264     0.004     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0890, B  =   -0.1079
+Partial structure    1: scale =     0.9517, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.14 B22 =  -0.37 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0839
+Free R factor                        =     0.1114
+Average Fourier shell correlation    =     0.9919
+AverageFree Fourier shell correlation=     0.9867
+Average correlation coefficient      =     0.9572
+Overall figure of merit              =     0.9393
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts   -2.17376321E-04  0.205672666       1.69551875E-02
+   53261468.0       49689644.0      0.618034005      0.618034005     T
+ fvalues    80860.5625       122446.844       53261468.0       49689644.0    
+
+
+     CGMAT cycle number =        4
+
+ Weight matrix    2.00000000    
+ Actual weight    732.127380      is applied to the X-ray term
+
+
+ function value    61006108.0    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.020     0.012
+Bond distances: others                        21264     0.003     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0883, B  =   -0.0676
+Partial structure    1: scale =     0.9516, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.15 B22 =  -0.38 B33 =   0.22 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0910
+Free R factor                        =     0.1155
+Average Fourier shell correlation    =     0.9909
+AverageFree Fourier shell correlation=     0.9860
+Average correlation coefficient      =     0.9521
+Overall figure of merit              =     0.9363
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    2.51614401E-04  0.270445287       1.88901685E-02
+   61006108.0       53261468.0      0.381966025      0.381966025     T
+ fvalues    83117.1172       153791.328       61006108.0       53261468.0    
+
+
+     CGMAT cycle number =        5
+
+ Weight matrix    1.99999988    
+ Actual weight    719.771240      is applied to the X-ray term
+
+
+ function value    59396124.0    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.020     0.012
+Bond distances: others                        21264     0.003     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0882, B  =   -0.0356
+Partial structure    1: scale =     0.9494, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.16 B22 =  -0.38 B33 =   0.22 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0875
+Free R factor                        =     0.1141
+Average Fourier shell correlation    =     0.9915
+AverageFree Fourier shell correlation=     0.9861
+Average correlation coefficient      =     0.9551
+Overall figure of merit              =     0.9368
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts   -1.51598681E-04  0.169063672       1.58640668E-02
+   59396124.0       61006108.0      0.381966025      0.381966025     F
+ fvalues    82325.6250       140509.156       59396124.0       61006108.0    
+
+    ****                         Bond distance outliers                         ****
+
+Bond distance deviations from the ideal >10.000Sigma will be monitored
+
+M     25 GLU CD  M - M     25 GLU OE2 M mod.= 1.488 id.= 1.249 dev= -0.239 sig.= 0.016 Symmetry flag = N
+Y     18 ARG CZ  Y - Y     18 ARG NH2 Y mod.= 1.457 id.= 1.321 dev= -0.136 sig.= 0.013 Symmetry flag = N
+
+ LABOUT FreeR_flag=FreeR_flag FP=FP SIGFP=SIGFP FC=FC PHIC=PHIC FC_ALL=FC_ALL PHIC_ALL=PHIC_ALL FWT=FWT PHWT=PHWT DELFWT=DELFWT PHDELWT=PHDELWT FOM=FOM FC_ALL_LS=FC_ALL_LS PHIC_ALL_LS=PHIC_ALL_LS
+           0           1           1   4.13210206E-02   6.30712658E-02   1.03671944    
+           0           2           0   4.91400473E-02   6.30712658E-02   1.03671944    
+           0           2           1   5.93168177E-02   6.30712658E-02   1.03671944    
+           1           0           1   3.97289805E-02   6.30712658E-02   1.03671944    
+           1           1           0   3.28380466E-02   6.30712658E-02   1.03671944    
+           1           1           1   4.67127152E-02   6.30712658E-02   1.03671944    
+           1           2           0   5.37530966E-02   6.30712658E-02   1.03671944    
+           2           0           0   4.35729846E-02   6.30712658E-02   1.03671944    
+           2           0           1   5.47936596E-02   6.30712658E-02   1.03671944    
+           2           1           0   5.00229038E-02   6.30712658E-02   1.03671944    
+           2           1           1   6.00502416E-02   6.30712658E-02   1.03671944    
+
+ WRITTEN OUTPUT MTZ FILE 
+ Logical Name: HKLOUT   Filename: ./refmacout.mtz 
+
+
+
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.021     0.012
+Bond distances: others                        21264     0.003     0.016
+Bond angles  : refined atoms                  33696     2.414     1.842
+Bond angles  : others                         49296     0.921     1.787
+Torsion angles, period  1. refined             3024     8.618     5.000
+Torsion angles, period  2. refined              144    13.509     5.000
+Torsion angles, period  3. refined             3792    15.956    10.000
+Torsion angles, period  6. refined             1248    17.253    10.000
+Chiral centres: refined atoms                  3216     0.139     0.200
+Planar groups: refined atoms                  30240     0.015     0.020
+Planar groups: others                          6144     0.002     0.020
+M. chain bond B values: refined atoms         12240     0.701     0.438
+M. chain bond B values: others                12240     0.701     0.438
+M. chain angle B values: refined atoms        15216     0.922     0.791
+M. chain angle B values: others               15217     0.922     0.791
+S. chain bond B values: refined atoms         12672     0.744     0.471
+S. chain bond B values: others                12673     0.744     0.471
+S. chain angle B values: refined atoms        18480     0.946     0.857
+S. chain angle B values: others               18481     0.946     0.857
+Long range B values: refined atoms            12768     1.148     3.671
+Long range B values: others                   12769     1.148     3.671
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0901, B  =    0.0001
+Partial structure    1: scale =     0.9512, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.16 B22 =  -0.38 B33 =   0.22 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+    ****                Things for loggraph, R factor and others                ****
+
+
+$TABLE: Cycle    6. Rfactor analysis, F distribution v resln  :
+$GRAPHS:Cycle    6. <Rfactor> v. resln :N:1,6,7,11,12:
+:Cycle    6. <Fobs> and <Fc> v. resln :N:1,4,5,9,10:
+:Cycle    6. % observed v. resln :N:1,3:
+$$
+M(4SSQ/LL) NR_used %_obs M(Fo_used) M(Fc_used) Rf_used WR_used
+NR_free M(Fo_free) M(Fc_free) Rf_free   WR_free $$
+$$
+ 0.031     405  86.30   153.2   168.3  0.16  0.18      17   158.6   179.9  0.19  0.20
+ 0.084     684  93.90   169.9   175.0  0.10  0.12      39   142.2   152.1  0.14  0.15
+ 0.138     922  98.67   122.2   124.5  0.09  0.11      46   137.9   136.9  0.09  0.11
+ 0.191    1032  98.37   101.8   101.5  0.07  0.09      57   102.1    99.4  0.10  0.13
+ 0.245    1192  98.59    83.7    82.3  0.06  0.07      66    94.1    92.7  0.07  0.09
+ 0.298    1260  97.30    66.1    64.7  0.06  0.06      75    69.5    67.7  0.08  0.08
+ 0.352    1380  96.33    53.7    52.2  0.06  0.06      64    54.0    51.6  0.08  0.08
+ 0.405    1475  96.88    46.9    45.5  0.06  0.06      76    46.8    45.2  0.10  0.10
+ 0.459    1538  96.63    40.9    39.6  0.06  0.06      96    41.5    40.6  0.08  0.07
+ 0.513    1616  95.34    35.8    34.8  0.06  0.05      84    34.5    33.1  0.10  0.10
+ 0.566    1696  94.68    31.3    30.8  0.06  0.06      84    27.1    26.4  0.10  0.08
+ 0.620    1729  94.12    29.2    28.8  0.07  0.06     112    29.6    29.1  0.09  0.08
+ 0.673    1796  94.21    27.4    26.9  0.07  0.06     106    26.4    26.1  0.10  0.09
+ 0.727    1873  93.28    26.1    26.1  0.07  0.06      99    25.1    24.8  0.12  0.09
+ 0.780    1895  91.66    23.7    23.9  0.08  0.07      95    25.1    25.8  0.12  0.09
+ 0.834    1859  87.09    21.4    21.6  0.12  0.09     104    23.4    24.1  0.15  0.12
+ 0.887    1868  84.19    18.5    18.8  0.15  0.11      97    18.5    19.3  0.21  0.14
+ 0.941    1821  80.46    16.4    16.5  0.18  0.13      94    16.0    15.8  0.22  0.15
+ 0.994    1862  79.72    14.9    14.9  0.19  0.15      99    15.3    15.2  0.23  0.18
+ 1.048    1495  63.32    13.8    13.8  0.23  0.18      93    13.6    13.7  0.26  0.22
+$$
+
+    ****                      Fom and SigmaA vs resolution                      ****
+
+ $TABLE: Cycle    6. FSC and  Fom(<cos(DelPhi)>-acentric, centric, overall v resln:
+ $GRAPHS:Cycle    6. M(Fom) v. resln :N:1,3,5,7,8,9,10,11,12:
+ $$
+ <4SSQ/LL> NREFa  FOMa  NREFc FOMc NREFall FOMall  SigmaA_Fc1 FSCfree  FSCwork CorrFoFcFree CorrFoFcWork$$
+ $$
+  0.0308    264   0.953    141   0.878    405   0.927  0.935  0.9923  0.9906  0.9850  0.9610
+  0.0843    531   0.958    153   0.897    684   0.944  0.958  0.9907  0.9936  0.9738  0.9757
+  0.1378    749   0.966    173   0.897    922   0.953  0.979  0.9955  0.9939  0.9788  0.9763
+  0.1913    874   0.968    158   0.925   1032   0.961  0.998  0.9948  0.9956  0.9787  0.9818
+  0.2449   1025   0.974    167   0.942   1192   0.970  1.012  0.9971  0.9973  0.9891  0.9896
+  0.2984   1095   0.974    165   0.961   1260   0.972  1.016  0.9956  0.9980  0.9711  0.9922
+  0.3519   1222   0.976    158   0.950   1380   0.973  1.022  0.9960  0.9984  0.9807  0.9934
+  0.4055   1319   0.971    156   0.957   1475   0.970  1.024  0.9889  0.9979  0.9479  0.9915
+  0.4590   1386   0.973    152   0.958   1538   0.972  1.021  0.9965  0.9979  0.9828  0.9903
+  0.5125   1463   0.974    153   0.954   1616   0.972  1.015  0.9941  0.9978  0.9715  0.9903
+  0.5660   1544   0.974    152   0.960   1696   0.973  1.007  0.9942  0.9973  0.9775  0.9882
+  0.6196   1583   0.968    146   0.958   1729   0.967  1.001  0.9949  0.9972  0.9769  0.9878
+  0.6731   1651   0.966    145   0.939   1796   0.964  0.995  0.9944  0.9968  0.9764  0.9860
+  0.7266   1734   0.965    139   0.932   1873   0.963  0.985  0.9912  0.9966  0.9638  0.9841
+  0.7802   1754   0.959    141   0.910   1895   0.955  0.974  0.9929  0.9954  0.9624  0.9773
+  0.8337   1734   0.932    125   0.916   1859   0.931  0.949  0.9864  0.9899  0.9274  0.9467
+  0.8872   1737   0.909    131   0.847   1868   0.905  0.927  0.9755  0.9860  0.8066  0.9232
+  0.9407   1700   0.873    121   0.764   1821   0.865  0.910  0.9671  0.9788  0.7943  0.8815
+  0.9943   1733   0.852    129   0.843   1862   0.851  0.896  0.9612  0.9732  0.7227  0.8450
+  1.0478   1394   0.817    101   0.727   1495   0.811  0.864  0.9539  0.9655  0.6896  0.8056
+ $$
+Resolution limits                    =     15.830     0.965
+Number of used reflections           =      29398
+Percentage observed                  =    89.4535
+Percentage of free reflections       =     5.1708
+Overall R factor                     =     0.0875
+Free R factor                        =     0.1137
+Average Fourier shell correlation    =     0.9914
+AverageFree Fourier shell correlation=     0.9865
+Overall weighted R factor            =     0.0738
+Free weighted R factor               =     0.0996
+Overall weighted R2 factor           =     0.0928
+Free weighted R2 factor              =     0.1191
+Average correlation coefficient      =     0.9550
+Overall correlation coefficient      =     0.9892
+Free correlation coefficient         =     0.9845
+DPI based on free R factor           =     0.1057
+Overall figure of merit              =     0.9378
+ML based su of positional parameters =     0.2597
+ML based su of thermal parameters    =     4.7754
+-----------------------------------------------------------------------------
+  Time in seconds: CPU =       205.98
+             Elapsed =         128.00
+
+    ****           Things for loggraph, R factor and others vs cycle            ****
+
+
+$TABLE: Rfactor analysis, stats vs cycle  :
+$GRAPHS:<Rfactor> vs cycle :N:1,2,3:
+:FOM vs cycle :N:1,4:
+:-LL vs cycle :N:1,5:
+:-LLfree vs cycle :N:1,6:
+:Geometry vs cycle:N:1,7,8,9,10,11:
+$$
+    Ncyc    Rfact    Rfree     FOM      -LL     -LLfree  rmsBOND  zBOND rmsANGL  zANGL rmsCHIRAL $$
+$$
+       0   0.0823   0.1091   0.938       80301.    4694.1   0.0135  1.154   1.885  1.002   0.099
+       1   0.0814   0.1098   0.941       79838.    4699.4   0.0166  1.389   2.122  1.142   0.122
+       2   0.0839   0.1114   0.939       80861.    4742.8   0.0177  1.466   2.164  1.154   0.121
+       3   0.0910   0.1155   0.936       83117.    4802.4   0.0204  1.704   2.427  1.330   0.138
+       4   0.0875   0.1141   0.937       82326.    4797.7   0.0200  1.649   2.326  1.247   0.134
+       5   0.0875   0.1137   0.938       81974.    4768.6   0.0210  1.738   2.414  1.310   0.139
+ $$
+ $TEXT:Result: $$ Final results $$
+                      Initial    Final
+           R factor    0.0823   0.0875
+             R free    0.1091   0.1137
+     Rms BondLength    0.0135   0.0210
+      Rms BondAngle    1.8854   2.4139
+     Rms ChirVolume    0.0989   0.1395
+ $$
+ Harvest: NO PNAME_KEYWRD given - no deposit file created
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+ Refmac:  End of Refmac_5.8.0425   
+Times: User:     234.5s System:   20.4s Elapsed:     4:15  
+</pre>
+</html>
+<!--SUMMARY_END--></FONT></B>
+1 8.75 11.37 0.938 81974. 4768.6 0.0210 1.738 2.414 1.310 0.139 51463464  
+1 1.0901, 0.0001 0.9512, 0.0000 
+moved 0.292325 A  0 occ 2.26 B (waiting for 0.01 0 1 )   HE pARG p 62   SG ZCYS Z 63   CD NPRO N 41
+checking 0.292325 0 2.26 > 0.01 0 1 (1) 
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<html> <!-- CCP4 HTML LOGFILE -->
+<hr>
+<!--SUMMARY_END--></FONT></B>
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<pre>
+ 
+ ###############################################################
+ ###############################################################
+ ###############################################################
+ ### CCP4 8.0.019: Refmac          version 5.8.0425 : 10/24/23##
+ ###############################################################
+ User: jamesh  Run date: 29/ 4/2026 Run time: 16:43:56 
+
+
+ Please reference: Collaborative Computational Project, Number 4. 2011.
+ "Overview of the CCP4 suite and current developments". Acta Cryst. D67, 235-242.
+ as well as any specific reference in the program write-up.
+
+<!--SUMMARY_END--></FONT></B>
+ $TEXT:Reference1: $$ Primary reference $$ 
+   "Overview of refinement procedures within REFMAC5: utilizing data from different sources"
+
+================================================================
+  ... 295494 lines elided (full log was 297494 lines) ...
+================================================================
+
+Atom: Q     64 HIS C   Q deviation=  -0.38 sigma.=   0.02
+Atom: R      3 ASP C   R deviation=  -0.21 sigma.=   0.02
+Atom: R      5 TYR CB  R deviation=  -0.29 sigma.=   0.02
+Atom: R      5 TYR CD2 R deviation=   0.26 sigma.=   0.02
+Atom: R      5 TYR CG  R deviation=   0.28 sigma.=   0.02
+Atom: R      6 ILE N   R deviation=   0.23 sigma.=   0.02
+Atom: R     14 TYR CD2 R deviation=   0.26 sigma.=   0.02
+Atom: R     22 CYS C   R deviation=   0.23 sigma.=   0.02
+Atom: R     25 GLU C   R deviation=  -0.20 sigma.=   0.02
+Atom: R     35 TYR N   R deviation=  -0.29 sigma.=   0.02
+Atom: R     35 TYR CD1 R deviation=   0.22 sigma.=   0.02
+Atom: R     35 TYR CE1 R deviation=  -0.26 sigma.=   0.02
+Atom: R     35 TYR CE2 R deviation=  -0.26 sigma.=   0.02
+Atom: R     35 TYR OH  R deviation=   0.37 sigma.=   0.02
+Atom: R     39 ALA C   R deviation=   0.26 sigma.=   0.02
+Atom: R     46 CYS C   R deviation=   0.33 sigma.=   0.02
+Atom: R     47 TYR N   R deviation=   0.25 sigma.=   0.02
+Atom: R     49 TYR CE2 R deviation=   0.26 sigma.=   0.02
+Atom: R     49 TYR C   R deviation=   0.33 sigma.=   0.02
+Atom: R     52 PRO C   R deviation=  -0.28 sigma.=   0.02
+Atom: R     62 ARG C   R deviation=   0.27 sigma.=   0.02
+Atom: S      6 ILE C   S deviation=   0.25 sigma.=   0.02
+Atom: S      7 VAL C   S deviation=  -0.27 sigma.=   0.02
+Atom: S      8 ASP C   S deviation=   0.24 sigma.=   0.02
+Atom: S     11 ASN C   S deviation=  -0.21 sigma.=   0.02
+Atom: S     13 THR C   S deviation=   0.21 sigma.=   0.02
+Atom: S     15 PHE C   S deviation=  -0.23 sigma.=   0.02
+Atom: S     16 CYS C   S deviation=  -0.39 sigma.=   0.02
+Atom: S     20 ALA C   S deviation=  -0.27 sigma.=   0.02
+Atom: S     21 TYR C   S deviation=   0.27 sigma.=   0.02
+Atom: S     22 CYS C   S deviation=   0.28 sigma.=   0.02
+Atom: S     31 GLY C   S deviation=   0.24 sigma.=   0.02
+Atom: S     34 GLY N   S deviation=  -0.25 sigma.=   0.02
+Atom: S     35 TYR CE1 S deviation=   0.26 sigma.=   0.02
+Atom: S     35 TYR CG  S deviation=  -0.28 sigma.=   0.02
+Atom: S     38 TRP CE3 S deviation=   0.23 sigma.=   0.02
+Atom: S     39 ALA C   S deviation=   0.20 sigma.=   0.02
+Atom: S     42 TYR CB  S deviation=  -0.24 sigma.=   0.02
+Atom: S     42 TYR CZ  S deviation=  -0.33 sigma.=   0.02
+Atom: S     42 TYR C   S deviation=   0.31 sigma.=   0.02
+Atom: S     46 CYS C   S deviation=   0.27 sigma.=   0.02
+Atom: S     47 TYR CD2 S deviation=  -0.25 sigma.=   0.02
+Atom: S     47 TYR C   S deviation=   0.30 sigma.=   0.02
+Atom: S     49 TYR CZ  S deviation=   0.33 sigma.=   0.02
+Atom: S     49 TYR C   S deviation=  -0.25 sigma.=   0.02
+Atom: S     51 LEU C   S deviation=   0.34 sigma.=   0.02
+Atom: S     53 ASP N   S deviation=   0.22 sigma.=   0.02
+Atom: S     53 ASP C   S deviation=   0.29 sigma.=   0.02
+Atom: S     54 HIS CB  S deviation=  -0.29 sigma.=   0.02
+Atom: S     54 HIS CE1 S deviation=  -0.23 sigma.=   0.02
+Atom: S     54 HIS ND1 S deviation=   0.37 sigma.=   0.02
+Atom: S     55 VAL C   S deviation=   0.23 sigma.=   0.02
+Atom: S     59 GLY C   S deviation=  -0.21 sigma.=   0.02
+Atom: S     60 PRO C   S deviation=   0.41 sigma.=   0.02
+Atom: S     63 CYS C   S deviation=   0.22 sigma.=   0.02
+Atom: S     64 HIS C   S deviation=  -0.29 sigma.=   0.02
+Atom: T      5 TYR C   T deviation=  -0.24 sigma.=   0.02
+Atom: T     12 CYS C   T deviation=   0.23 sigma.=   0.02
+Atom: T     15 PHE CG  T deviation=   0.20 sigma.=   0.02
+Atom: T     17 GLY C   T deviation=   0.24 sigma.=   0.02
+Atom: T     18 ARG C   T deviation=   0.22 sigma.=   0.02
+Atom: T     20 ALA C   T deviation=  -0.26 sigma.=   0.02
+Atom: T     21 TYR CD2 T deviation=   0.20 sigma.=   0.02
+Atom: T     23 ASN C   T deviation=   0.40 sigma.=   0.02
+Atom: T     35 TYR CD1 T deviation=   0.43 sigma.=   0.02
+Atom: T     35 TYR CE1 T deviation=  -0.40 sigma.=   0.02
+Atom: T     36 CYS C   T deviation=   0.23 sigma.=   0.02
+Atom: T     37 GLN CD  T deviation=  -0.26 sigma.=   0.02
+Atom: T     45 ALA C   T deviation=   0.22 sigma.=   0.02
+Atom: T     46 CYS C   T deviation=  -0.26 sigma.=   0.02
+Atom: T     47 TYR N   T deviation=   0.24 sigma.=   0.02
+Atom: T     49 TYR CB  T deviation=  -0.50 sigma.=   0.02
+Atom: T     49 TYR CD1 T deviation=   0.35 sigma.=   0.02
+Atom: T     49 TYR CE2 T deviation=   0.24 sigma.=   0.02
+Atom: T     49 TYR CG  T deviation=   0.25 sigma.=   0.02
+Atom: T     49 TYR OH  T deviation=  -0.32 sigma.=   0.02
+Atom: T     51 LEU C   T deviation=  -0.32 sigma.=   0.02
+Atom: T     53 ASP C   T deviation=   0.25 sigma.=   0.02
+Atom: T     54 HIS CD2 T deviation=   0.39 sigma.=   0.02
+Atom: T     54 HIS ND1 T deviation=   0.28 sigma.=   0.02
+Atom: T     54 HIS NE2 T deviation=  -0.43 sigma.=   0.02
+Atom: T     54 HIS C   T deviation=   0.34 sigma.=   0.02
+Atom: T     55 VAL C   T deviation=   0.31 sigma.=   0.02
+Atom: T     57 THR C   T deviation=  -0.29 sigma.=   0.02
+Atom: T     59 GLY C   T deviation=   0.25 sigma.=   0.02
+Atom: T     60 PRO C   T deviation=   0.28 sigma.=   0.02
+Atom: T     63 CYS C   T deviation=   0.34 sigma.=   0.02
+Atom: T     64 HIS CD2 T deviation=  -0.21 sigma.=   0.02
+Atom: T     64 HIS ND1 T deviation=  -0.20 sigma.=   0.02
+Atom: T     64 HIS C   T deviation=   0.41 sigma.=   0.02
+Atom: T     64 HIS O   T deviation=  -0.20 sigma.=   0.02
+Atom: T     64 HIS OXT T deviation=  -0.20 sigma.=   0.02
+Atom: U      2 LYS C   U deviation=   0.21 sigma.=   0.02
+Atom: U      4 GLY C   U deviation=  -0.54 sigma.=   0.02
+Atom: U      5 TYR N   U deviation=   0.22 sigma.=   0.02
+Atom: U      5 TYR CE1 U deviation=   0.20 sigma.=   0.02
+Atom: U      5 TYR C   U deviation=  -0.21 sigma.=   0.02
+Atom: U      7 VAL C   U deviation=   0.26 sigma.=   0.02
+Atom: U     13 THR C   U deviation=   0.28 sigma.=   0.02
+Atom: U     14 TYR CD2 U deviation=  -0.35 sigma.=   0.02
+Atom: U     14 TYR CE2 U deviation=   0.24 sigma.=   0.02
+Atom: U     14 TYR C   U deviation=  -0.45 sigma.=   0.02
+Atom: U     14 TYR O   U deviation=   0.24 sigma.=   0.02
+Atom: U     22 CYS N   U deviation=  -0.25 sigma.=   0.02
+Atom: U     24 GLU CD  U deviation=   0.26 sigma.=   0.02
+Atom: U     26 CYS C   U deviation=  -0.23 sigma.=   0.02
+Atom: U     36 CYS C   U deviation=  -0.22 sigma.=   0.02
+Atom: U     42 TYR C   U deviation=   0.25 sigma.=   0.02
+Atom: U     47 TYR CD2 U deviation=   0.21 sigma.=   0.02
+Atom: U     47 TYR CZ  U deviation=  -0.22 sigma.=   0.02
+Atom: U     49 TYR CD2 U deviation=  -0.23 sigma.=   0.02
+Atom: U     52 PRO C   U deviation=  -0.25 sigma.=   0.02
+Atom: U     54 HIS CD2 U deviation=  -0.23 sigma.=   0.02
+Atom: U     54 HIS CG  U deviation=   0.23 sigma.=   0.02
+Atom: U     54 HIS NE2 U deviation=   0.22 sigma.=   0.02
+Atom: V      4 GLY C   V deviation=  -0.26 sigma.=   0.02
+Atom: V      5 TYR CE1 V deviation=  -0.28 sigma.=   0.02
+Atom: V      5 TYR OH  V deviation=   0.29 sigma.=   0.02
+Atom: V      5 TYR O   V deviation=   0.23 sigma.=   0.02
+Atom: V      6 ILE C   V deviation=  -0.40 sigma.=   0.02
+Atom: V      6 ILE O   V deviation=   0.25 sigma.=   0.02
+Atom: V     13 THR C   V deviation=  -0.29 sigma.=   0.02
+Atom: V     14 TYR CZ  V deviation=  -0.25 sigma.=   0.02
+Atom: V     16 CYS C   V deviation=  -0.21 sigma.=   0.02
+Atom: V     21 TYR CB  V deviation=  -0.21 sigma.=   0.02
+Atom: V     21 TYR CD2 V deviation=   0.30 sigma.=   0.02
+Atom: V     21 TYR CE2 V deviation=  -0.32 sigma.=   0.02
+Atom: V     21 TYR CG  V deviation=   0.25 sigma.=   0.02
+Atom: V     22 CYS N   V deviation=   0.22 sigma.=   0.02
+Atom: V     35 TYR CZ  V deviation=  -0.21 sigma.=   0.02
+Atom: V     35 TYR C   V deviation=  -0.23 sigma.=   0.02
+Atom: V     37 GLN CD  V deviation=  -0.28 sigma.=   0.02
+Atom: V     38 TRP CE3 V deviation=   0.23 sigma.=   0.02
+Atom: V     38 TRP CZ3 V deviation=  -0.27 sigma.=   0.02
+Atom: V     38 TRP CB  V deviation=  -0.27 sigma.=   0.02
+Atom: V     38 TRP CG  V deviation=   0.32 sigma.=   0.02
+Atom: V     39 ALA C   V deviation=   0.22 sigma.=   0.02
+Atom: V     41 PRO C   V deviation=  -0.25 sigma.=   0.02
+Atom: V     42 TYR C   V deviation=   0.26 sigma.=   0.02
+Atom: V     47 TYR C   V deviation=  -0.21 sigma.=   0.02
+Atom: V     48 CYS N   V deviation=   0.23 sigma.=   0.02
+Atom: V     49 TYR CZ  V deviation=  -0.42 sigma.=   0.02
+Atom: V     50 LYS C   V deviation=   0.26 sigma.=   0.02
+Atom: V     51 LEU C   V deviation=   0.46 sigma.=   0.02
+Atom: V     52 PRO C   V deviation=  -0.28 sigma.=   0.02
+Atom: V     53 ASP CG  V deviation=  -0.21 sigma.=   0.02
+Atom: V     56 ARG C   V deviation=  -0.28 sigma.=   0.02
+Atom: V     62 ARG CZ  V deviation=  -0.24 sigma.=   0.02
+Atom: V     64 HIS C   V deviation=  -0.24 sigma.=   0.02
+Atom: W      2 LYS C   W deviation=  -0.21 sigma.=   0.02
+Atom: W      3 ASP CG  W deviation=   0.33 sigma.=   0.02
+Atom: W      8 ASP CG  W deviation=  -0.24 sigma.=   0.02
+Atom: W     11 ASN CG  W deviation=   0.24 sigma.=   0.02
+Atom: W     12 CYS C   W deviation=  -0.20 sigma.=   0.02
+Atom: W     14 TYR CD1 W deviation=   0.20 sigma.=   0.02
+Atom: W     14 TYR CG  W deviation=  -0.39 sigma.=   0.02
+Atom: W     15 PHE CB  W deviation=  -0.38 sigma.=   0.02
+Atom: W     15 PHE CG  W deviation=   0.43 sigma.=   0.02
+Atom: W     19 ASN C   W deviation=  -0.52 sigma.=   0.02
+Atom: W     20 ALA N   W deviation=   0.21 sigma.=   0.02
+Atom: W     19 ASN O   W deviation=   0.25 sigma.=   0.02
+Atom: W     23 ASN CG  W deviation=   0.26 sigma.=   0.02
+Atom: W     24 GLU C   W deviation=   0.27 sigma.=   0.02
+Atom: W     29 LEU C   W deviation=  -0.36 sigma.=   0.02
+Atom: W     36 CYS N   W deviation=  -0.25 sigma.=   0.02
+Atom: W     36 CYS C   W deviation=   0.27 sigma.=   0.02
+Atom: W     38 TRP CD1 W deviation=   0.20 sigma.=   0.02
+Atom: W     42 TYR CD2 W deviation=   0.25 sigma.=   0.02
+Atom: W     43 GLY C   W deviation=   0.23 sigma.=   0.02
+Atom: W     47 TYR C   W deviation=   0.26 sigma.=   0.02
+Atom: W     49 TYR CG  W deviation=   0.35 sigma.=   0.02
+Atom: W     60 PRO C   W deviation=  -0.22 sigma.=   0.02
+Atom: X      5 TYR CD1 X deviation=  -0.22 sigma.=   0.02
+Atom: X      5 TYR CG  X deviation=   0.29 sigma.=   0.02
+Atom: X      6 ILE C   X deviation=   0.29 sigma.=   0.02
+Atom: X      8 ASP C   X deviation=  -0.24 sigma.=   0.02
+Atom: X     14 TYR CE2 X deviation=  -0.23 sigma.=   0.02
+Atom: X     14 TYR CG  X deviation=  -0.28 sigma.=   0.02
+Atom: X     14 TYR HD2 X deviation=   0.20 sigma.=   0.02
+Atom: X     18 ARG CZ  X deviation=   0.23 sigma.=   0.02
+Atom: X     18 ARG C   X deviation=   0.20 sigma.=   0.02
+Atom: X     21 TYR CB  X deviation=  -0.27 sigma.=   0.02
+Atom: X     21 TYR OH  X deviation=  -0.39 sigma.=   0.02
+Atom: X     31 GLY C   X deviation=   0.27 sigma.=   0.02
+Atom: X     35 TYR CE2 X deviation=  -0.23 sigma.=   0.02
+Atom: X     35 TYR CZ  X deviation=   0.44 sigma.=   0.02
+Atom: X     36 CYS C   X deviation=   0.31 sigma.=   0.02
+Atom: X     37 GLN C   X deviation=  -0.23 sigma.=   0.02
+Atom: X     43 GLY C   X deviation=  -0.37 sigma.=   0.02
+Atom: X     45 ALA C   X deviation=  -0.26 sigma.=   0.02
+Atom: X     49 TYR CD1 X deviation=   0.23 sigma.=   0.02
+Atom: X     55 VAL C   X deviation=   0.24 sigma.=   0.02
+Atom: X     60 PRO C   X deviation=   0.23 sigma.=   0.02
+Atom: X     63 CYS C   X deviation=  -0.26 sigma.=   0.02
+Atom: Y      3 ASP C   Y deviation=  -0.22 sigma.=   0.02
+Atom: Y      5 TYR CD1 Y deviation=  -0.37 sigma.=   0.02
+Atom: Y      5 TYR CE2 Y deviation=  -0.34 sigma.=   0.02
+Atom: Y      5 TYR CG  Y deviation=   0.31 sigma.=   0.02
+Atom: Y      5 TYR CZ  Y deviation=  -0.39 sigma.=   0.02
+Atom: Y      5 TYR OH  Y deviation=   0.48 sigma.=   0.02
+Atom: Y     14 TYR CG  Y deviation=  -0.24 sigma.=   0.02
+Atom: Y     18 ARG CZ  Y deviation=   0.21 sigma.=   0.02
+Atom: Y     19 ASN CG  Y deviation=  -0.20 sigma.=   0.02
+Atom: Y     22 CYS C   Y deviation=   0.28 sigma.=   0.02
+Atom: Y     27 THR C   Y deviation=  -0.30 sigma.=   0.02
+Atom: Y     35 TYR CG  Y deviation=   0.31 sigma.=   0.02
+Atom: Y     37 GLN C   Y deviation=  -0.29 sigma.=   0.02
+Atom: Y     42 TYR C   Y deviation=  -0.25 sigma.=   0.02
+Atom: Y     43 GLY C   Y deviation=   0.30 sigma.=   0.02
+Atom: Y     44 ASN N   Y deviation=   0.23 sigma.=   0.02
+Atom: Y     47 TYR CZ  Y deviation=  -0.22 sigma.=   0.02
+Atom: Y     48 CYS N   Y deviation=  -0.22 sigma.=   0.02
+Atom: Y     49 TYR CD1 Y deviation=   0.22 sigma.=   0.02
+Atom: Y     49 TYR CG  Y deviation=  -0.23 sigma.=   0.02
+Atom: Y     49 TYR CZ  Y deviation=  -0.21 sigma.=   0.02
+Atom: Z      5 TYR C   Z deviation=  -0.43 sigma.=   0.02
+Atom: Z      6 ILE C   Z deviation=   0.22 sigma.=   0.02
+Atom: Z      9 ASP CG  Z deviation=   0.27 sigma.=   0.02
+Atom: Z     14 TYR N   Z deviation=   0.21 sigma.=   0.02
+Atom: Z     14 TYR CB  Z deviation=  -0.32 sigma.=   0.02
+Atom: Z     14 TYR CG  Z deviation=   0.44 sigma.=   0.02
+Atom: Z     15 PHE CB  Z deviation=   0.20 sigma.=   0.02
+Atom: Z     15 PHE CZ  Z deviation=   0.20 sigma.=   0.02
+Atom: Z     16 CYS C   Z deviation=  -0.33 sigma.=   0.02
+Atom: Z     21 TYR CG  Z deviation=   0.27 sigma.=   0.02
+Atom: Z     23 ASN N   Z deviation=   0.21 sigma.=   0.02
+Atom: Z     23 ASN C   Z deviation=   0.26 sigma.=   0.02
+Atom: Z     34 GLY N   Z deviation=   0.27 sigma.=   0.02
+Atom: Z     34 GLY C   Z deviation=  -0.42 sigma.=   0.02
+Atom: Z     38 TRP CZ3 Z deviation=  -0.27 sigma.=   0.02
+Atom: Z     38 TRP NE1 Z deviation=  -0.26 sigma.=   0.02
+Atom: Z     42 TYR CD1 Z deviation=   0.20 sigma.=   0.02
+Atom: Z     43 GLY C   Z deviation=   0.31 sigma.=   0.02
+Atom: Z     44 ASN C   Z deviation=   0.43 sigma.=   0.02
+Atom: Z     49 TYR CE2 Z deviation=   0.25 sigma.=   0.02
+Atom: Z     49 TYR CG  Z deviation=  -0.57 sigma.=   0.02
+Atom: Z     51 LEU C   Z deviation=  -0.21 sigma.=   0.02
+Atom: Z     52 PRO N   Z deviation=   0.21 sigma.=   0.02
+Atom: Z     52 PRO C   Z deviation=  -0.24 sigma.=   0.02
+Atom: Z     56 ARG C   Z deviation=   0.23 sigma.=   0.02
+Atom: Z     60 PRO C   Z deviation=  -0.23 sigma.=   0.02
+Atom: Z     62 ARG CZ  Z deviation=  -0.20 sigma.=   0.02
+Atom: Z     64 HIS C   Z deviation=   0.26 sigma.=   0.02
+Atom: a      2 LYS C   a deviation=   0.37 sigma.=   0.02
+Atom: a      3 ASP C   a deviation=   0.22 sigma.=   0.02
+Atom: a      5 TYR CE1 a deviation=   0.21 sigma.=   0.02
+Atom: a      8 ASP CG  a deviation=   0.35 sigma.=   0.02
+Atom: a     10 VAL C   a deviation=  -0.33 sigma.=   0.02
+Atom: a     11 ASN CG  a deviation=   0.22 sigma.=   0.02
+Atom: a     18 ARG CZ  a deviation=  -0.21 sigma.=   0.02
+Atom: a     23 ASN C   a deviation=   0.45 sigma.=   0.02
+Atom: a     24 GLU N   a deviation=  -0.21 sigma.=   0.02
+Atom: a     24 GLU CD  a deviation=   0.32 sigma.=   0.02
+Atom: a     41 PRO C   a deviation=   0.30 sigma.=   0.02
+Atom: a     43 GLY C   a deviation=  -0.23 sigma.=   0.02
+Atom: a     44 ASN CG  a deviation=   0.24 sigma.=   0.02
+Atom: a     46 CYS C   a deviation=  -0.24 sigma.=   0.02
+Atom: a     47 TYR CE1 a deviation=  -0.21 sigma.=   0.02
+Atom: a     48 CYS N   a deviation=   0.23 sigma.=   0.02
+Atom: a     48 CYS C   a deviation=   0.46 sigma.=   0.02
+Atom: a     48 CYS O   a deviation=  -0.22 sigma.=   0.02
+Atom: a     49 TYR N   a deviation=   0.27 sigma.=   0.02
+Atom: a     49 TYR CG  a deviation=   0.56 sigma.=   0.02
+Atom: a     49 TYR C   a deviation=  -0.50 sigma.=   0.02
+Atom: a     50 LYS N   a deviation=   0.26 sigma.=   0.02
+Atom: a     52 PRO N   a deviation=   0.37 sigma.=   0.02
+Atom: a     52 PRO C   a deviation=   0.23 sigma.=   0.02
+Atom: a     54 HIS C   a deviation=   0.26 sigma.=   0.02
+Atom: a     55 VAL C   a deviation=  -0.32 sigma.=   0.02
+Atom: a     56 ARG C   a deviation=   0.22 sigma.=   0.02
+Atom: a     58 LYS C   a deviation=   0.29 sigma.=   0.02
+Atom: a     58 LYS O   a deviation=  -0.20 sigma.=   0.02
+Atom: a     60 PRO C   a deviation=  -0.46 sigma.=   0.02
+Atom: b      3 ASP CG  b deviation=  -0.27 sigma.=   0.02
+Atom: b      4 GLY N   b deviation=  -0.27 sigma.=   0.02
+Atom: b      5 TYR CZ  b deviation=  -0.25 sigma.=   0.02
+Atom: b      5 TYR C   b deviation=  -0.34 sigma.=   0.02
+Atom: b      6 ILE C   b deviation=   0.22 sigma.=   0.02
+Atom: b      9 ASP CG  b deviation=   0.23 sigma.=   0.02
+Atom: b     11 ASN CG  b deviation=  -0.27 sigma.=   0.02
+Atom: b     12 CYS C   b deviation=  -0.20 sigma.=   0.02
+Atom: b     13 THR C   b deviation=   0.28 sigma.=   0.02
+Atom: b     14 TYR CE1 b deviation=  -0.22 sigma.=   0.02
+Atom: b     21 TYR CB  b deviation=  -0.33 sigma.=   0.02
+Atom: b     21 TYR CD2 b deviation=   0.27 sigma.=   0.02
+Atom: b     21 TYR CE1 b deviation=   0.22 sigma.=   0.02
+Atom: b     21 TYR OH  b deviation=  -0.21 sigma.=   0.02
+Atom: b     24 GLU CD  b deviation=  -0.21 sigma.=   0.02
+Atom: b     35 TYR CZ  b deviation=  -0.27 sigma.=   0.02
+Atom: b     35 TYR OH  b deviation=   0.26 sigma.=   0.02
+Atom: b     35 TYR C   b deviation=   0.26 sigma.=   0.02
+Atom: b     36 CYS N   b deviation=   0.25 sigma.=   0.02
+Atom: b     36 CYS C   b deviation=   0.22 sigma.=   0.02
+Atom: b     37 GLN C   b deviation=   0.23 sigma.=   0.02
+Atom: b     39 ALA C   b deviation=  -0.22 sigma.=   0.02
+Atom: b     42 TYR CE1 b deviation=  -0.27 sigma.=   0.02
+Atom: b     44 ASN C   b deviation=  -0.20 sigma.=   0.02
+Atom: b     49 TYR CE2 b deviation=   0.33 sigma.=   0.02
+Atom: b     49 TYR CZ  b deviation=  -0.27 sigma.=   0.02
+Atom: b     52 PRO N   b deviation=  -0.20 sigma.=   0.02
+Atom: b     57 THR C   b deviation=  -0.25 sigma.=   0.02
+Atom: b     60 PRO C   b deviation=  -0.33 sigma.=   0.02
+Atom: c      5 TYR CB  c deviation=   0.31 sigma.=   0.02
+Atom: c      5 TYR CD2 c deviation=  -0.21 sigma.=   0.02
+Atom: c      7 VAL C   c deviation=  -0.44 sigma.=   0.02
+Atom: c     14 TYR C   c deviation=   0.25 sigma.=   0.02
+Atom: c     15 PHE CD2 c deviation=  -0.25 sigma.=   0.02
+Atom: c     15 PHE CE2 c deviation=   0.22 sigma.=   0.02
+Atom: c     16 CYS C   c deviation=  -0.21 sigma.=   0.02
+Atom: c     21 TYR CD2 c deviation=   0.28 sigma.=   0.02
+Atom: c     21 TYR CG  c deviation=  -0.23 sigma.=   0.02
+Atom: c     33 SER C   c deviation=   0.21 sigma.=   0.02
+Atom: c     39 ALA C   c deviation=  -0.23 sigma.=   0.02
+Atom: c     41 PRO C   c deviation=  -0.28 sigma.=   0.02
+Atom: c     42 TYR C   c deviation=  -0.27 sigma.=   0.02
+Atom: c     44 ASN N   c deviation=  -0.24 sigma.=   0.02
+Atom: c     47 TYR CB  c deviation=   0.20 sigma.=   0.02
+Atom: c     47 TYR CZ  c deviation=   0.29 sigma.=   0.02
+Atom: c     47 TYR C   c deviation=   0.24 sigma.=   0.02
+Atom: c     49 TYR N   c deviation=  -0.27 sigma.=   0.02
+Atom: c     49 TYR CE2 c deviation=   0.23 sigma.=   0.02
+Atom: c     51 LEU C   c deviation=   0.43 sigma.=   0.02
+Atom: c     52 PRO N   c deviation=   0.27 sigma.=   0.02
+Atom: c     58 LYS C   c deviation=   0.28 sigma.=   0.02
+Atom: d      6 ILE C   d deviation=   0.29 sigma.=   0.02
+Atom: d      7 VAL C   d deviation=  -0.22 sigma.=   0.02
+Atom: d     13 THR C   d deviation=  -0.21 sigma.=   0.02
+Atom: d     14 TYR CD1 d deviation=   0.23 sigma.=   0.02
+Atom: d     15 PHE CB  d deviation=  -0.40 sigma.=   0.02
+Atom: d     15 PHE CG  d deviation=   0.47 sigma.=   0.02
+Atom: d     35 TYR CB  d deviation=  -0.22 sigma.=   0.02
+Atom: d     38 TRP C   d deviation=   0.31 sigma.=   0.02
+Atom: d     44 ASN CG  d deviation=  -0.27 sigma.=   0.02
+Atom: d     49 TYR CZ  d deviation=   0.51 sigma.=   0.02
+Atom: d     49 TYR OH  d deviation=  -0.46 sigma.=   0.02
+Atom: d     54 HIS CE1 d deviation=  -0.30 sigma.=   0.02
+Atom: d     54 HIS ND1 d deviation=   0.42 sigma.=   0.02
+Atom: d     60 PRO N   d deviation=   0.53 sigma.=   0.02
+Atom: d     60 PRO CA  d deviation=  -0.21 sigma.=   0.02
+Atom: d     60 PRO C   d deviation=  -0.21 sigma.=   0.02
+Atom: d     63 CYS C   d deviation=  -0.21 sigma.=   0.02
+Atom: e      3 ASP C   e deviation=   0.37 sigma.=   0.02
+Atom: e      5 TYR CB  e deviation=  -0.31 sigma.=   0.02
+Atom: e      5 TYR CD1 e deviation=   0.32 sigma.=   0.02
+Atom: e      6 ILE C   e deviation=   0.27 sigma.=   0.02
+Atom: e     11 ASN C   e deviation=  -0.25 sigma.=   0.02
+Atom: e     14 TYR CB  e deviation=  -0.37 sigma.=   0.02
+Atom: e     14 TYR CG  e deviation=   0.36 sigma.=   0.02
+Atom: e     14 TYR OH  e deviation=  -0.20 sigma.=   0.02
+Atom: e     16 CYS N   e deviation=  -0.22 sigma.=   0.02
+Atom: e     16 CYS C   e deviation=   0.23 sigma.=   0.02
+Atom: e     18 ARG C   e deviation=  -0.35 sigma.=   0.02
+Atom: e     19 ASN CG  e deviation=  -0.27 sigma.=   0.02
+Atom: e     24 GLU C   e deviation=   0.26 sigma.=   0.02
+Atom: e     27 THR C   e deviation=   0.22 sigma.=   0.02
+Atom: e     30 LYS N   e deviation=  -0.23 sigma.=   0.02
+Atom: e     36 CYS C   e deviation=   0.48 sigma.=   0.02
+Atom: e     37 GLN N   e deviation=  -0.24 sigma.=   0.02
+Atom: e     38 TRP CE3 e deviation=  -0.26 sigma.=   0.02
+Atom: e     40 SER C   e deviation=   0.21 sigma.=   0.02
+Atom: e     41 PRO N   e deviation=  -0.27 sigma.=   0.02
+Atom: e     41 PRO C   e deviation=   0.22 sigma.=   0.02
+Atom: e     42 TYR CD1 e deviation=   0.25 sigma.=   0.02
+Atom: e     42 TYR C   e deviation=   0.22 sigma.=   0.02
+Atom: e     45 ALA N   e deviation=   0.26 sigma.=   0.02
+Atom: e     47 TYR N   e deviation=   0.25 sigma.=   0.02
+Atom: e     47 TYR CG  e deviation=  -0.31 sigma.=   0.02
+Atom: e     47 TYR C   e deviation=  -0.26 sigma.=   0.02
+Atom: e     59 GLY C   e deviation=  -0.27 sigma.=   0.02
+Atom: f      2 LYS C   f deviation=  -0.20 sigma.=   0.02
+Atom: f      5 TYR CB  f deviation=   0.22 sigma.=   0.02
+Atom: f      5 TYR CD1 f deviation=  -0.39 sigma.=   0.02
+Atom: f      5 TYR CD2 f deviation=  -0.21 sigma.=   0.02
+Atom: f      5 TYR CE2 f deviation=  -0.25 sigma.=   0.02
+Atom: f      5 TYR CZ  f deviation=   0.30 sigma.=   0.02
+Atom: f     11 ASN C   f deviation=   0.24 sigma.=   0.02
+Atom: f     14 TYR CE2 f deviation=  -0.31 sigma.=   0.02
+Atom: f     14 TYR CG  f deviation=   0.30 sigma.=   0.02
+Atom: f     14 TYR OH  f deviation=   0.35 sigma.=   0.02
+Atom: f     24 GLU CD  f deviation=   0.23 sigma.=   0.02
+Atom: f     35 TYR CB  f deviation=   0.28 sigma.=   0.02
+Atom: f     36 CYS C   f deviation=   0.27 sigma.=   0.02
+Atom: f     37 GLN CD  f deviation=   0.23 sigma.=   0.02
+Atom: f     38 TRP CE3 f deviation=  -0.21 sigma.=   0.02
+Atom: f     38 TRP CG  f deviation=   0.21 sigma.=   0.02
+Atom: f     46 CYS C   f deviation=  -0.22 sigma.=   0.02
+Atom: f     49 TYR CB  f deviation=  -0.21 sigma.=   0.02
+Atom: f     49 TYR CG  f deviation=   0.32 sigma.=   0.02
+Atom: f     60 PRO C   f deviation=   0.25 sigma.=   0.02
+Atom: f     64 HIS C   f deviation=   0.26 sigma.=   0.02
+Atom: g      5 TYR CG  g deviation=  -0.22 sigma.=   0.02
+Atom: g      5 TYR OH  g deviation=  -0.31 sigma.=   0.02
+Atom: g      5 TYR C   g deviation=   0.30 sigma.=   0.02
+Atom: g      8 ASP N   g deviation=   0.30 sigma.=   0.02
+Atom: g      8 ASP CG  g deviation=   0.27 sigma.=   0.02
+Atom: g      9 ASP CG  g deviation=   0.25 sigma.=   0.02
+Atom: g     15 PHE CB  g deviation=   0.40 sigma.=   0.02
+Atom: g     15 PHE CD2 g deviation=  -0.24 sigma.=   0.02
+Atom: g     15 PHE CG  g deviation=  -0.36 sigma.=   0.02
+Atom: g     15 PHE CZ  g deviation=   0.22 sigma.=   0.02
+Atom: g     18 ARG C   g deviation=  -0.30 sigma.=   0.02
+Atom: g     21 TYR CB  g deviation=   0.25 sigma.=   0.02
+Atom: g     21 TYR CD1 g deviation=  -0.22 sigma.=   0.02
+Atom: g     22 CYS C   g deviation=  -0.39 sigma.=   0.02
+Atom: g     23 ASN C   g deviation=  -0.34 sigma.=   0.02
+Atom: g     24 GLU N   g deviation=   0.24 sigma.=   0.02
+Atom: g     25 GLU CD  g deviation=   0.25 sigma.=   0.02
+Atom: g     35 TYR CD2 g deviation=  -0.20 sigma.=   0.02
+Atom: g     35 TYR CZ  g deviation=   0.27 sigma.=   0.02
+Atom: g     38 TRP CG  g deviation=  -0.23 sigma.=   0.02
+Atom: g     44 ASN C   g deviation=  -0.26 sigma.=   0.02
+Atom: g     47 TYR CZ  g deviation=   0.22 sigma.=   0.02
+Atom: g     51 LEU C   g deviation=  -0.27 sigma.=   0.02
+Atom: g     53 ASP C   g deviation=   0.26 sigma.=   0.02
+Atom: g     54 HIS CB  g deviation=   0.38 sigma.=   0.02
+Atom: g     54 HIS CG  g deviation=  -0.62 sigma.=   0.02
+Atom: g     60 PRO C   g deviation=  -0.35 sigma.=   0.02
+Atom: h      5 TYR CZ  h deviation=  -0.26 sigma.=   0.02
+Atom: h      6 ILE C   h deviation=  -0.24 sigma.=   0.02
+Atom: h     12 CYS C   h deviation=   0.26 sigma.=   0.02
+Atom: h     15 PHE CE2 h deviation=  -0.30 sigma.=   0.02
+Atom: h     15 PHE CZ  h deviation=   0.24 sigma.=   0.02
+Atom: h     21 TYR CB  h deviation=   0.21 sigma.=   0.02
+Atom: h     21 TYR CZ  h deviation=   0.23 sigma.=   0.02
+Atom: h     21 TYR C   h deviation=  -0.30 sigma.=   0.02
+Atom: h     35 TYR CG  h deviation=  -0.25 sigma.=   0.02
+Atom: h     37 GLN C   h deviation=  -0.29 sigma.=   0.02
+Atom: h     47 TYR C   h deviation=  -0.29 sigma.=   0.02
+Atom: h     48 CYS N   h deviation=   0.24 sigma.=   0.02
+Atom: h     49 TYR CG  h deviation=  -0.25 sigma.=   0.02
+Atom: h     49 TYR CZ  h deviation=   0.37 sigma.=   0.02
+Atom: h     49 TYR OH  h deviation=  -0.22 sigma.=   0.02
+Atom: h     51 LEU C   h deviation=   0.20 sigma.=   0.02
+Atom: h     56 ARG C   h deviation=   0.35 sigma.=   0.02
+Atom: h     63 CYS C   h deviation=   0.21 sigma.=   0.02
+Atom: i     19 ASN C   i deviation=   0.29 sigma.=   0.02
+Atom: i     26 CYS N   i deviation=   0.26 sigma.=   0.02
+Atom: i     35 TYR CB  i deviation=   0.21 sigma.=   0.02
+Atom: i     35 TYR CD2 i deviation=  -0.27 sigma.=   0.02
+Atom: i     35 TYR CZ  i deviation=  -0.24 sigma.=   0.02
+Atom: i     35 TYR OH  i deviation=   0.27 sigma.=   0.02
+Atom: i     36 CYS C   i deviation=  -0.41 sigma.=   0.02
+Atom: i     37 GLN CD  i deviation=  -0.28 sigma.=   0.02
+Atom: i     37 GLN C   i deviation=  -0.22 sigma.=   0.02
+Atom: i     44 ASN CG  i deviation=   0.20 sigma.=   0.02
+Atom: i     44 ASN C   i deviation=  -0.23 sigma.=   0.02
+Atom: i     46 CYS C   i deviation=   0.24 sigma.=   0.02
+Atom: i     47 TYR CB  i deviation=  -0.53 sigma.=   0.02
+Atom: i     47 TYR CD2 i deviation=  -0.20 sigma.=   0.02
+Atom: i     47 TYR CE2 i deviation=   0.32 sigma.=   0.02
+Atom: i     47 TYR CG  i deviation=   0.62 sigma.=   0.02
+Atom: i     47 TYR OH  i deviation=  -0.26 sigma.=   0.02
+Atom: i     48 CYS C   i deviation=   0.30 sigma.=   0.02
+Atom: i     49 TYR CB  i deviation=   0.25 sigma.=   0.02
+Atom: i     49 TYR CD1 i deviation=  -0.21 sigma.=   0.02
+Atom: i     49 TYR CE2 i deviation=  -0.21 sigma.=   0.02
+Atom: i     49 TYR CG  i deviation=  -0.21 sigma.=   0.02
+Atom: i     49 TYR CZ  i deviation=   0.35 sigma.=   0.02
+Atom: i     54 HIS N   i deviation=  -0.20 sigma.=   0.02
+Atom: i     54 HIS CB  i deviation=  -0.27 sigma.=   0.02
+Atom: i     54 HIS CE1 i deviation=  -0.32 sigma.=   0.02
+Atom: i     54 HIS CG  i deviation=   0.23 sigma.=   0.02
+Atom: i     54 HIS NE2 i deviation=   0.36 sigma.=   0.02
+Atom: i     60 PRO N   i deviation=  -0.31 sigma.=   0.02
+Atom: i     61 GLY C   i deviation=  -0.22 sigma.=   0.02
+Atom: i     62 ARG CZ  i deviation=   0.23 sigma.=   0.02
+Atom: j      3 ASP C   j deviation=   0.23 sigma.=   0.02
+Atom: j      5 TYR CD1 j deviation=  -0.24 sigma.=   0.02
+Atom: j      5 TYR CD2 j deviation=   0.21 sigma.=   0.02
+Atom: j      5 TYR CE1 j deviation=   0.37 sigma.=   0.02
+Atom: j     14 TYR CB  j deviation=  -0.23 sigma.=   0.02
+Atom: j     14 TYR CG  j deviation=   0.22 sigma.=   0.02
+Atom: j     14 TYR C   j deviation=  -0.29 sigma.=   0.02
+Atom: j     22 CYS N   j deviation=  -0.24 sigma.=   0.02
+Atom: j     24 GLU N   j deviation=  -0.25 sigma.=   0.02
+Atom: j     35 TYR CB  j deviation=  -0.24 sigma.=   0.02
+Atom: j     35 TYR CG  j deviation=   0.20 sigma.=   0.02
+Atom: j     35 TYR CZ  j deviation=  -0.43 sigma.=   0.02
+Atom: j     38 TRP C   j deviation=  -0.28 sigma.=   0.02
+Atom: j     46 CYS C   j deviation=  -0.29 sigma.=   0.02
+Atom: j     47 TYR CE2 j deviation=   0.20 sigma.=   0.02
+Atom: j     48 CYS C   j deviation=   0.29 sigma.=   0.02
+Atom: j     49 TYR CZ  j deviation=   0.24 sigma.=   0.02
+Atom: j     51 LEU C   j deviation=   0.28 sigma.=   0.02
+Atom: j     56 ARG C   j deviation=   0.27 sigma.=   0.02
+Atom: j     59 GLY C   j deviation=  -0.37 sigma.=   0.02
+Atom: j     60 PRO N   j deviation=  -0.23 sigma.=   0.02
+Atom: j     64 HIS C   j deviation=  -0.35 sigma.=   0.02
+Atom: k      3 ASP CG  k deviation=  -0.21 sigma.=   0.02
+Atom: k      3 ASP C   k deviation=   0.21 sigma.=   0.02
+Atom: k      5 TYR CB  k deviation=   0.33 sigma.=   0.02
+Atom: k      5 TYR CG  k deviation=  -0.27 sigma.=   0.02
+Atom: k      6 ILE C   k deviation=   0.21 sigma.=   0.02
+Atom: k     13 THR C   k deviation=  -0.25 sigma.=   0.02
+Atom: k     14 TYR CB  k deviation=   0.34 sigma.=   0.02
+Atom: k     14 TYR CD1 k deviation=  -0.20 sigma.=   0.02
+Atom: k     14 TYR CG  k deviation=  -0.29 sigma.=   0.02
+Atom: k     15 PHE C   k deviation=   0.38 sigma.=   0.02
+Atom: k     21 TYR CE2 k deviation=   0.25 sigma.=   0.02
+Atom: k     21 TYR CG  k deviation=  -0.33 sigma.=   0.02
+Atom: k     21 TYR C   k deviation=  -0.29 sigma.=   0.02
+Atom: k     25 GLU C   k deviation=  -0.45 sigma.=   0.02
+Atom: k     25 GLU O   k deviation=   0.22 sigma.=   0.02
+Atom: k     29 LEU C   k deviation=  -0.22 sigma.=   0.02
+Atom: k     38 TRP NE1 k deviation=  -0.25 sigma.=   0.02
+Atom: k     38 TRP CG  k deviation=   0.26 sigma.=   0.02
+Atom: k     39 ALA C   k deviation=   0.22 sigma.=   0.02
+Atom: k     40 SER C   k deviation=   0.30 sigma.=   0.02
+Atom: k     42 TYR CG  k deviation=  -0.22 sigma.=   0.02
+Atom: k     47 TYR CZ  k deviation=  -0.24 sigma.=   0.02
+Atom: k     53 ASP CG  k deviation=  -0.22 sigma.=   0.02
+Atom: k     53 ASP C   k deviation=   0.23 sigma.=   0.02
+Atom: k     54 HIS CE1 k deviation=  -0.33 sigma.=   0.02
+Atom: k     54 HIS ND1 k deviation=   0.34 sigma.=   0.02
+Atom: k     56 ARG CZ  k deviation=   0.43 sigma.=   0.02
+Atom: k     64 HIS C   k deviation=  -0.20 sigma.=   0.02
+Atom: l      4 GLY N   l deviation=  -0.23 sigma.=   0.02
+Atom: l      5 TYR CD1 l deviation=   0.25 sigma.=   0.02
+Atom: l      5 TYR CE2 l deviation=   0.30 sigma.=   0.02
+Atom: l      5 TYR CG  l deviation=  -0.21 sigma.=   0.02
+Atom: l      5 TYR CZ  l deviation=  -0.31 sigma.=   0.02
+Atom: l      8 ASP N   l deviation=  -0.25 sigma.=   0.02
+Atom: l      9 ASP C   l deviation=  -0.26 sigma.=   0.02
+Atom: l     21 TYR CB  l deviation=  -0.43 sigma.=   0.02
+Atom: l     21 TYR CD2 l deviation=   0.35 sigma.=   0.02
+Atom: l     21 TYR CG  l deviation=   0.31 sigma.=   0.02
+Atom: l     23 ASN C   l deviation=  -0.22 sigma.=   0.02
+Atom: l     32 GLU C   l deviation=  -0.35 sigma.=   0.02
+Atom: l     33 SER C   l deviation=  -0.27 sigma.=   0.02
+Atom: l     34 GLY C   l deviation=  -0.20 sigma.=   0.02
+Atom: l     37 GLN CD  l deviation=  -0.22 sigma.=   0.02
+Atom: l     47 TYR CG  l deviation=   0.28 sigma.=   0.02
+Atom: l     47 TYR C   l deviation=  -0.26 sigma.=   0.02
+Atom: l     49 TYR CG  l deviation=  -0.21 sigma.=   0.02
+Atom: l     49 TYR CZ  l deviation=   0.26 sigma.=   0.02
+Atom: l     51 LEU C   l deviation=   0.33 sigma.=   0.02
+Atom: l     52 PRO N   l deviation=  -0.21 sigma.=   0.02
+Atom: l     55 VAL C   l deviation=  -0.24 sigma.=   0.02
+Atom: l     56 ARG C   l deviation=   0.26 sigma.=   0.02
+Atom: l     57 THR C   l deviation=  -0.30 sigma.=   0.02
+Atom: l     60 PRO C   l deviation=   0.23 sigma.=   0.02
+Atom: l     64 HIS C   l deviation=  -0.21 sigma.=   0.02
+Atom: m      2 LYS C   m deviation=   0.21 sigma.=   0.02
+Atom: m      3 ASP N   m deviation=  -0.22 sigma.=   0.02
+Atom: m      5 TYR CB  m deviation=   0.62 sigma.=   0.02
+Atom: m      5 TYR CD2 m deviation=  -0.23 sigma.=   0.02
+Atom: m      5 TYR CE2 m deviation=  -0.27 sigma.=   0.02
+Atom: m      5 TYR CG  m deviation=  -0.27 sigma.=   0.02
+Atom: m      5 TYR OH  m deviation=   0.35 sigma.=   0.02
+Atom: m     13 THR C   m deviation=  -0.22 sigma.=   0.02
+Atom: m     15 PHE CD1 m deviation=   0.43 sigma.=   0.02
+Atom: m     15 PHE CE1 m deviation=  -0.31 sigma.=   0.02
+Atom: m     19 ASN CG  m deviation=  -0.21 sigma.=   0.02
+Atom: m     25 GLU C   m deviation=  -0.43 sigma.=   0.02
+Atom: m     25 GLU O   m deviation=   0.21 sigma.=   0.02
+Atom: m     33 SER C   m deviation=  -0.28 sigma.=   0.02
+Atom: m     35 TYR CB  m deviation=   0.54 sigma.=   0.02
+Atom: m     35 TYR CD1 m deviation=  -0.52 sigma.=   0.02
+Atom: m     35 TYR OH  m deviation=   0.23 sigma.=   0.02
+Atom: m     35 TYR C   m deviation=  -0.24 sigma.=   0.02
+Atom: m     37 GLN CD  m deviation=   0.22 sigma.=   0.02
+Atom: m     38 TRP CE2 m deviation=  -0.22 sigma.=   0.02
+Atom: m     38 TRP CD1 m deviation=  -0.21 sigma.=   0.02
+Atom: m     38 TRP CE2 m deviation=   0.23 sigma.=   0.02
+Atom: m     40 SER C   m deviation=  -0.41 sigma.=   0.02
+Atom: m     45 ALA C   m deviation=   0.21 sigma.=   0.02
+Atom: m     46 CYS C   m deviation=   0.21 sigma.=   0.02
+Atom: m     47 TYR CD1 m deviation=  -0.41 sigma.=   0.02
+Atom: m     47 TYR CE2 m deviation=  -0.24 sigma.=   0.02
+Atom: m     47 TYR CG  m deviation=   0.42 sigma.=   0.02
+Atom: m     47 TYR HD1 m deviation=  -0.23 sigma.=   0.02
+Atom: m     47 TYR OH  m deviation=   0.26 sigma.=   0.02
+Atom: m     49 TYR CE2 m deviation=   0.20 sigma.=   0.02
+Atom: m     49 TYR C   m deviation=  -0.35 sigma.=   0.02
+Atom: m     53 ASP C   m deviation=  -0.22 sigma.=   0.02
+Atom: m     54 HIS CB  m deviation=  -0.30 sigma.=   0.02
+Atom: m     54 HIS CG  m deviation=   0.32 sigma.=   0.02
+Atom: m     54 HIS NE2 m deviation=  -0.24 sigma.=   0.02
+Atom: m     55 VAL C   m deviation=  -0.25 sigma.=   0.02
+Atom: m     56 ARG CZ  m deviation=   0.25 sigma.=   0.02
+Atom: m     56 ARG C   m deviation=   0.41 sigma.=   0.02
+Atom: m     62 ARG CZ  m deviation=   0.23 sigma.=   0.02
+Atom: m     64 HIS C   m deviation=   0.22 sigma.=   0.02
+Atom: n      5 TYR C   n deviation=  -0.29 sigma.=   0.02
+Atom: n     13 THR C   n deviation=  -0.28 sigma.=   0.02
+Atom: n     14 TYR N   n deviation=   0.26 sigma.=   0.02
+Atom: n     25 GLU C   n deviation=   0.23 sigma.=   0.02
+Atom: n     27 THR CA  n deviation=   0.30 sigma.=   0.02
+Atom: n     27 THR C   n deviation=   0.26 sigma.=   0.02
+Atom: n     28 LYS N   n deviation=  -0.39 sigma.=   0.02
+Atom: n     35 TYR C   n deviation=   0.22 sigma.=   0.02
+Atom: n     37 GLN C   n deviation=   0.29 sigma.=   0.02
+Atom: n     40 SER C   n deviation=   0.22 sigma.=   0.02
+Atom: n     41 PRO C   n deviation=   0.23 sigma.=   0.02
+Atom: n     47 TYR CB  n deviation=  -0.30 sigma.=   0.02
+Atom: n     47 TYR CD2 n deviation=   0.25 sigma.=   0.02
+Atom: n     48 CYS C   n deviation=  -0.35 sigma.=   0.02
+Atom: n     49 TYR CD1 n deviation=  -0.22 sigma.=   0.02
+Atom: n     54 HIS CD2 n deviation=  -0.30 sigma.=   0.02
+Atom: n     54 HIS NE2 n deviation=   0.28 sigma.=   0.02
+Atom: n     59 GLY C   n deviation=   0.37 sigma.=   0.02
+Atom: n     60 PRO C   n deviation=   0.33 sigma.=   0.02
+Atom: n     64 HIS CE1 n deviation=  -0.23 sigma.=   0.02
+Atom: n     64 HIS ND1 n deviation=   0.24 sigma.=   0.02
+Atom: o     13 THR C   o deviation=   0.24 sigma.=   0.02
+Atom: o     14 TYR N   o deviation=  -0.22 sigma.=   0.02
+Atom: o     14 TYR C   o deviation=   0.25 sigma.=   0.02
+Atom: o     22 CYS C   o deviation=   0.29 sigma.=   0.02
+Atom: o     24 GLU CD  o deviation=   0.27 sigma.=   0.02
+Atom: o     25 GLU C   o deviation=  -0.21 sigma.=   0.02
+Atom: o     28 LYS C   o deviation=   0.24 sigma.=   0.02
+Atom: o     33 SER C   o deviation=   0.28 sigma.=   0.02
+Atom: o     37 GLN CD  o deviation=  -0.28 sigma.=   0.02
+Atom: o     38 TRP CE3 o deviation=   0.29 sigma.=   0.02
+Atom: o     38 TRP CZ3 o deviation=  -0.22 sigma.=   0.02
+Atom: o     38 TRP CD1 o deviation=   0.31 sigma.=   0.02
+Atom: o     38 TRP CG  o deviation=  -0.24 sigma.=   0.02
+Atom: o     38 TRP CZ2 o deviation=   0.25 sigma.=   0.02
+Atom: o     38 TRP NE1 o deviation=  -0.30 sigma.=   0.02
+Atom: o     39 ALA C   o deviation=  -0.24 sigma.=   0.02
+Atom: o     41 PRO C   o deviation=   0.37 sigma.=   0.02
+Atom: o     43 GLY C   o deviation=  -0.28 sigma.=   0.02
+Atom: o     51 LEU C   o deviation=  -0.48 sigma.=   0.02
+Atom: o     52 PRO N   o deviation=   0.20 sigma.=   0.02
+Atom: o     54 HIS CE1 o deviation=  -0.30 sigma.=   0.02
+Atom: o     54 HIS ND1 o deviation=   0.35 sigma.=   0.02
+Atom: o     56 ARG C   o deviation=   0.35 sigma.=   0.02
+Atom: o     58 LYS C   o deviation=  -0.24 sigma.=   0.02
+Atom: o     63 CYS C   o deviation=  -0.21 sigma.=   0.02
+Atom: o     64 HIS CD2 o deviation=  -0.26 sigma.=   0.02
+Atom: o     64 HIS NE2 o deviation=   0.28 sigma.=   0.02
+Atom: p      5 TYR CB  p deviation=   0.33 sigma.=   0.02
+Atom: p      5 TYR CD2 p deviation=  -0.20 sigma.=   0.02
+Atom: p      5 TYR CG  p deviation=  -0.38 sigma.=   0.02
+Atom: p      8 ASP CG  p deviation=   0.24 sigma.=   0.02
+Atom: p     12 CYS C   p deviation=   0.22 sigma.=   0.02
+Atom: p     14 TYR C   p deviation=   0.32 sigma.=   0.02
+Atom: p     15 PHE CD2 p deviation=  -0.27 sigma.=   0.02
+Atom: p     21 TYR C   p deviation=  -0.20 sigma.=   0.02
+Atom: p     23 ASN C   p deviation=   0.50 sigma.=   0.02
+Atom: p     23 ASN O   p deviation=  -0.21 sigma.=   0.02
+Atom: p     24 GLU C   p deviation=   0.22 sigma.=   0.02
+Atom: p     35 TYR CE1 p deviation=   0.23 sigma.=   0.02
+Atom: p     39 ALA C   p deviation=   0.41 sigma.=   0.02
+Atom: p     42 TYR CD2 p deviation=   0.28 sigma.=   0.02
+Atom: p     42 TYR CE1 p deviation=   0.20 sigma.=   0.02
+Atom: p     52 PRO C   p deviation=  -0.22 sigma.=   0.02
+Atom: p     60 PRO N   p deviation=   0.27 sigma.=   0.02
+Atom: p     60 PRO C   p deviation=   0.23 sigma.=   0.02
+Atom: p     64 HIS C   p deviation=  -0.28 sigma.=   0.02
+Atom: q     10 VAL C   q deviation=   0.27 sigma.=   0.02
+Atom: q     13 THR C   q deviation=  -0.21 sigma.=   0.02
+Atom: q     14 TYR C   q deviation=   0.23 sigma.=   0.02
+Atom: q     15 PHE C   q deviation=  -0.22 sigma.=   0.02
+Atom: q     18 ARG CZ  q deviation=  -0.27 sigma.=   0.02
+Atom: q     21 TYR OH  q deviation=  -0.24 sigma.=   0.02
+Atom: q     26 CYS C   q deviation=   0.23 sigma.=   0.02
+Atom: q     33 SER C   q deviation=  -0.25 sigma.=   0.02
+Atom: q     36 CYS C   q deviation=   0.27 sigma.=   0.02
+Atom: q     37 GLN C   q deviation=  -0.25 sigma.=   0.02
+Atom: q     49 TYR CB  q deviation=   0.22 sigma.=   0.02
+Atom: q     49 TYR C   q deviation=  -0.24 sigma.=   0.02
+Atom: q     50 LYS N   q deviation=  -0.25 sigma.=   0.02
+Atom: q     54 HIS CE1 q deviation=  -0.31 sigma.=   0.02
+Atom: q     54 HIS ND1 q deviation=   0.44 sigma.=   0.02
+Atom: q     64 HIS C   q deviation=   0.20 sigma.=   0.02
+Atom: r      3 ASP C   r deviation=  -0.22 sigma.=   0.02
+Atom: r      5 TYR C   r deviation=   0.22 sigma.=   0.02
+Atom: r      9 ASP C   r deviation=  -0.21 sigma.=   0.02
+Atom: r     15 PHE N   r deviation=   0.21 sigma.=   0.02
+Atom: r     15 PHE CB  r deviation=  -0.25 sigma.=   0.02
+Atom: r     15 PHE CZ  r deviation=  -0.24 sigma.=   0.02
+Atom: r     18 ARG C   r deviation=  -0.25 sigma.=   0.02
+Atom: r     21 TYR CE1 r deviation=   0.25 sigma.=   0.02
+Atom: r     23 ASN C   r deviation=   0.65 sigma.=   0.02
+Atom: r     24 GLU N   r deviation=  -0.26 sigma.=   0.02
+Atom: r     23 ASN O   r deviation=  -0.38 sigma.=   0.02
+Atom: r     35 TYR CD1 r deviation=   0.26 sigma.=   0.02
+Atom: r     35 TYR CG  r deviation=  -0.21 sigma.=   0.02
+Atom: r     39 ALA C   r deviation=  -0.22 sigma.=   0.02
+Atom: r     40 SER C   r deviation=  -0.24 sigma.=   0.02
+Atom: r     41 PRO N   r deviation=  -0.22 sigma.=   0.02
+Atom: r     42 TYR C   r deviation=  -0.27 sigma.=   0.02
+Atom: r     45 ALA C   r deviation=   0.27 sigma.=   0.02
+Atom: r     46 CYS N   r deviation=  -0.23 sigma.=   0.02
+Atom: r     47 TYR CB  r deviation=   0.28 sigma.=   0.02
+Atom: r     47 TYR CD1 r deviation=  -0.42 sigma.=   0.02
+Atom: r     47 TYR C   r deviation=   0.37 sigma.=   0.02
+Atom: r     48 CYS C   r deviation=   0.27 sigma.=   0.02
+Atom: r     49 TYR CB  r deviation=  -0.25 sigma.=   0.02
+Atom: r     49 TYR CD2 r deviation=   0.27 sigma.=   0.02
+Atom: r     49 TYR CZ  r deviation=   0.52 sigma.=   0.02
+Atom: r     49 TYR OH  r deviation=  -0.60 sigma.=   0.02
+Atom: r     49 TYR C   r deviation=  -0.36 sigma.=   0.02
+Atom: r     54 HIS NE2 r deviation=  -0.22 sigma.=   0.02
+Atom: s      2 LYS C   s deviation=   0.21 sigma.=   0.02
+Atom: s      6 ILE C   s deviation=   0.31 sigma.=   0.02
+Atom: s     11 ASN C   s deviation=  -0.22 sigma.=   0.02
+Atom: s     18 ARG CZ  s deviation=  -0.22 sigma.=   0.02
+Atom: s     21 TYR CE2 s deviation=  -0.22 sigma.=   0.02
+Atom: s     21 TYR CG  s deviation=   0.27 sigma.=   0.02
+Atom: s     21 TYR OH  s deviation=   0.23 sigma.=   0.02
+Atom: s     22 CYS C   s deviation=   0.24 sigma.=   0.02
+Atom: s     35 TYR CD1 s deviation=  -0.22 sigma.=   0.02
+Atom: s     35 TYR CG  s deviation=   0.22 sigma.=   0.02
+Atom: s     36 CYS C   s deviation=  -0.32 sigma.=   0.02
+Atom: s     42 TYR C   s deviation=   0.28 sigma.=   0.02
+Atom: s     45 ALA C   s deviation=  -0.28 sigma.=   0.02
+Atom: s     46 CYS C   s deviation=   0.32 sigma.=   0.02
+Atom: s     47 TYR CB  s deviation=  -0.22 sigma.=   0.02
+Atom: s     47 TYR CD2 s deviation=   0.23 sigma.=   0.02
+Atom: s     47 TYR CZ  s deviation=   0.21 sigma.=   0.02
+Atom: s     47 TYR OH  s deviation=  -0.22 sigma.=   0.02
+Atom: s     48 CYS N   s deviation=   0.24 sigma.=   0.02
+Atom: s     49 TYR CG  s deviation=   0.25 sigma.=   0.02
+Atom: s     52 PRO C   s deviation=   0.28 sigma.=   0.02
+Atom: s     54 HIS N   s deviation=  -0.26 sigma.=   0.02
+Atom: s     57 THR C   s deviation=  -0.37 sigma.=   0.02
+Atom: s     60 PRO C   s deviation=  -0.24 sigma.=   0.02
+Atom: t      5 TYR CB  t deviation=   0.24 sigma.=   0.02
+Atom: t      5 TYR OH  t deviation=   0.21 sigma.=   0.02
+Atom: t      5 TYR C   t deviation=  -0.37 sigma.=   0.02
+Atom: t      8 ASP CG  t deviation=  -0.28 sigma.=   0.02
+Atom: t     15 PHE CG  t deviation=  -0.33 sigma.=   0.02
+Atom: t     21 TYR CD2 t deviation=   0.24 sigma.=   0.02
+Atom: t     21 TYR CG  t deviation=  -0.23 sigma.=   0.02
+Atom: t     22 CYS C   t deviation=   0.39 sigma.=   0.02
+Atom: t     35 TYR OH  t deviation=   0.21 sigma.=   0.02
+Atom: t     37 GLN C   t deviation=  -0.21 sigma.=   0.02
+Atom: t     38 TRP CE3 t deviation=  -0.25 sigma.=   0.02
+Atom: t     38 TRP CZ3 t deviation=   0.21 sigma.=   0.02
+Atom: t     39 ALA C   t deviation=  -0.25 sigma.=   0.02
+Atom: t     42 TYR CE1 t deviation=  -0.25 sigma.=   0.02
+Atom: t     42 TYR CG  t deviation=   0.36 sigma.=   0.02
+Atom: t     43 GLY C   t deviation=  -0.24 sigma.=   0.02
+Atom: t     48 CYS C   t deviation=   0.27 sigma.=   0.02
+Atom: t     49 TYR N   t deviation=  -0.24 sigma.=   0.02
+Atom: t     49 TYR CD1 t deviation=  -0.23 sigma.=   0.02
+Atom: t     49 TYR CE1 t deviation=   0.24 sigma.=   0.02
+Atom: t     51 LEU C   t deviation=   0.26 sigma.=   0.02
+Atom: t     60 PRO N   t deviation=   0.21 sigma.=   0.02
+Atom: t     64 HIS C   t deviation=   0.32 sigma.=   0.02
+Atom: u      5 TYR CE1 u deviation=   0.24 sigma.=   0.02
+Atom: u      5 TYR OH  u deviation=  -0.22 sigma.=   0.02
+Atom: u     18 ARG C   u deviation=  -0.33 sigma.=   0.02
+Atom: u     19 ASN CG  u deviation=  -0.34 sigma.=   0.02
+Atom: u     21 TYR CG  u deviation=  -0.26 sigma.=   0.02
+Atom: u     23 ASN C   u deviation=   0.27 sigma.=   0.02
+Atom: u     25 GLU CD  u deviation=  -0.47 sigma.=   0.02
+Atom: u     25 GLU C   u deviation=   0.28 sigma.=   0.02
+Atom: u     35 TYR CZ  u deviation=   0.30 sigma.=   0.02
+Atom: u     36 CYS C   u deviation=   0.21 sigma.=   0.02
+Atom: u     39 ALA C   u deviation=  -0.23 sigma.=   0.02
+Atom: u     47 TYR CD2 u deviation=   0.26 sigma.=   0.02
+Atom: u     47 TYR CZ  u deviation=  -0.25 sigma.=   0.02
+Atom: u     49 TYR CZ  u deviation=  -0.25 sigma.=   0.02
+Atom: u     49 TYR OH  u deviation=   0.22 sigma.=   0.02
+Atom: u     49 TYR C   u deviation=  -0.30 sigma.=   0.02
+Atom: u     52 PRO C   u deviation=   0.21 sigma.=   0.02
+Atom: u     53 ASP C   u deviation=  -0.28 sigma.=   0.02
+Atom: u     54 HIS CG  u deviation=  -0.24 sigma.=   0.02
+Atom: u     54 HIS ND1 u deviation=   0.27 sigma.=   0.02
+Atom: v      2 LYS C   v deviation=   0.22 sigma.=   0.02
+Atom: v      5 TYR CB  v deviation=  -0.45 sigma.=   0.02
+Atom: v      5 TYR CD1 v deviation=   0.25 sigma.=   0.02
+Atom: v      5 TYR CD2 v deviation=   0.21 sigma.=   0.02
+Atom: v      5 TYR CG  v deviation=   0.28 sigma.=   0.02
+Atom: v      5 TYR OH  v deviation=  -0.33 sigma.=   0.02
+Atom: v      5 TYR C   v deviation=  -0.21 sigma.=   0.02
+Atom: v      9 ASP CG  v deviation=  -0.34 sigma.=   0.02
+Atom: v     12 CYS C   v deviation=   0.28 sigma.=   0.02
+Atom: v     14 TYR CB  v deviation=   0.42 sigma.=   0.02
+Atom: v     14 TYR CG  v deviation=  -0.59 sigma.=   0.02
+Atom: v     14 TYR CZ  v deviation=  -0.21 sigma.=   0.02
+Atom: v     14 TYR OH  v deviation=   0.26 sigma.=   0.02
+Atom: v     15 PHE N   v deviation=   0.23 sigma.=   0.02
+Atom: v     15 PHE CB  v deviation=   0.21 sigma.=   0.02
+Atom: v     15 PHE CZ  v deviation=   0.32 sigma.=   0.02
+Atom: v     22 CYS C   v deviation=  -0.27 sigma.=   0.02
+Atom: v     24 GLU C   v deviation=  -0.21 sigma.=   0.02
+Atom: v     26 CYS N   v deviation=   0.25 sigma.=   0.02
+Atom: v     29 LEU C   v deviation=  -0.25 sigma.=   0.02
+Atom: v     30 LYS N   v deviation=  -0.22 sigma.=   0.02
+Atom: v     34 GLY C   v deviation=  -0.36 sigma.=   0.02
+Atom: v     37 GLN C   v deviation=   0.22 sigma.=   0.02
+Atom: v     42 TYR CD1 v deviation=   0.31 sigma.=   0.02
+Atom: v     42 TYR CE1 v deviation=  -0.36 sigma.=   0.02
+Atom: v     42 TYR CZ  v deviation=  -0.21 sigma.=   0.02
+Atom: v     42 TYR OH  v deviation=   0.27 sigma.=   0.02
+Atom: v     47 TYR CB  v deviation=  -0.34 sigma.=   0.02
+Atom: v     47 TYR CD2 v deviation=   0.28 sigma.=   0.02
+Atom: v     47 TYR CG  v deviation=   0.32 sigma.=   0.02
+Atom: v     47 TYR CZ  v deviation=  -0.21 sigma.=   0.02
+Atom: v     48 CYS C   v deviation=   0.33 sigma.=   0.02
+Atom: v     49 TYR CE2 v deviation=  -0.31 sigma.=   0.02
+Atom: v     49 TYR OH  v deviation=   0.28 sigma.=   0.02
+Atom: v     51 LEU C   v deviation=  -0.39 sigma.=   0.02
+Atom: v     52 PRO N   v deviation=   0.28 sigma.=   0.02
+Atom: v     51 LEU O   v deviation=   0.20 sigma.=   0.02
+Atom: v     52 PRO N   v deviation=   0.24 sigma.=   0.02
+Atom: v     54 HIS C   v deviation=   0.26 sigma.=   0.02
+Atom: v     59 GLY C   v deviation=   0.38 sigma.=   0.02
+Atom: v     63 CYS C   v deviation=   0.21 sigma.=   0.02
+Atom: R     47 TYR C   R deviation=   0.28 sigma.=   0.02
+Atom: Z     48 CYS C   Z deviation=   0.32 sigma.=   0.02
+Atom: W     15 PHE C   W deviation=   0.38 sigma.=   0.02
+Atom: W     16 CYS N   W deviation=  -0.22 sigma.=   0.02
+Atom: W     49 TYR C   W deviation=  -0.34 sigma.=   0.02
+Atom: k     17 GLY N   k deviation=  -0.35 sigma.=   0.02
+Atom: H     48 CYS C   H deviation=  -0.30 sigma.=   0.02
+
+ Limits of asymmetric unit      : 1.00 1.00 0.25
+ Grid spacing to be used        :   160  140  100
+ Maximuum H,K,L                 :    48   43   32
+ Minimum acceptable grid spacing:   101   90   66
+ B ARRAY FOR HESSIAN TABULATION TOO BIG
+ VALUE RESET TO MAXIMUM
+ Weight matrix    2.00000000    
+ Actual weight    2779.53613      is applied to the X-ray term
+Norm of X_ray positional gradient               0.105E+05
+Norm of Geom. positional gradient                641.
+Norm of X_ray B-factor gradient                 0.479E+05
+Norm of Geom. B-factor gradient                 0.122E+05
+Product of X_ray and Geom posit. gradients      0.123E+11
+ Cosine of angle between them                       0.013
+Product of X_ray and Geom B-fact gradients      0.879E+13
+ Cosine of angle between them                       0.329
+
+
+Residuals: XRAY=     0.2588E+09 GEOM=     0.4669E+07 TOTAL=     0.2634E+09
+ function value    263447392.    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24734     0.147     0.012
+Bond distances: others                        21264     0.032     0.016
+Bond angles  : refined atoms                  33154    14.309     1.849
+Bond angles  : others                         49126     4.366     1.791
+Torsion angles, period  1. refined             2846    26.081     5.000
+Torsion angles, period  2. refined              144    29.311     5.000
+Torsion angles, period  3. refined             3792    26.267    10.000
+Torsion angles, period  6. refined             1248    17.480    10.000
+Chiral centres: refined atoms                  3216     0.804     0.200
+Planar groups: refined atoms                  28986     0.083     0.020
+Planar groups: others                          5974     0.026     0.020
+M. chain bond B values: refined atoms         12062     5.037     0.568
+M. chain bond B values: others                12062     5.037     0.568
+M. chain angle B values: refined atoms        14682     6.645     1.037
+M. chain angle B values: others               14683     6.645     1.037
+S. chain bond B values: refined atoms         12672     4.257     0.649
+S. chain bond B values: others                12673     4.257     0.649
+S. chain angle B values: refined atoms        18472     6.072     1.197
+S. chain angle B values: others               18473     6.071     1.197
+Long range B values: refined atoms            12590     7.909     5.404
+Long range B values: others                   12591     7.909     5.404
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.4142, B  =    1.5888
+Partial structure    1: scale =     0.7713, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.10 B22 =  -0.22 B33 =   0.12 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+    ****                Things for loggraph, R factor and others                ****
+
+
+$TABLE: Cycle    1. Rfactor analysis, F distribution v resln  :
+$GRAPHS:Cycle    1. <Rfactor> v. resln :N:1,6,7,11,12:
+:Cycle    1. <Fobs> and <Fc> v. resln :N:1,4,5,9,10:
+:Cycle    1. % observed v. resln :N:1,3:
+$$
+M(4SSQ/LL) NR_used %_obs M(Fo_used) M(Fc_used) Rf_used WR_used
+NR_free M(Fo_free) M(Fc_free) Rf_free   WR_free $$
+$$
+ 0.031     405  86.30   118.1   150.6  0.31  0.33      17   122.2   174.3  0.43  0.42
+ 0.084     684  93.90   131.0   139.0  0.12  0.15      39   109.6   122.3  0.21  0.21
+ 0.138     922  98.67    94.2    91.3  0.11  0.15      46   106.3    99.9  0.14  0.17
+ 0.191    1032  98.37    78.4    72.4  0.12  0.15      57    78.7    71.4  0.17  0.21
+ 0.245    1192  98.59    64.5    58.2  0.14  0.16      66    72.5    64.9  0.18  0.21
+ 0.298    1260  97.30    51.0    46.1  0.15  0.16      75    53.6    47.3  0.16  0.17
+ 0.352    1380  96.33    41.4    36.5  0.17  0.18      64    41.6    36.1  0.20  0.20
+ 0.405    1475  96.88    36.2    32.5  0.17  0.17      76    36.1    32.1  0.21  0.20
+ 0.459    1538  96.63    31.5    28.9  0.17  0.17      96    32.0    28.5  0.19  0.19
+ 0.513    1616  95.34    27.6    25.8  0.18  0.17      84    26.6    23.9  0.21  0.19
+ 0.566    1696  94.68    24.2    23.1  0.19  0.18      84    20.9    19.0  0.23  0.22
+ 0.620    1729  94.12    22.5    21.9  0.20  0.18     112    22.8    21.8  0.22  0.19
+ 0.673    1796  94.21    21.1    20.3  0.20  0.18     106    20.3    19.7  0.22  0.20
+ 0.727    1873  93.28    20.1    19.3  0.20  0.18      99    19.4    17.7  0.24  0.21
+ 0.780    1895  91.66    18.3    17.9  0.21  0.19      95    19.4    18.3  0.20  0.18
+ 0.834    1859  87.09    16.5    16.3  0.23  0.21     104    18.0    18.1  0.23  0.19
+ 0.887    1868  84.19    14.3    14.3  0.25  0.22      97    14.3    13.8  0.29  0.27
+ 0.941    1821  80.46    12.7    12.8  0.26  0.22      94    12.3    12.7  0.26  0.24
+ 0.994    1862  79.72    11.5    11.8  0.28  0.25      99    11.8    11.6  0.31  0.29
+ 1.048    1495  63.32    10.7    11.0  0.31  0.27      93    10.5    11.0  0.31  0.28
+$$
+
+    ****                      Fom and SigmaA vs resolution                      ****
+
+ $TABLE: Cycle    1. FSC and  Fom(<cos(DelPhi)>-acentric, centric, overall v resln:
+ $GRAPHS:Cycle    1. M(Fom) v. resln :N:1,3,5,7,8,9,10,11,12:
+ $$
+ <4SSQ/LL> NREFa  FOMa  NREFc FOMc NREFall FOMall  SigmaA_Fc1 FSCfree  FSCwork CorrFoFcFree CorrFoFcWork$$
+ $$
+  0.0308    264   0.783    141   0.630    405   0.730  0.820  0.9841  0.9818  0.9418  0.9382
+  0.0843    531   0.886    153   0.785    684   0.864  0.915  0.9822  0.9930  0.9455  0.9779
+  0.1378    749   0.913    173   0.814    922   0.894  1.004  0.9873  0.9923  0.9373  0.9735
+  0.1913    874   0.913    158   0.831   1032   0.901  1.052  0.9847  0.9923  0.9460  0.9709
+  0.2449   1025   0.894    167   0.829   1192   0.885  1.064  0.9855  0.9907  0.9481  0.9685
+  0.2984   1095   0.893    165   0.862   1260   0.889  1.067  0.9879  0.9884  0.9271  0.9584
+  0.3519   1222   0.892    158   0.823   1380   0.884  1.066  0.9809  0.9852  0.9096  0.9472
+  0.4055   1319   0.878    156   0.856   1475   0.876  1.049  0.9754  0.9845  0.8740  0.9416
+  0.4590   1386   0.890    152   0.813   1538   0.882  1.024  0.9784  0.9816  0.9049  0.9267
+  0.5125   1463   0.885    153   0.807   1616   0.878  1.000  0.9731  0.9799  0.8678  0.9214
+  0.5660   1544   0.883    152   0.848   1696   0.880  0.971  0.9648  0.9762  0.8623  0.9045
+  0.6196   1583   0.870    146   0.849   1729   0.868  0.953  0.9709  0.9747  0.8693  0.9015
+  0.6731   1651   0.856    145   0.815   1796   0.853  0.952  0.9657  0.9740  0.8687  0.8965
+  0.7266   1734   0.861    139   0.828   1873   0.859  0.946  0.9670  0.9745  0.8560  0.8907
+  0.7802   1754   0.862    141   0.820   1895   0.859  0.934  0.9754  0.9711  0.9004  0.8766
+  0.8337   1734   0.850    125   0.799   1859   0.846  0.904  0.9699  0.9651  0.8353  0.8458
+  0.8872   1737   0.820    131   0.741   1868   0.814  0.870  0.9431  0.9615  0.7040  0.8306
+  0.9407   1700   0.813    121   0.742   1821   0.808  0.852  0.9536  0.9551  0.7432  0.7847
+  0.9943   1733   0.768    129   0.714   1862   0.764  0.811  0.9386  0.9483  0.6484  0.7606
+  1.0478   1394   0.746    101   0.609   1495   0.737  0.778  0.9343  0.9417  0.5931  0.7270
+ $$
+Resolution limits                    =     15.830     0.965
+Number of used reflections           =      29398
+Percentage observed                  =    89.4535
+Percentage of free reflections       =     5.1708
+Overall R factor                     =     0.1761
+Free R factor                        =     0.2100
+Average Fourier shell correlation    =     0.9730
+AverageFree Fourier shell correlation=     0.9673
+Overall weighted R factor            =     0.1742
+Free weighted R factor               =     0.2009
+Overall weighted R2 factor           =     0.2015
+Free weighted R2 factor              =     0.2363
+Average correlation coefficient      =     0.8847
+Overall correlation coefficient      =     0.9702
+Free correlation coefficient         =     0.9471
+DPI based on free R factor           =     0.1954
+Overall figure of merit              =     0.8489
+ML based su of positional parameters =     0.5189
+ML based su of thermal parameters    =     9.2120
+-----------------------------------------------------------------------------
+ iters          600   9.04878470E-05   4.11080663E-07  0.720647514       5.70432348E-07
+ Not converging with gamma equal    0.00000000    
+ Trying gamma equal    5.24999984E-02   0.00000000    
+ Gamma decreased to    4.19999994E-02
+  Iterations           84
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    5.15741296E-03   1.37364721      0.108964980    
+   263447392.       0.00000000       1.00000000       1.00000000     T
+ fvalues    93101.2266       4669165.00       263447392.       1.00000003E+32
+
+
+     CGMAT cycle number =        2
+
+ B ARRAY FOR HESSIAN TABULATION TOO BIG
+ VALUE RESET TO MAXIMUM
+ Weight matrix    2.00000000    
+ Actual weight    5599.44775      is applied to the X-ray term
+
+
+ function value    574169472.    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24734     0.148     0.012
+Bond distances: others                        21264     0.032     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.3894, B  =    1.8004
+Partial structure    1: scale =     0.8041, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.21 B33 =   0.10 B12 =   0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.2351
+Free R factor                        =     0.2551
+Average Fourier shell correlation    =     0.9466
+AverageFree Fourier shell correlation=     0.9442
+Average correlation coefficient      =     0.7727
+Overall figure of merit              =     0.7861
+-----------------------------------------------------------------------------
+ Gamma decreased to    3.24545428E-02
+  Iterations           93
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts   -5.28417993E-03   1.40981388      0.123481609    
+   574169472.       263447392.      0.618034005      0.618034005     T
+ fvalues    101623.266       5135282.50       574169472.       263447392.    
+
+
+     CGMAT cycle number =        3

@@ -1,0 +1,2005 @@
+refmac executable: ../refmac5_newhess
+<html>
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<html> <!-- CCP4 HTML LOGFILE -->
+<hr>
+<!--SUMMARY_END--></FONT></B>
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<pre>
+ 
+ ###############################################################
+ ###############################################################
+ ###############################################################
+ ### CCP4 8.0.019: Refmac          version 5.8.0404 : 12/20/22##
+ ###############################################################
+ User: jamesh  Run date: 29/ 4/2026 Run time: 16:39:28 
+
+
+ Please reference: Collaborative Computational Project, Number 4. 2011.
+ "Overview of the CCP4 suite and current developments". Acta Cryst. D67, 235-242.
+ as well as any specific reference in the program write-up.
+
+<!--SUMMARY_END--></FONT></B>
+ $TEXT:Reference1: $$ Primary reference $$ 
+   "Overview of refinement procedures within REFMAC5: utilizing data from different sources"
+   O.Kovalevskiy, R.A.Nicholls, F.Long, G.N.Murshudov,(2018) 
+   Acta Crystallogr. D74, 492-505
+
+ $$
+ $SUMMARY :Reference1:  $$ Refmac: $$
+ :TEXT:Reference1: $$
+
+ $TEXT:Reference1: $$ Primary reference for EM $$ 
+   "Current approaches for the fitting and refinement of atomic models into cryo-EM maps using CCP-EM
+   R.A. Nicholls, M. Tykac, O.Kovalevskiy, G.N.Murshudov,(2018) 
+   Acta Crystallogr. D74, 215-227
+
+ $$
+ $SUMMARY :Reference2:  $$ Refmac: $$
+ :TEXT:Reference1: $$
+
+ $TEXT:Reference1: $$ Secondary reference $$ 
+   "REFMAC5 for the refinement of macromolecular crystal structures:"
+   G.N.Murshudov, P.Skubak, A.A.Lebedev, N.S.Pannu, R.A.Steiner, R.A.Nicholls, M.D.Winn, F.Long and A.A.Vagin,(2011) 
+   Acta Crystallogr. D67, 355-367
+
+ $$
+ $SUMMARY :Reference3:  $$ Refmac: $$
+ :TEXT:Reference1: $$
+
+ $TEXT:Reference2: $$ Secondary reference $$ 
+   "Refinement of Macromolecular Structures by the  Maximum-Likelihood Method:"
+   G.N. Murshudov, A.A.Vagin and E.J.Dodson,(1997)
+   Acta Crystallogr. D53, 240-255
+   EU  Validation contract: BIO2CT-92-0524
+
+ $$
+ $SUMMARY :Reference4:  $$ Refmac: $$
+ :TEXT:Reference2: $$
+
+  Data line--- LABIN FP=FP SIGFP=SIGFP FPART1=Fpart PHIP1=PHIpart FREE=FreeR_flag
+  Data line--- solvent no
+  Data line--- weight matrix 2
+  Data line--- scpart 1
+  Data line--- make hout Y
+  Data line--- make hydr Y
+  Data line--- DAMP 0.5 0.5 0.5
+  Data line--- NCYC 5
+  Data line--- END
+
+ OPENED INPUT MTZ FILE 
+ Logical Name: HKLIN   Filename: ../refme_real.mtz 
+
+
+    ****                     Input and Default parameters#                      ****
+
+
+Input coordinate file.  Logical name - XYZIN actual file name  - ../gt48.pdb
+Output coordinate file. Logical name - XYZOUT actual file name - refmacout.pdb
+Input reflection file.  Logical name - HKLIN actual file name  - ../refme_real.mtz
+Output reflection file. Logical name - HKLOUT actual file name - ./refmacout.mtz
+
+Cell from mtz :    45.900    40.700    30.100    90.000    90.000    90.000
+Space group from mtz: number -   19; name - P 21 21 21
+
+  Refinement type                        : Restrained
+
+    ****                           Makecif parameters                           ****
+
+Dictionary files for restraints : /programs/ccp4-8.0/lib/data/monomers/mon*cif
+Parameters for neW entry and VDW: /programs/ccp4-8.0/lib/data/monomers/ener_lib.cif
+    Apart from amino acids and DNA/RNA all monomers will be checked to see if atom names and connectivity is correct
+    Hydrogens in input coordinate file will be kept
+    hydrogens will be written to the output file
+    Links between monomers will be checked. Only those links present in the coordinate file will be used
+    Standard sugar links will be analysed and used
+    For new ligands "ideal restraint" values will be taken from the energetic libary ener_lib.cif
+    Symmetry related links will be analysed and used
+    Cis peptides will be found and used automatically
+
+
+  Residual                               : Rice Maximum Likelihood for Fs
+
+    ****                    Least-square scaling parameters                     ****
+
+Overall scale
+Overall B value
+Overall anisotropic B with tr(B) = 0.0
+
+
+    ****                 Map sharpening parameters and methods                  ****
+
+No map sharpening will be performed
+
+  Method of minimisation                 : Sparse Matrix
+  Experimental sigmas used for weighting
+  Number of Bins and width:    20       0.0537
+  Refinement of individual isotropic Bfactors
+  Refinement resln        :    30.4525  0.9647
+  Estimated number of reflections :      46233
+  Free R exclusion - flag equals:     0
+  Weighting by comparison of trace of matrix
+  Weighting parameters   :     2.0000
+  Refinement cycles       :          5
+  Scaling type                           :
+          Wilson scaling type with Guassians
+
+  Estimation of D/Sigma in resolution bins
+  using  free set of reflns with experimental sigmas
+  using  free set of reflns with experimental sigmas
+
+  Number of external partial structures   1
+ Partial structures flagged 1 scaled independently from FC
+  Scaling and SigmaA resln:    30.4525  0.9647
+
+  Damping factors:     0.5000  0.5000  0.5000
+
+
+    ****                    Geometry restraints and weights                     ****
+
+
+                                              Sigma:
+ Bonding distances
+          Weight =  1.00
+
+ Bond angles
+          Weight =  1.00
+
+ Planar groups (all and main chain)
+          WEIGHT= 1.00 1.00
+
+ Chiral centers
+          Weight= 1.00
+
+ NON-BONDED CONTACTS
+          Overall weight                          =  1.00
+          Sigma for simple VDW                    =  0.20
+          Sigma for VDW trhough torsion angle     =  0.20
+          Sigma for HBOND                         =  0.20
+          Sigma for metal-ion                     =  0.20
+          Sigma for DUMMY and other atom          =  0.30
+          Distance for donor-accepetor = vdw1+vdw2+(-0.30)
+          Distance for acceptor - H    = vdw1+     ( 0.10)
+          VDW distance through torsion = vdw1+vdw2+(-0.30)
+          Distance for DUMMY-others    = vdw1+vdw2+(-0.70)
+
+ TORSION ANGLES
+          Weight= 1.00
+
+ THERMAL FACTORS
+          Weight= 1.00
+     Main chain bond (1-2 neighbour)          1.5A**2
+     Main chain angle (1-3 neighbour)         2.0A**2
+     Side chain bond                          3.0A**2
+     Side chain angle                         4.5A**2
+
+ RESTRAINTS AGAINST EXCESSIVE SHIFTS
+     Positional parameters                   0.00A
+     Thermal parameters                      0.00A
+     Occupancy parameters                    0.00
+
+ RADIUS OF CONFIDENCE
+     Positional parameters 0.00A
+     Thermal parameters    0.00A**2
+     Occupancy parameters  0.00
+
+Monitoring style is "MEDIUM". Complete information will be printed out in the
+first and last cycle. In all other cycles minimum information will be printed out
+Sigma cutoffs for printing out outliers
+If deviation of restraint parameter > alpha*sigma then information will be printed out
+Distance outliers      10.000
+Angle outliers         10.000
+Torsion outliers       10.000
+Chiral volume outliers 10.000
+Plane outliers         10.000
+Non-bonding outliers   10.000
+B value  outliers      10.000
+---------------------------------------------------------------
+
+ Input file :../gt48.pdb
+  NUMBER OF MONOMERS IN THE LIBRARY          : 35204
+                with complete description    : 35204
+  NUMBER OF MODIFICATIONS                    :   127
+  NUMBER OF LINKS                            :   109
+  I am reading libraries. Please wait.
+      - energy parameters
+      - monomer"s description (links & mod )
+  set_mod
+  Number of atoms    :   45762
+  Number of residues :    3330
+  Number of chains   :      49
+ ---------
+  I am reading library. Please wait.
+                mon_lib.cif
+
+
+                ******Default connectivity*******
+
+
+                    **** Automatic generation of links ****
+
+   Link info given in this sectoion is for information only
+   If you want to use this links then either add them into the pdb/mmcif file or use make link yes option
+
+
+ Status     Link   Mon1  At1  alt1  ch1   res1  Mon2  At2  alt2  Ch2   Res2  distM   distI
+Existing:   disulf  CYS   SG    A  A       12  CYS   SG    A  A       63   1.968   2.031
+Existing:   disulf  CYS   SG    A  A       16  CYS   SG    A  A       36   2.046   2.031
+Existing:   disulf  CYS   SG    A  A       22  CYS   SG    A  A       46   2.046   2.031
+Existing:   disulf  CYS   SG    A  A       26  CYS   SG    A  A       48   2.007   2.031
+Existing:   disulf  CYS   SG    B  B       12  CYS   SG    B  B       63   2.039   2.031
+Existing:   disulf  CYS   SG    B  B       16  CYS   SG    B  B       36   2.003   2.031
+Existing:   disulf  CYS   SG    B  B       22  CYS   SG    B  B       46   2.044   2.031
+Existing:   disulf  CYS   SG    B  B       26  CYS   SG    B  B       48   2.036   2.031
+Existing:   disulf  CYS   SG    C  C       12  CYS   SG    C  C       63   2.066   2.031
+Existing:   disulf  CYS   SG    C  C       16  CYS   SG    C  C       36   2.056   2.031
+Existing:   disulf  CYS   SG    C  C       22  CYS   SG    C  C       46   2.033   2.031
+Existing:   disulf  CYS   SG    C  C       26  CYS   SG    C  C       48   2.034   2.031
+Existing:   disulf  CYS   SG    D  D       12  CYS   SG    D  D       63   2.028   2.031
+Existing:   disulf  CYS   SG    D  D       16  CYS   SG    D  D       36   2.053   2.031
+Existing:   disulf  CYS   SG    D  D       22  CYS   SG    D  D       46   2.085   2.031
+Existing:   disulf  CYS   SG    D  D       26  CYS   SG    D  D       48   1.957   2.031
+Existing:   disulf  CYS   SG    E  E       12  CYS   SG    E  E       63   2.084   2.031
+Existing:   disulf  CYS   SG    E  E       16  CYS   SG    E  E       36   2.004   2.031
+Existing:   disulf  CYS   SG    E  E       22  CYS   SG    E  E       46   1.921   2.031
+Existing:   disulf  CYS   SG    E  E       26  CYS   SG    E  E       48   1.952   2.031
+Existing:   disulf  CYS   SG    F  F       12  CYS   SG    F  F       63   1.966   2.031
+Existing:   disulf  CYS   SG    F  F       16  CYS   SG    F  F       36   2.057   2.031
+Existing:   disulf  CYS   SG    F  F       22  CYS   SG    F  F       46   2.042   2.031
+Existing:   disulf  CYS   SG    F  F       26  CYS   SG    F  F       48   1.972   2.031
+Existing:   disulf  CYS   SG    G  G       12  CYS   SG    G  G       63   2.049   2.031
+Existing:   disulf  CYS   SG    G  G       16  CYS   SG    G  G       36   2.053   2.031
+Existing:   disulf  CYS   SG    G  G       22  CYS   SG    G  G       46   2.366   2.031
+Existing:   disulf  CYS   SG    G  G       26  CYS   SG    G  G       48   1.991   2.031
+Existing:   disulf  CYS   SG    H  H       12  CYS   SG    H  H       63   2.058   2.031
+Existing:   disulf  CYS   SG    H  H       16  CYS   SG    H  H       36   1.860   2.031
+Existing:   disulf  CYS   SG    H  H       22  CYS   SG    H  H       46   1.994   2.031
+Existing:   disulf  CYS   SG    H  H       26  CYS   SG    H  H       48   2.005   2.031
+Existing:   disulf  CYS   SG    I  I       12  CYS   SG    I  I       63   2.065   2.031
+Existing:   disulf  CYS   SG    I  I       16  CYS   SG    I  I       36   2.035   2.031
+Existing:   disulf  CYS   SG    I  I       22  CYS   SG    I  I       46   2.034   2.031
+Existing:   disulf  CYS   SG    I  I       26  CYS   SG    I  I       48   2.061   2.031
+Existing:   disulf  CYS   SG    J  J       12  CYS   SG    J  J       63   2.029   2.031
+Existing:   disulf  CYS   SG    J  J       16  CYS   SG    J  J       36   2.022   2.031
+Existing:   disulf  CYS   SG    J  J       22  CYS   SG    J  J       46   2.024   2.031
+Existing:   disulf  CYS   SG    J  J       26  CYS   SG    J  J       48   2.047   2.031
+Existing:   disulf  CYS   SG    K  K       12  CYS   SG    K  K       63   2.033   2.031
+Existing:   disulf  CYS   SG    K  K       16  CYS   SG    K  K       36   2.028   2.031
+Existing:   disulf  CYS   SG    K  K       22  CYS   SG    K  K       46   2.027   2.031
+Existing:   disulf  CYS   SG    K  K       26  CYS   SG    K  K       48   2.041   2.031
+Existing:   disulf  CYS   SG    L  L       12  CYS   SG    L  L       63   2.058   2.031
+Existing:   disulf  CYS   SG    L  L       16  CYS   SG    L  L       36   2.019   2.031
+Existing:   disulf  CYS   SG    L  L       22  CYS   SG    L  L       46   2.043   2.031
+Existing:   disulf  CYS   SG    L  L       26  CYS   SG    L  L       48   2.063   2.031
+Existing:   disulf  CYS   SG    M  M       12  CYS   SG    M  M       63   2.057   2.031
+Existing:   disulf  CYS   SG    M  M       16  CYS   SG    M  M       36   1.892   2.031
+Existing:   disulf  CYS   SG    M  M       22  CYS   SG    M  M       46   2.023   2.031
+Existing:   disulf  CYS   SG    M  M       26  CYS   SG    M  M       48   2.077   2.031
+Existing:   disulf  CYS   SG    N  N       12  CYS   SG    N  N       63   2.007   2.031
+Existing:   disulf  CYS   SG    N  N       16  CYS   SG    N  N       36   2.053   2.031
+Existing:   disulf  CYS   SG    N  N       22  CYS   SG    N  N       46   1.916   2.031
+Existing:   disulf  CYS   SG    N  N       26  CYS   SG    N  N       48   2.072   2.031
+Existing:   disulf  CYS   SG    O  O       12  CYS   SG    O  O       63   1.967   2.031
+Existing:   disulf  CYS   SG    O  O       16  CYS   SG    O  O       36   2.039   2.031
+Existing:   disulf  CYS   SG    O  O       22  CYS   SG    O  O       46   2.038   2.031
+Existing:   disulf  CYS   SG    O  O       26  CYS   SG    O  O       48   2.075   2.031
+Existing:   disulf  CYS   SG    P  P       12  CYS   SG    P  P       63   2.050   2.031
+Existing:   disulf  CYS   SG    P  P       16  CYS   SG    P  P       36   2.031   2.031
+Existing:   disulf  CYS   SG    P  P       22  CYS   SG    P  P       46   2.039   2.031
+Existing:   disulf  CYS   SG    P  P       26  CYS   SG    P  P       48   2.041   2.031
+Existing:   disulf  CYS   SG    Q  Q       12  CYS   SG    Q  Q       63   2.091   2.031
+Existing:   disulf  CYS   SG    Q  Q       16  CYS   SG    Q  Q       36   2.047   2.031
+Existing:   disulf  CYS   SG    Q  Q       22  CYS   SG    Q  Q       46   2.019   2.031
+Existing:   disulf  CYS   SG    Q  Q       26  CYS   SG    Q  Q       48   2.043   2.031
+Existing:   disulf  CYS   SG    R  R       12  CYS   SG    R  R       63   2.018   2.031
+Existing:   disulf  CYS   SG    R  R       16  CYS   SG    R  R       36   2.045   2.031
+Existing:   disulf  CYS   SG    R  R       22  CYS   SG    R  R       46   2.042   2.031
+Existing:   disulf  CYS   SG    R  R       26  CYS   SG    R  R       48   2.046   2.031
+Existing:   disulf  CYS   SG    S  S       12  CYS   SG    S  S       63   2.053   2.031
+Existing:   disulf  CYS   SG    S  S       16  CYS   SG    S  S       36   2.031   2.031
+Existing:   disulf  CYS   SG    S  S       22  CYS   SG    S  S       46   2.026   2.031
+Existing:   disulf  CYS   SG    S  S       26  CYS   SG    S  S       48   1.999   2.031
+Existing:   disulf  CYS   SG    T  T       12  CYS   SG    T  T       63   2.037   2.031
+Existing:   disulf  CYS   SG    T  T       16  CYS   SG    T  T       36   2.043   2.031
+Existing:   disulf  CYS   SG    T  T       22  CYS   SG    T  T       46   2.036   2.031
+Existing:   disulf  CYS   SG    T  T       26  CYS   SG    T  T       48   2.063   2.031
+Existing:   disulf  CYS   SG    U  U       12  CYS   SG    U  U       63   2.033   2.031
+Existing:   disulf  CYS   SG    U  U       16  CYS   SG    U  U       36   1.884   2.031
+Existing:   disulf  CYS   SG    U  U       22  CYS   SG    U  U       46   2.036   2.031
+Existing:   disulf  CYS   SG    U  U       26  CYS   SG    U  U       48   2.162   2.031
+Existing:   disulf  CYS   SG    V  V       12  CYS   SG    V  V       63   1.985   2.031
+Existing:   disulf  CYS   SG    V  V       16  CYS   SG    V  V       36   2.025   2.031
+Existing:   disulf  CYS   SG    V  V       22  CYS   SG    V  V       46   2.031   2.031
+Existing:   disulf  CYS   SG    V  V       26  CYS   SG    V  V       48   1.992   2.031
+Existing:   disulf  CYS   SG    W  W       12  CYS   SG    W  W       63   2.049   2.031
+Existing:   disulf  CYS   SG    W  W       16  CYS   SG    W  W       36   2.037   2.031
+Existing:   disulf  CYS   SG    W  W       22  CYS   SG    W  W       46   2.039   2.031
+Existing:   disulf  CYS   SG    W  W       26  CYS   SG    W  W       48   2.058   2.031
+Existing:   disulf  CYS   SG    X  X       12  CYS   SG    X  X       63   1.977   2.031
+Existing:   disulf  CYS   SG    X  X       16  CYS   SG    X  X       36   2.042   2.031
+Existing:   disulf  CYS   SG    X  X       22  CYS   SG    X  X       46   2.044   2.031
+Existing:   disulf  CYS   SG    X  X       26  CYS   SG    X  X       48   1.986   2.031
+Existing:   disulf  CYS   SG    Y  Y       12  CYS   SG    Y  Y       63   2.067   2.031
+Existing:   disulf  CYS   SG    Y  Y       16  CYS   SG    Y  Y       36   2.052   2.031
+Existing:   disulf  CYS   SG    Y  Y       22  CYS   SG    Y  Y       46   2.039   2.031
+Existing:   disulf  CYS   SG    Y  Y       26  CYS   SG    Y  Y       48   2.021   2.031
+Existing:   disulf  CYS   SG    Z  Z       12  CYS   SG    Z  Z       63   2.052   2.031
+Existing:   disulf  CYS   SG    Z  Z       16  CYS   SG    Z  Z       36   2.047   2.031
+Existing:   disulf  CYS   SG    Z  Z       22  CYS   SG    Z  Z       46   2.039   2.031
+Existing:   disulf  CYS   SG    Z  Z       26  CYS   SG    Z  Z       48   2.029   2.031
+Existing:   disulf  CYS   SG    a  a       12  CYS   SG    a  a       63   2.048   2.031
+Existing:   disulf  CYS   SG    a  a       16  CYS   SG    a  a       36   2.022   2.031
+Existing:   disulf  CYS   SG    a  a       22  CYS   SG    a  a       46   2.009   2.031
+Existing:   disulf  CYS   SG    a  a       26  CYS   SG    a  a       48   2.065   2.031
+Existing:   disulf  CYS   SG    b  b       12  CYS   SG    b  b       63   2.018   2.031
+Existing:   disulf  CYS   SG    b  b       16  CYS   SG    b  b       36   2.055   2.031
+Existing:   disulf  CYS   SG    b  b       22  CYS   SG    b  b       46   2.045   2.031
+Existing:   disulf  CYS   SG    b  b       26  CYS   SG    b  b       48   2.016   2.031
+Existing:   disulf  CYS   SG    c  c       12  CYS   SG    c  c       63   2.090   2.031
+Existing:   disulf  CYS   SG    c  c       16  CYS   SG    c  c       36   2.038   2.031
+Existing:   disulf  CYS   SG    c  c       22  CYS   SG    c  c       46   2.046   2.031
+Existing:   disulf  CYS   SG    c  c       26  CYS   SG    c  c       48   2.052   2.031
+Existing:   disulf  CYS   SG    d  d       12  CYS   SG    d  d       63   2.023   2.031
+Existing:   disulf  CYS   SG    d  d       16  CYS   SG    d  d       36   2.045   2.031
+Existing:   disulf  CYS   SG    d  d       22  CYS   SG    d  d       46   1.993   2.031
+Existing:   disulf  CYS   SG    d  d       26  CYS   SG    d  d       48   2.040   2.031
+Existing:   disulf  CYS   SG    e  e       12  CYS   SG    e  e       63   2.033   2.031
+Existing:   disulf  CYS   SG    e  e       16  CYS   SG    e  e       36   1.994   2.031
+Existing:   disulf  CYS   SG    e  e       22  CYS   SG    e  e       46   2.065   2.031
+Existing:   disulf  CYS   SG    e  e       26  CYS   SG    e  e       48   2.031   2.031
+Existing:   disulf  CYS   SG    f  f       12  CYS   SG    f  f       63   2.045   2.031
+Existing:   disulf  CYS   SG    f  f       16  CYS   SG    f  f       36   2.030   2.031
+Existing:   disulf  CYS   SG    f  f       22  CYS   SG    f  f       46   2.045   2.031
+Existing:   disulf  CYS   SG    f  f       26  CYS   SG    f  f       48   2.076   2.031
+Existing:   disulf  CYS   SG    g  g       12  CYS   SG    g  g       63   1.977   2.031
+Existing:   disulf  CYS   SG    g  g       16  CYS   SG    g  g       36   2.046   2.031
+Existing:   disulf  CYS   SG    g  g       22  CYS   SG    g  g       46   2.046   2.031
+Existing:   disulf  CYS   SG    g  g       26  CYS   SG    g  g       48   2.100   2.031
+Existing:   disulf  CYS   SG    h  h       12  CYS   SG    h  h       63   2.032   2.031
+Existing:   disulf  CYS   SG    h  h       16  CYS   SG    h  h       36   2.051   2.031
+Existing:   disulf  CYS   SG    h  h       22  CYS   SG    h  h       46   2.043   2.031
+Existing:   disulf  CYS   SG    h  h       26  CYS   SG    h  h       48   2.040   2.031
+Existing:   disulf  CYS   SG    i  i       12  CYS   SG    i  i       63   2.019   2.031
+Existing:   disulf  CYS   SG    i  i       16  CYS   SG    i  i       36   2.082   2.031
+Existing:   disulf  CYS   SG    i  i       22  CYS   SG    i  i       46   2.037   2.031
+Existing:   disulf  CYS   SG    i  i       26  CYS   SG    i  i       48   1.852   2.031
+Existing:   disulf  CYS   SG    j  j       12  CYS   SG    j  j       63   2.025   2.031
+Existing:   disulf  CYS   SG    j  j       16  CYS   SG    j  j       36   2.021   2.031
+Existing:   disulf  CYS   SG    j  j       22  CYS   SG    j  j       46   2.026   2.031
+Existing:   disulf  CYS   SG    j  j       26  CYS   SG    j  j       48   2.043   2.031
+Existing:   disulf  CYS   SG    k  k       12  CYS   SG    k  k       63   2.024   2.031
+Existing:   disulf  CYS   SG    k  k       16  CYS   SG    k  k       36   2.051   2.031
+Existing:   disulf  CYS   SG    k  k       22  CYS   SG    k  k       46   2.044   2.031
+Existing:   disulf  CYS   SG    k  k       26  CYS   SG    k  k       48   2.036   2.031
+Existing:   disulf  CYS   SG    l  l       12  CYS   SG    l  l       63   2.034   2.031
+Existing:   disulf  CYS   SG    l  l       16  CYS   SG    l  l       36   2.028   2.031
+Existing:   disulf  CYS   SG    l  l       22  CYS   SG    l  l       46   2.062   2.031
+Existing:   disulf  CYS   SG    l  l       26  CYS   SG    l  l       48   2.026   2.031
+Existing:   disulf  CYS   SG    m  m       12  CYS   SG    m  m       63   2.047   2.031
+Existing:   disulf  CYS   SG    m  m       16  CYS   SG    m  m       36   2.045   2.031
+Existing:   disulf  CYS   SG    m  m       22  CYS   SG    m  m       46   2.025   2.031
+Existing:   disulf  CYS   SG    m  m       26  CYS   SG    m  m       48   2.051   2.031
+Existing:   disulf  CYS   SG    n  n       12  CYS   SG    n  n       63   1.979   2.031
+Existing:   disulf  CYS   SG    n  n       16  CYS   SG    n  n       36   2.029   2.031
+Existing:   disulf  CYS   SG    n  n       22  CYS   SG    n  n       46   2.024   2.031
+Existing:   disulf  CYS   SG    n  n       26  CYS   SG    n  n       48   2.051   2.031
+Existing:   disulf  CYS   SG    o  o       12  CYS   SG    o  o       63   2.011   2.031
+Existing:   disulf  CYS   SG    o  o       16  CYS   SG    o  o       36   2.034   2.031
+Existing:   disulf  CYS   SG    o  o       22  CYS   SG    o  o       46   2.070   2.031
+Existing:   disulf  CYS   SG    o  o       26  CYS   SG    o  o       48   2.052   2.031
+Existing:   disulf  CYS   SG    p  p       12  CYS   SG    p  p       63   2.027   2.031
+Existing:   disulf  CYS   SG    p  p       16  CYS   SG    p  p       36   2.011   2.031
+Existing:   disulf  CYS   SG    p  p       22  CYS   SG    p  p       46   2.042   2.031
+Existing:   disulf  CYS   SG    p  p       26  CYS   SG    p  p       48   2.038   2.031
+Existing:   disulf  CYS   SG    q  q       12  CYS   SG    q  q       63   2.012   2.031
+Existing:   disulf  CYS   SG    q  q       16  CYS   SG    q  q       36   2.050   2.031
+Existing:   disulf  CYS   SG    q  q       22  CYS   SG    q  q       46   2.020   2.031
+Existing:   disulf  CYS   SG    q  q       26  CYS   SG    q  q       48   1.967   2.031
+Existing:   disulf  CYS   SG    r  r       12  CYS   SG    r  r       63   2.058   2.031
+Existing:   disulf  CYS   SG    r  r       16  CYS   SG    r  r       36   2.090   2.031
+Existing:   disulf  CYS   SG    r  r       22  CYS   SG    r  r       46   2.031   2.031
+Existing:   disulf  CYS   SG    r  r       26  CYS   SG    r  r       48   2.053   2.031
+Existing:   disulf  CYS   SG    s  s       12  CYS   SG    s  s       63   1.986   2.031
+Existing:   disulf  CYS   SG    s  s       16  CYS   SG    s  s       36   2.081   2.031
+Existing:   disulf  CYS   SG    s  s       22  CYS   SG    s  s       46   2.014   2.031
+Existing:   disulf  CYS   SG    s  s       26  CYS   SG    s  s       48   2.021   2.031
+Existing:   disulf  CYS   SG    t  t       12  CYS   SG    t  t       63   2.025   2.031
+Existing:   disulf  CYS   SG    t  t       16  CYS   SG    t  t       36   2.060   2.031
+Existing:   disulf  CYS   SG    t  t       22  CYS   SG    t  t       46   2.042   2.031
+Existing:   disulf  CYS   SG    t  t       26  CYS   SG    t  t       48   2.065   2.031
+Existing:   disulf  CYS   SG    u  u       12  CYS   SG    u  u       63   2.046   2.031
+Existing:   disulf  CYS   SG    u  u       16  CYS   SG    u  u       36   2.049   2.031
+Existing:   disulf  CYS   SG    u  u       22  CYS   SG    u  u       46   2.040   2.031
+Existing:   disulf  CYS   SG    u  u       26  CYS   SG    u  u       48   2.041   2.031
+Existing:   disulf  CYS   SG    v  v       12  CYS   SG    v  v       63   2.031   2.031
+Existing:   disulf  CYS   SG    v  v       16  CYS   SG    v  v       36   1.988   2.031
+Existing:   disulf  CYS   SG    v  v       22  CYS   SG    v  v       46   2.061   2.031
+Existing:   disulf  CYS   SG    v  v       26  CYS   SG    v  v       48   2.039   2.031
+  In create description
+  --------------------------------
+  --- title of input coord file ---
+
+  PDB_code:xxxx
+  PDB_name:----
+  PDB_date:01-SEP-25
+  --------------------------------
+  Number of chains                  :      49
+  Total number of monomers          :    3330
+  Number of atoms                   :   45762
+  Number of missing atoms           :       0
+  Number of rebuilt atoms           :       0
+  Number of unknown atoms           :       0
+  Number of deleted atoms           :       0
+
+  Number of bonds restraints    :   46176
+  Number of angles restraints   :   82992
+  Number of torsions restraints :   20400
+  Number of chiralities         :    3216
+  Number of planar groups       :    8064
+
+ Scattering factors file : /programs/ccp4-8.0/lib/data/atomsf.lib
+
+
+_ccp4_form_factor.scat_method    'Sum of Gaussians'
+_ccp4_form_factor.scat_data_source  X-ray
+
+
+ loop_
+     _atom_type_symbol
+     _atom_type_scat_Cromer_Mann_a1
+     _atom_type_scat_Cromer_Mann_b1
+     _atom_type_scat_Cromer_Mann_a2
+     _atom_type_scat_Cromer_Mann_b2
+     _atom_type_scat_Cromer_Mann_a3
+     _atom_type_scat_Cromer_Mann_b3
+     _atom_type_scat_Cromer_Mann_a4
+     _atom_type_scat_Cromer_Mann_b4
+     _atom_type_scat_Cromer_Mann_c
+
+
+  N     12.2220   0.0057   3.1346   9.8933   2.0141  28.9975   1.1672   0.5826 -11.5379
+  C      2.3103  20.8439   1.0201  10.2075   1.5888   0.5687   0.8651  51.6512   0.2156
+  O      3.0487  13.2771   2.2870   5.7011   1.5464   0.3239   0.8671  32.9089   0.2508
+  H      0.4930  10.5109   0.3229  26.1257   0.1402   3.1424   0.0408  57.7997   0.0030
+  S      6.9054   1.4679   5.2035  22.2151   1.4379   0.2536   1.5863  56.1720   0.8669
+
+
+ Number of distances         :           0
+ Number of angles            :           0
+ Number of torsions          :           0
+ Number of planes            :           0
+ Number of chirals           :           0
+ Number of intervals         :           0
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+                        Standard  External       All
+                Bonds:     46176         0     46176
+               Angles:     82992         0     82992
+              Chirals:      3216         0      3216
+               Planes:      8064         0      8064
+             Torsions:     20400         0     20400
+            Intervals:         0         0         0
+--------------------------------------------------------------------------------
+
+
+  Number of harmonic restraints       =            0
+  Number of atoms in special position =            0
+ -----------------------------------------------------
+
+
+    ****                           Info from mtz file                           ****
+
+FreeR flag                            0
+Number of "free" reflections       1767
+Number of   all  reflections      34623
+--------------------------------------------------------------------------------
+ Number of reflections in file      34623
+ Number of reflections read          34623
+
+   Current auto weighting coefficient =    4.91169405    
+
+
+
+######  TLS Group Definitions ######
+
+
+
+     CGMAT cycle number =        1
+
+ Limits of asymmetric unit      : 1.00 1.00 0.25
+ Grid spacing to be used        :   160  140  100
+ Maximuum H,K,L                 :    48   43   32
+ Minimum acceptable grid spacing:   101   90   66
+ Weight matrix    2.00000000    
+ Actual weight    12.8307858      is applied to the X-ray term
+Norm of X_ray positional gradient                9.07
+Norm of Geom. positional gradient                71.4
+Norm of X_ray B-factor gradient                  37.0
+Norm of Geom. B-factor gradient                  431.
+Product of X_ray and Geom posit. gradients     -0.221E+08
+ Cosine of angle between them                      -0.248
+Product of X_ray and Geom B-fact gradients     -0.409E+09
+ Cosine of angle between them                      -0.562
+
+
+Residuals: XRAY=     0.1030E+07 GEOM=     0.9904E+05 TOTAL=     0.1129E+07
+ function value    1129363.25    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.013     0.012
+Bond distances: others                        21264     0.007     0.016
+Bond angles  : refined atoms                  33696     1.885     1.842
+Bond angles  : others                         49296     0.931     1.787
+Torsion angles, period  1. refined             3024     8.557     5.000
+Torsion angles, period  2. refined              144    11.546     5.000
+Torsion angles, period  3. refined             3792    15.696    10.000
+Torsion angles, period  6. refined             1248    17.015    10.000
+Chiral centres: refined atoms                  3216     0.099     0.200
+Planar groups: refined atoms                  30240     0.011     0.020
+Planar groups: others                          6144     0.005     0.020
+M. chain bond B values: refined atoms         12240     0.608     0.453
+M. chain bond B values: others                12240     0.608     0.453
+M. chain angle B values: refined atoms        15216     0.821     0.818
+M. chain angle B values: others               15217     0.821     0.818
+S. chain bond B values: refined atoms         12672     0.603     0.483
+S. chain bond B values: others                12673     0.603     0.483
+S. chain angle B values: refined atoms        18480     0.820     0.880
+S. chain angle B values: others               18481     0.820     0.880
+Long range B values: refined atoms            12768     1.055     3.743
+Long range B values: others                   12769     1.055     3.743
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0891, B  =   -0.0792
+Partial structure    1: scale =     0.9521, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+    ****                Things for loggraph, R factor and others                ****
+
+
+$TABLE: Cycle    1. Rfactor analysis, F distribution v resln  :
+$GRAPHS:Cycle    1. <Rfactor> v. resln :N:1,6,7,11,12:
+:Cycle    1. <Fobs> and <Fc> v. resln :N:1,4,5,9,10:
+:Cycle    1. % observed v. resln :N:1,3:
+$$
+M(4SSQ/LL) NR_used %_obs M(Fo_used) M(Fc_used) Rf_used WR_used
+NR_free M(Fo_free) M(Fc_free) Rf_free   WR_free $$
+$$
+ 0.031     405  86.30   153.3   168.6  0.16  0.18      17   158.7   180.3  0.20  0.20
+ 0.084     684  93.90   170.1   175.4  0.10  0.12      39   142.4   152.7  0.14  0.15
+ 0.138     922  98.67   122.3   124.7  0.09  0.11      46   138.0   137.2  0.08  0.11
+ 0.191    1032  98.37   101.9   101.8  0.08  0.09      57   102.1    99.6  0.10  0.13
+ 0.245    1192  98.59    83.8    82.4  0.06  0.07      66    94.2    92.7  0.08  0.09
+ 0.298    1260  97.30    66.2    64.9  0.06  0.06      75    69.6    67.8  0.08  0.08
+ 0.352    1380  96.33    53.7    52.2  0.05  0.05      64    54.1    51.9  0.08  0.07
+ 0.405    1475  96.88    47.0    45.7  0.06  0.05      76    46.9    45.4  0.10  0.10
+ 0.459    1538  96.63    40.9    39.9  0.05  0.05      96    41.5    40.8  0.07  0.06
+ 0.513    1616  95.34    35.8    35.0  0.05  0.04      84    34.6    33.5  0.09  0.08
+ 0.566    1696  94.68    31.4    31.0  0.05  0.04      84    27.2    26.5  0.08  0.08
+ 0.620    1729  94.12    29.3    29.0  0.05  0.04     112    29.7    29.2  0.08  0.08
+ 0.673    1796  94.21    27.4    27.0  0.05  0.04     106    26.4    26.3  0.09  0.08
+ 0.727    1873  93.28    26.1    26.1  0.05  0.04      99    25.1    24.8  0.10  0.07
+ 0.780    1895  91.66    23.8    24.0  0.07  0.05      95    25.1    25.7  0.10  0.08
+ 0.834    1859  87.09    21.4    21.7  0.12  0.09     104    23.4    24.1  0.14  0.11
+ 0.887    1868  84.19    18.5    18.8  0.14  0.10      97    18.5    19.2  0.21  0.14
+ 0.941    1821  80.46    16.4    16.6  0.18  0.13      94    16.0    16.1  0.21  0.15
+ 0.994    1862  79.72    14.9    15.0  0.20  0.15      99    15.3    15.1  0.22  0.17
+ 1.048    1495  63.32    13.8    13.9  0.23  0.19      93    13.7    13.8  0.27  0.23
+$$
+
+    ****                      Fom and SigmaA vs resolution                      ****
+
+ $TABLE: Cycle    1. FSC and  Fom(<cos(DelPhi)>-acentric, centric, overall v resln:
+ $GRAPHS:Cycle    1. M(Fom) v. resln :N:1,3,5,7,8,9,10,11,12:
+ $$
+ <4SSQ/LL> NREFa  FOMa  NREFc FOMc NREFall FOMall  SigmaA_Fc1 FSCfree  FSCwork CorrFoFcFree CorrFoFcWork$$
+ $$
+  0.0308    264   0.915    141   0.812    405   0.879  0.927  0.9920  0.9893  0.9851  0.9610
+  0.0843    531   0.941    153   0.873    684   0.926  0.954  0.9904  0.9933  0.9730  0.9754
+  0.1378    749   0.964    173   0.894    922   0.951  0.978  0.9955  0.9936  0.9791  0.9750
+  0.1913    874   0.969    158   0.922   1032   0.962  0.995  0.9950  0.9953  0.9799  0.9807
+  0.2449   1025   0.973    167   0.938   1192   0.968  1.010  0.9969  0.9972  0.9887  0.9891
+  0.2984   1095   0.973    165   0.960   1260   0.972  1.015  0.9959  0.9981  0.9736  0.9924
+  0.3519   1222   0.975    158   0.945   1380   0.972  1.020  0.9966  0.9985  0.9839  0.9939
+  0.4055   1319   0.970    156   0.956   1475   0.968  1.022  0.9881  0.9983  0.9452  0.9930
+  0.4590   1386   0.975    152   0.966   1538   0.974  1.018  0.9971  0.9985  0.9857  0.9930
+  0.5125   1463   0.978    153   0.964   1616   0.977  1.014  0.9955  0.9985  0.9784  0.9937
+  0.5660   1544   0.978    152   0.964   1696   0.977  1.006  0.9953  0.9986  0.9818  0.9938
+  0.6196   1583   0.973    146   0.963   1729   0.972  1.002  0.9957  0.9985  0.9805  0.9935
+  0.6731   1651   0.971    145   0.952   1796   0.970  0.999  0.9950  0.9984  0.9787  0.9932
+  0.7266   1734   0.971    139   0.941   1873   0.969  0.989  0.9930  0.9982  0.9715  0.9914
+  0.7802   1754   0.963    141   0.939   1895   0.961  0.975  0.9942  0.9967  0.9713  0.9835
+  0.8337   1734   0.934    125   0.921   1859   0.933  0.949  0.9878  0.9906  0.9333  0.9501
+  0.8872   1737   0.901    131   0.845   1868   0.897  0.924  0.9751  0.9862  0.8100  0.9259
+  0.9407   1700   0.873    121   0.767   1821   0.866  0.910  0.9680  0.9784  0.8002  0.8794
+  0.9943   1733   0.855    129   0.852   1862   0.855  0.894  0.9642  0.9722  0.7476  0.8400
+  1.0478   1394   0.811    101   0.718   1495   0.805  0.857  0.9507  0.9642  0.6784  0.7982
+ $$
+Resolution limits                    =     15.830     0.965
+Number of used reflections           =      29398
+Percentage observed                  =    89.4535
+Percentage of free reflections       =     5.1708
+Overall R factor                     =     0.0823
+Free R factor                        =     0.1091
+Average Fourier shell correlation    =     0.9918
+AverageFree Fourier shell correlation=     0.9871
+Overall weighted R factor            =     0.0666
+Free weighted R factor               =     0.0941
+Overall weighted R2 factor           =     0.0893
+Free weighted R2 factor              =     0.1151
+Average correlation coefficient      =     0.9568
+Overall correlation coefficient      =     0.9893
+Free correlation coefficient         =     0.9847
+DPI based on free R factor           =     0.1015
+Overall figure of merit              =     0.9382
+ML based su of positional parameters =     0.0347
+ML based su of thermal parameters    =     0.6400
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    2.51077054E-05   1.53825823E-02   1.82868273E-03
+   1129363.25       0.00000000       1.00000000       1.00000000     T
+ fvalues    80300.6250       99043.1797       1129363.25       1.00000003E+32
+
+
+     CGMAT cycle number =        2
+
+ Weight matrix    2.00000000    
+ Actual weight    12.3944321      is applied to the X-ray term
+
+
+ function value    1078951.38    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.012     0.012
+Bond distances: others                        21264     0.005     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0887, B  =   -0.0648
+Partial structure    1: scale =     0.9522, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0825
+Free R factor                        =     0.1091
+Average Fourier shell correlation    =     0.9918
+AverageFree Fourier shell correlation=     0.9871
+Average correlation coefficient      =     0.9566
+Overall figure of merit              =     0.9414
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    2.01244729E-05   1.29735656E-02   1.42753415E-03
+   1078951.38       1129363.25       1.00000000       1.00000000     F
+ fvalues    79893.6719       88714.6562       1078951.38       1129363.25    
+
+
+     CGMAT cycle number =        3
+
+ Weight matrix    2.00000000    
+ Actual weight    12.3917189      is applied to the X-ray term
+
+
+ function value    1071619.50    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.011     0.012
+Bond distances: others                        21264     0.004     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0884, B  =   -0.0528
+Partial structure    1: scale =     0.9522, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0826
+Free R factor                        =     0.1091
+Average Fourier shell correlation    =     0.9918
+AverageFree Fourier shell correlation=     0.9871
+Average correlation coefficient      =     0.9565
+Overall figure of merit              =     0.9414
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    1.63454988E-05   1.14679839E-02   1.13281771E-03
+   1071619.50       1078951.38       1.00000000       1.00000000     F
+ fvalues    79937.4766       81056.6875       1071619.50       1078951.38    
+
+
+     CGMAT cycle number =        4
+
+ Weight matrix    2.00000000    
+ Actual weight    12.3903332      is applied to the X-ray term
+
+
+ function value    1066183.00    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.010     0.012
+Bond distances: others                        21264     0.003     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0882, B  =   -0.0435
+Partial structure    1: scale =     0.9523, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0828
+Free R factor                        =     0.1091
+Average Fourier shell correlation    =     0.9918
+AverageFree Fourier shell correlation=     0.9871
+Average correlation coefficient      =     0.9563
+Overall figure of merit              =     0.9413
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    1.34865604E-05   1.02213686E-02   9.19404440E-04
+   1066183.00       1071619.50       1.00000000       1.00000000     F
+ fvalues    79980.2812       75200.6484       1066183.00       1071619.50    
+
+
+     CGMAT cycle number =        5
+
+ Weight matrix    1.99999988    
+ Actual weight    12.3918848      is applied to the X-ray term
+
+
+ function value    1062247.38    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.010     0.012
+Bond distances: others                        21264     0.002     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0879, B  =   -0.0363
+Partial structure    1: scale =     0.9524, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0830
+Free R factor                        =     0.1091
+Average Fourier shell correlation    =     0.9918
+AverageFree Fourier shell correlation=     0.9871
+Average correlation coefficient      =     0.9561
+Overall figure of merit              =     0.9413
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    1.12013558E-05   9.18098539E-03   7.65153789E-04
+   1062247.38       1066183.00       1.00000000       1.00000000     F
+ fvalues    80023.8594       70600.9688       1062247.38       1066183.00    
+
+ LABOUT FreeR_flag=FreeR_flag FP=FP SIGFP=SIGFP FC=FC PHIC=PHIC FC_ALL=FC_ALL PHIC_ALL=PHIC_ALL FWT=FWT PHWT=PHWT DELFWT=DELFWT PHDELWT=PHDELWT FOM=FOM FC_ALL_LS=FC_ALL_LS PHIC_ALL_LS=PHIC_ALL_LS
+           0           1           1   4.13210206E-02   6.30712658E-02   1.03671944    
+           0           2           0   4.91400473E-02   6.30712658E-02   1.03671944    
+           0           2           1   5.93168177E-02   6.30712658E-02   1.03671944    
+           1           0           1   3.97289805E-02   6.30712658E-02   1.03671944    
+           1           1           0   3.28380466E-02   6.30712658E-02   1.03671944    
+           1           1           1   4.67127152E-02   6.30712658E-02   1.03671944    
+           1           2           0   5.37530966E-02   6.30712658E-02   1.03671944    
+           2           0           0   4.35729846E-02   6.30712658E-02   1.03671944    
+           2           0           1   5.47936596E-02   6.30712658E-02   1.03671944    
+           2           1           0   5.00229038E-02   6.30712658E-02   1.03671944    
+           2           1           1   6.00502416E-02   6.30712658E-02   1.03671944    
+
+ WRITTEN OUTPUT MTZ FILE 
+ Logical Name: HKLOUT   Filename: ./refmacout.mtz 
+
+
+
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.009     0.012
+Bond distances: others                        21264     0.002     0.016
+Bond angles  : refined atoms                  33696     1.785     1.842
+Bond angles  : others                         49296     0.681     1.787
+Torsion angles, period  1. refined             3024     8.485     5.000
+Torsion angles, period  2. refined              144    11.103     5.000
+Torsion angles, period  3. refined             3792    15.618    10.000
+Torsion angles, period  6. refined             1248    16.875    10.000
+Chiral centres: refined atoms                  3216     0.089     0.200
+Planar groups: refined atoms                  30240     0.009     0.020
+Planar groups: others                          6144     0.001     0.020
+M. chain bond B values: refined atoms         12240     0.483     0.447
+M. chain bond B values: others                12240     0.483     0.447
+M. chain angle B values: refined atoms        15216     0.716     0.807
+M. chain angle B values: others               15217     0.716     0.807
+S. chain bond B values: refined atoms         12672     0.460     0.476
+S. chain bond B values: others                12673     0.460     0.476
+S. chain angle B values: refined atoms        18480     0.686     0.866
+S. chain angle B values: others               18481     0.686     0.866
+Long range B values: refined atoms            12768     0.927     3.683
+Long range B values: others                   12769     0.927     3.684
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0876, B  =   -0.0307
+Partial structure    1: scale =     0.9526, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+    ****                Things for loggraph, R factor and others                ****
+
+
+$TABLE: Cycle    6. Rfactor analysis, F distribution v resln  :
+$GRAPHS:Cycle    6. <Rfactor> v. resln :N:1,6,7,11,12:
+:Cycle    6. <Fobs> and <Fc> v. resln :N:1,4,5,9,10:
+:Cycle    6. % observed v. resln :N:1,3:
+$$
+M(4SSQ/LL) NR_used %_obs M(Fo_used) M(Fc_used) Rf_used WR_used
+NR_free M(Fo_free) M(Fc_free) Rf_free   WR_free $$
+$$
+ 0.031     405  86.30   153.6   168.7  0.16  0.18      17   158.9   180.5  0.20  0.20
+ 0.084     684  93.90   170.3   175.5  0.10  0.12      39   142.6   152.9  0.14  0.15
+ 0.138     922  98.67   122.5   124.8  0.09  0.11      46   138.2   137.2  0.08  0.11
+ 0.191    1032  98.37   102.0   101.9  0.08  0.09      57   102.3    99.6  0.10  0.13
+ 0.245    1192  98.59    83.9    82.5  0.06  0.07      66    94.3    92.8  0.08  0.09
+ 0.298    1260  97.30    66.3    65.0  0.06  0.06      75    69.7    68.0  0.08  0.08
+ 0.352    1380  96.33    53.8    52.3  0.06  0.06      64    54.1    51.9  0.08  0.08
+ 0.405    1475  96.88    47.1    45.8  0.06  0.05      76    47.0    45.6  0.10  0.10
+ 0.459    1538  96.63    41.0    39.9  0.05  0.05      96    41.6    40.8  0.07  0.06
+ 0.513    1616  95.34    35.9    35.0  0.05  0.04      84    34.6    33.5  0.09  0.08
+ 0.566    1696  94.68    31.4    31.0  0.05  0.04      84    27.2    26.6  0.08  0.08
+ 0.620    1729  94.12    29.3    29.0  0.05  0.04     112    29.7    29.3  0.08  0.08
+ 0.673    1796  94.21    27.4    27.1  0.05  0.04     106    26.4    26.3  0.09  0.08
+ 0.727    1873  93.28    26.2    26.2  0.05  0.04      99    25.2    24.8  0.10  0.07
+ 0.780    1895  91.66    23.8    24.0  0.07  0.05      95    25.2    25.8  0.10  0.08
+ 0.834    1859  87.09    21.5    21.7  0.12  0.09     104    23.5    24.1  0.14  0.11
+ 0.887    1868  84.19    18.6    18.8  0.14  0.11      97    18.6    19.3  0.21  0.14
+ 0.941    1821  80.46    16.5    16.6  0.18  0.13      94    16.0    16.1  0.22  0.16
+ 0.994    1862  79.72    14.9    15.0  0.20  0.15      99    15.3    15.1  0.22  0.17
+ 1.048    1495  63.32    13.9    13.9  0.24  0.19      93    13.7    13.9  0.27  0.23
+$$
+
+    ****                      Fom and SigmaA vs resolution                      ****
+
+ $TABLE: Cycle    6. FSC and  Fom(<cos(DelPhi)>-acentric, centric, overall v resln:
+ $GRAPHS:Cycle    6. M(Fom) v. resln :N:1,3,5,7,8,9,10,11,12:
+ $$
+ <4SSQ/LL> NREFa  FOMa  NREFc FOMc NREFall FOMall  SigmaA_Fc1 FSCfree  FSCwork CorrFoFcFree CorrFoFcWork$$
+ $$
+  0.0308    264   0.952    141   0.878    405   0.926  0.935  0.9922  0.9905  0.9851  0.9609
+  0.0843    531   0.958    153   0.899    684   0.945  0.958  0.9905  0.9935  0.9730  0.9753
+  0.1378    749   0.966    173   0.897    922   0.953  0.979  0.9955  0.9936  0.9788  0.9748
+  0.1913    874   0.968    158   0.921   1032   0.961  0.995  0.9950  0.9952  0.9798  0.9804
+  0.2449   1025   0.973    167   0.939   1192   0.968  1.010  0.9968  0.9971  0.9883  0.9889
+  0.2984   1095   0.975    165   0.962   1260   0.973  1.015  0.9959  0.9980  0.9732  0.9921
+  0.3519   1222   0.976    158   0.946   1380   0.973  1.020  0.9966  0.9984  0.9835  0.9936
+  0.4055   1319   0.972    156   0.958   1475   0.970  1.022  0.9883  0.9982  0.9459  0.9928
+  0.4590   1386   0.976    152   0.965   1538   0.975  1.018  0.9972  0.9984  0.9859  0.9928
+  0.5125   1463   0.978    153   0.963   1616   0.977  1.014  0.9955  0.9984  0.9781  0.9933
+  0.5660   1544   0.978    152   0.965   1696   0.977  1.006  0.9952  0.9985  0.9813  0.9934
+  0.6196   1583   0.973    146   0.965   1729   0.973  1.002  0.9957  0.9985  0.9807  0.9932
+  0.6731   1651   0.972    145   0.953   1796   0.970  0.999  0.9952  0.9984  0.9794  0.9929
+  0.7266   1734   0.971    139   0.940   1873   0.969  0.989  0.9930  0.9981  0.9715  0.9911
+  0.7802   1754   0.964    141   0.942   1895   0.962  0.975  0.9942  0.9966  0.9716  0.9830
+  0.8337   1734   0.938    125   0.927   1859   0.937  0.950  0.9880  0.9905  0.9341  0.9489
+  0.8872   1737   0.912    131   0.859   1868   0.908  0.927  0.9754  0.9861  0.8105  0.9246
+  0.9407   1700   0.877    121   0.771   1821   0.870  0.910  0.9678  0.9781  0.8008  0.8775
+  0.9943   1733   0.857    129   0.853   1862   0.856  0.894  0.9644  0.9718  0.7501  0.8371
+  1.0478   1394   0.817    101   0.726   1495   0.811  0.857  0.9509  0.9638  0.6774  0.7952
+ $$
+Resolution limits                    =     15.830     0.965
+Number of used reflections           =      29398
+Percentage observed                  =    89.4535
+Percentage of free reflections       =     5.1708
+Overall R factor                     =     0.0831
+Free R factor                        =     0.1091
+Average Fourier shell correlation    =     0.9917
+AverageFree Fourier shell correlation=     0.9871
+Overall weighted R factor            =     0.0675
+Free weighted R factor               =     0.0941
+Overall weighted R2 factor           =     0.0902
+Free weighted R2 factor              =     0.1150
+Average correlation coefficient      =     0.9560
+Overall correlation coefficient      =     0.9892
+Free correlation coefficient         =     0.9847
+DPI based on free R factor           =     0.1015
+Overall figure of merit              =     0.9413
+ML based su of positional parameters =     0.0341
+ML based su of thermal parameters    =     0.6283
+-----------------------------------------------------------------------------
+  Time in seconds: CPU =       232.80
+             Elapsed =         256.00
+
+    ****           Things for loggraph, R factor and others vs cycle            ****
+
+
+$TABLE: Rfactor analysis, stats vs cycle  :
+$GRAPHS:<Rfactor> vs cycle :N:1,2,3:
+:FOM vs cycle :N:1,4:
+:-LL vs cycle :N:1,5:
+:-LLfree vs cycle :N:1,6:
+:Geometry vs cycle:N:1,7,8,9,10,11:
+$$
+    Ncyc    Rfact    Rfree     FOM      -LL     -LLfree  rmsBOND  zBOND rmsANGL  zANGL rmsCHIRAL $$
+$$
+       0   0.0823   0.1091   0.938       80301.    4694.1   0.0135  1.154   1.885  1.002   0.099
+       1   0.0825   0.1091   0.941       79894.    4684.6   0.0123  1.043   1.858  0.983   0.096
+       2   0.0826   0.1091   0.941       79937.    4684.9   0.0113  0.953   1.836  0.968   0.094
+       3   0.0828   0.1091   0.941       79980.    4685.2   0.0105  0.880   1.817  0.956   0.092
+       4   0.0830   0.1091   0.941       80024.    4685.8   0.0098  0.821   1.800  0.945   0.090
+       5   0.0831   0.1091   0.941       80069.    4687.2   0.0092  0.772   1.785  0.936   0.089
+ $$
+ $TEXT:Result: $$ Final results $$
+                      Initial    Final
+           R factor    0.0823   0.0831
+             R free    0.1091   0.1091
+     Rms BondLength    0.0135   0.0092
+      Rms BondAngle    1.8854   1.7853
+     Rms ChirVolume    0.0989   0.0893
+ $$
+ Harvest: NO PNAME_KEYWRD given - no deposit file created
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+ Refmac:  End of Refmac_5.8.0404   
+Times: User:     290.8s System:   19.5s Elapsed:     5:11  
+</pre>
+</html>
+<!--SUMMARY_END--></FONT></B>
+1 8.31 10.91 0.941 80069. 4687.2 0.0092 0.772 1.785 0.936 0.089 1.12936e+06  
+1 1.0876, -0.0307 0.9526, 0.0000 
+moved 0.0682642 A  0 occ 0.92 B (waiting for 0.01 0 1 )   HB3CASP C 9   SG ZCYS Z 63   CE2MPHE M 15
+checking 0.0682642 0 0.92 > 0.01 0 1 (1) 
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<html> <!-- CCP4 HTML LOGFILE -->
+<hr>
+<!--SUMMARY_END--></FONT></B>
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+<pre>
+ 
+ ###############################################################
+ ###############################################################
+ ###############################################################
+ ### CCP4 8.0.019: Refmac          version 5.8.0404 : 12/20/22##
+ ###############################################################
+ User: jamesh  Run date: 29/ 4/2026 Run time: 16:44:45 
+
+
+ Please reference: Collaborative Computational Project, Number 4. 2011.
+ "Overview of the CCP4 suite and current developments". Acta Cryst. D67, 235-242.
+ as well as any specific reference in the program write-up.
+
+<!--SUMMARY_END--></FONT></B>
+ $TEXT:Reference1: $$ Primary reference $$ 
+   "Overview of refinement procedures within REFMAC5: utilizing data from different sources"
+   O.Kovalevskiy, R.A.Nicholls, F.Long, G.N.Murshudov,(2018) 
+   Acta Crystallogr. D74, 492-505
+
+ $$
+ $SUMMARY :Reference1:  $$ Refmac: $$
+
+================================================================
+  ... 47851 lines elided (full log was 49851 lines) ...
+================================================================
+
+          Distance for DUMMY-others    = vdw1+vdw2+(-0.70)
+
+ TORSION ANGLES
+          Weight= 1.00
+
+ THERMAL FACTORS
+          Weight= 1.00
+     Main chain bond (1-2 neighbour)          1.5A**2
+     Main chain angle (1-3 neighbour)         2.0A**2
+     Side chain bond                          3.0A**2
+     Side chain angle                         4.5A**2
+
+ RESTRAINTS AGAINST EXCESSIVE SHIFTS
+     Positional parameters                   0.00A
+     Thermal parameters                      0.00A
+     Occupancy parameters                    0.00
+
+ RADIUS OF CONFIDENCE
+     Positional parameters 0.00A
+     Thermal parameters    0.00A**2
+     Occupancy parameters  0.00
+
+Monitoring style is "MEDIUM". Complete information will be printed out in the
+first and last cycle. In all other cycles minimum information will be printed out
+Sigma cutoffs for printing out outliers
+If deviation of restraint parameter > alpha*sigma then information will be printed out
+Distance outliers      10.000
+Angle outliers         10.000
+Torsion outliers       10.000
+Chiral volume outliers 10.000
+Plane outliers         10.000
+Non-bonding outliers   10.000
+B value  outliers      10.000
+---------------------------------------------------------------
+
+ Input file :nonzero.pdb
+  NUMBER OF MONOMERS IN THE LIBRARY          : 35204
+                with complete description    : 35204
+  NUMBER OF MODIFICATIONS                    :   127
+  NUMBER OF LINKS                            :   109
+  I am reading libraries. Please wait.
+      - energy parameters
+      - monomer"s description (links & mod )
+  set_mod
+  Number of atoms    :   45762
+  Number of residues :    3330
+  Number of chains   :      49
+ ---------
+  I am reading library. Please wait.
+                mon_lib.cif
+
+
+                ******Default connectivity*******
+
+
+                    **** Automatic generation of links ****
+
+   Link info given in this sectoion is for information only
+   If you want to use this links then either add them into the pdb/mmcif file or use make link yes option
+
+
+ Status     Link   Mon1  At1  alt1  ch1   res1  Mon2  At2  alt2  Ch2   Res2  distM   distI
+Existing:   disulf  CYS   SG    A  A       12  CYS   SG    A  A       63   1.968   2.031
+Existing:   disulf  CYS   SG    A  A       16  CYS   SG    A  A       36   2.046   2.031
+Existing:   disulf  CYS   SG    A  A       22  CYS   SG    A  A       46   2.046   2.031
+Existing:   disulf  CYS   SG    A  A       26  CYS   SG    A  A       48   2.006   2.031
+Existing:   disulf  CYS   SG    B  B       12  CYS   SG    B  B       63   2.035   2.031
+Existing:   disulf  CYS   SG    B  B       16  CYS   SG    B  B       36   2.004   2.031
+Existing:   disulf  CYS   SG    B  B       22  CYS   SG    B  B       46   2.049   2.031
+Existing:   disulf  CYS   SG    B  B       26  CYS   SG    B  B       48   2.030   2.031
+Existing:   disulf  CYS   SG    C  C       12  CYS   SG    C  C       63   2.066   2.031
+Existing:   disulf  CYS   SG    C  C       16  CYS   SG    C  C       36   2.056   2.031
+Existing:   disulf  CYS   SG    C  C       22  CYS   SG    C  C       46   2.039   2.031
+Existing:   disulf  CYS   SG    C  C       26  CYS   SG    C  C       48   2.034   2.031
+Existing:   disulf  CYS   SG    D  D       12  CYS   SG    D  D       63   2.028   2.031
+Existing:   disulf  CYS   SG    D  D       16  CYS   SG    D  D       36   2.055   2.031
+Existing:   disulf  CYS   SG    D  D       22  CYS   SG    D  D       46   2.103   2.031
+Existing:   disulf  CYS   SG    D  D       26  CYS   SG    D  D       48   1.971   2.031
+Existing:   disulf  CYS   SG    E  E       12  CYS   SG    E  E       63   2.084   2.031
+Existing:   disulf  CYS   SG    E  E       16  CYS   SG    E  E       36   2.004   2.031
+Existing:   disulf  CYS   SG    E  E       22  CYS   SG    E  E       46   1.917   2.031
+Existing:   disulf  CYS   SG    E  E       26  CYS   SG    E  E       48   1.939   2.031
+Existing:   disulf  CYS   SG    F  F       12  CYS   SG    F  F       63   1.936   2.031
+Existing:   disulf  CYS   SG    F  F       16  CYS   SG    F  F       36   2.056   2.031
+Existing:   disulf  CYS   SG    F  F       22  CYS   SG    F  F       46   2.042   2.031
+Existing:   disulf  CYS   SG    F  F       26  CYS   SG    F  F       48   1.970   2.031
+Existing:   disulf  CYS   SG    G  G       12  CYS   SG    G  G       63   2.049   2.031
+Existing:   disulf  CYS   SG    G  G       16  CYS   SG    G  G       36   2.065   2.031
+Existing:   disulf  CYS   SG    G  G       22  CYS   SG    G  G       46   2.386   2.031
+Existing:   disulf  CYS   SG    G  G       26  CYS   SG    G  G       48   1.982   2.031
+Existing:   disulf  CYS   SG    H  H       12  CYS   SG    H  H       63   2.076   2.031
+Existing:   disulf  CYS   SG    H  H       16  CYS   SG    H  H       36   1.858   2.031
+Existing:   disulf  CYS   SG    H  H       22  CYS   SG    H  H       46   1.990   2.031
+Existing:   disulf  CYS   SG    H  H       26  CYS   SG    H  H       48   2.005   2.031
+Existing:   disulf  CYS   SG    I  I       12  CYS   SG    I  I       63   2.065   2.031
+Existing:   disulf  CYS   SG    I  I       16  CYS   SG    I  I       36   2.035   2.031
+Existing:   disulf  CYS   SG    I  I       22  CYS   SG    I  I       46   2.034   2.031
+Existing:   disulf  CYS   SG    I  I       26  CYS   SG    I  I       48   2.070   2.031
+Existing:   disulf  CYS   SG    J  J       12  CYS   SG    J  J       63   2.029   2.031
+Existing:   disulf  CYS   SG    J  J       16  CYS   SG    J  J       36   2.022   2.031
+Existing:   disulf  CYS   SG    J  J       22  CYS   SG    J  J       46   2.023   2.031
+Existing:   disulf  CYS   SG    J  J       26  CYS   SG    J  J       48   2.049   2.031
+Existing:   disulf  CYS   SG    K  K       12  CYS   SG    K  K       63   2.031   2.031
+Existing:   disulf  CYS   SG    K  K       16  CYS   SG    K  K       36   2.028   2.031
+Existing:   disulf  CYS   SG    K  K       22  CYS   SG    K  K       46   2.027   2.031
+Existing:   disulf  CYS   SG    K  K       26  CYS   SG    K  K       48   2.041   2.031
+Existing:   disulf  CYS   SG    L  L       12  CYS   SG    L  L       63   2.047   2.031
+Existing:   disulf  CYS   SG    L  L       16  CYS   SG    L  L       36   2.016   2.031
+Existing:   disulf  CYS   SG    L  L       22  CYS   SG    L  L       46   2.043   2.031
+Existing:   disulf  CYS   SG    L  L       26  CYS   SG    L  L       48   2.063   2.031
+Existing:   disulf  CYS   SG    M  M       12  CYS   SG    M  M       63   2.057   2.031
+Existing:   disulf  CYS   SG    M  M       16  CYS   SG    M  M       36   1.889   2.031
+Existing:   disulf  CYS   SG    M  M       22  CYS   SG    M  M       46   2.023   2.031
+Existing:   disulf  CYS   SG    M  M       26  CYS   SG    M  M       48   2.070   2.031
+Existing:   disulf  CYS   SG    N  N       12  CYS   SG    N  N       63   1.988   2.031
+Existing:   disulf  CYS   SG    N  N       16  CYS   SG    N  N       36   2.058   2.031
+Existing:   disulf  CYS   SG    N  N       22  CYS   SG    N  N       46   1.907   2.031
+Existing:   disulf  CYS   SG    N  N       26  CYS   SG    N  N       48   2.086   2.031
+Existing:   disulf  CYS   SG    O  O       12  CYS   SG    O  O       63   1.958   2.031
+Existing:   disulf  CYS   SG    O  O       16  CYS   SG    O  O       36   2.039   2.031
+Existing:   disulf  CYS   SG    O  O       22  CYS   SG    O  O       46   2.038   2.031
+Existing:   disulf  CYS   SG    O  O       26  CYS   SG    O  O       48   2.069   2.031
+Existing:   disulf  CYS   SG    P  P       12  CYS   SG    P  P       63   2.044   2.031
+Existing:   disulf  CYS   SG    P  P       16  CYS   SG    P  P       36   2.031   2.031
+Existing:   disulf  CYS   SG    P  P       22  CYS   SG    P  P       46   2.039   2.031
+Existing:   disulf  CYS   SG    P  P       26  CYS   SG    P  P       48   2.041   2.031
+Existing:   disulf  CYS   SG    Q  Q       12  CYS   SG    Q  Q       63   2.091   2.031
+Existing:   disulf  CYS   SG    Q  Q       16  CYS   SG    Q  Q       36   2.047   2.031
+Existing:   disulf  CYS   SG    Q  Q       22  CYS   SG    Q  Q       46   2.016   2.031
+Existing:   disulf  CYS   SG    Q  Q       26  CYS   SG    Q  Q       48   2.043   2.031
+Existing:   disulf  CYS   SG    R  R       12  CYS   SG    R  R       63   2.017   2.031
+Existing:   disulf  CYS   SG    R  R       16  CYS   SG    R  R       36   2.044   2.031
+Existing:   disulf  CYS   SG    R  R       22  CYS   SG    R  R       46   2.042   2.031
+Existing:   disulf  CYS   SG    R  R       26  CYS   SG    R  R       48   2.046   2.031
+Existing:   disulf  CYS   SG    S  S       12  CYS   SG    S  S       63   2.053   2.031
+Existing:   disulf  CYS   SG    S  S       16  CYS   SG    S  S       36   2.031   2.031
+Existing:   disulf  CYS   SG    S  S       22  CYS   SG    S  S       46   2.026   2.031
+Existing:   disulf  CYS   SG    S  S       26  CYS   SG    S  S       48   1.991   2.031
+Existing:   disulf  CYS   SG    T  T       12  CYS   SG    T  T       63   2.037   2.031
+Existing:   disulf  CYS   SG    T  T       16  CYS   SG    T  T       36   2.043   2.031
+Existing:   disulf  CYS   SG    T  T       22  CYS   SG    T  T       46   2.036   2.031
+Existing:   disulf  CYS   SG    T  T       26  CYS   SG    T  T       48   2.063   2.031
+Existing:   disulf  CYS   SG    U  U       12  CYS   SG    U  U       63   2.026   2.031
+Existing:   disulf  CYS   SG    U  U       16  CYS   SG    U  U       36   1.883   2.031
+Existing:   disulf  CYS   SG    U  U       22  CYS   SG    U  U       46   2.029   2.031
+Existing:   disulf  CYS   SG    U  U       26  CYS   SG    U  U       48   2.157   2.031
+Existing:   disulf  CYS   SG    V  V       12  CYS   SG    V  V       63   2.009   2.031
+Existing:   disulf  CYS   SG    V  V       16  CYS   SG    V  V       36   2.025   2.031
+Existing:   disulf  CYS   SG    V  V       22  CYS   SG    V  V       46   2.032   2.031
+Existing:   disulf  CYS   SG    V  V       26  CYS   SG    V  V       48   2.000   2.031
+Existing:   disulf  CYS   SG    W  W       12  CYS   SG    W  W       63   2.038   2.031
+Existing:   disulf  CYS   SG    W  W       16  CYS   SG    W  W       36   2.037   2.031
+Existing:   disulf  CYS   SG    W  W       22  CYS   SG    W  W       46   2.046   2.031
+Existing:   disulf  CYS   SG    W  W       26  CYS   SG    W  W       48   2.058   2.031
+Existing:   disulf  CYS   SG    X  X       12  CYS   SG    X  X       63   1.971   2.031
+Existing:   disulf  CYS   SG    X  X       16  CYS   SG    X  X       36   2.042   2.031
+Existing:   disulf  CYS   SG    X  X       22  CYS   SG    X  X       46   2.047   2.031
+Existing:   disulf  CYS   SG    X  X       26  CYS   SG    X  X       48   1.985   2.031
+Existing:   disulf  CYS   SG    Y  Y       12  CYS   SG    Y  Y       63   2.076   2.031
+Existing:   disulf  CYS   SG    Y  Y       16  CYS   SG    Y  Y       36   2.054   2.031
+Existing:   disulf  CYS   SG    Y  Y       22  CYS   SG    Y  Y       46   2.039   2.031
+Existing:   disulf  CYS   SG    Y  Y       26  CYS   SG    Y  Y       48   2.025   2.031
+Existing:   disulf  CYS   SG    Z  Z       12  CYS   SG    Z  Z       63   2.052   2.031
+Existing:   disulf  CYS   SG    Z  Z       16  CYS   SG    Z  Z       36   2.049   2.031
+Existing:   disulf  CYS   SG    Z  Z       22  CYS   SG    Z  Z       46   2.039   2.031
+Existing:   disulf  CYS   SG    Z  Z       26  CYS   SG    Z  Z       48   2.027   2.031
+Existing:   disulf  CYS   SG    a  a       12  CYS   SG    a  a       63   2.049   2.031
+Existing:   disulf  CYS   SG    a  a       16  CYS   SG    a  a       36   2.022   2.031
+Existing:   disulf  CYS   SG    a  a       22  CYS   SG    a  a       46   2.018   2.031
+Existing:   disulf  CYS   SG    a  a       26  CYS   SG    a  a       48   2.069   2.031
+Existing:   disulf  CYS   SG    b  b       12  CYS   SG    b  b       63   2.017   2.031
+Existing:   disulf  CYS   SG    b  b       16  CYS   SG    b  b       36   2.055   2.031
+Existing:   disulf  CYS   SG    b  b       22  CYS   SG    b  b       46   2.045   2.031
+Existing:   disulf  CYS   SG    b  b       26  CYS   SG    b  b       48   2.011   2.031
+Existing:   disulf  CYS   SG    c  c       12  CYS   SG    c  c       63   2.090   2.031
+Existing:   disulf  CYS   SG    c  c       16  CYS   SG    c  c       36   2.038   2.031
+Existing:   disulf  CYS   SG    c  c       22  CYS   SG    c  c       46   2.038   2.031
+Existing:   disulf  CYS   SG    c  c       26  CYS   SG    c  c       48   2.052   2.031
+Existing:   disulf  CYS   SG    d  d       12  CYS   SG    d  d       63   2.023   2.031
+Existing:   disulf  CYS   SG    d  d       16  CYS   SG    d  d       36   2.045   2.031
+Existing:   disulf  CYS   SG    d  d       22  CYS   SG    d  d       46   1.988   2.031
+Existing:   disulf  CYS   SG    d  d       26  CYS   SG    d  d       48   2.040   2.031
+Existing:   disulf  CYS   SG    e  e       12  CYS   SG    e  e       63   2.033   2.031
+Existing:   disulf  CYS   SG    e  e       16  CYS   SG    e  e       36   1.994   2.031
+Existing:   disulf  CYS   SG    e  e       22  CYS   SG    e  e       46   2.067   2.031
+Existing:   disulf  CYS   SG    e  e       26  CYS   SG    e  e       48   2.032   2.031
+Existing:   disulf  CYS   SG    f  f       12  CYS   SG    f  f       63   2.045   2.031
+Existing:   disulf  CYS   SG    f  f       16  CYS   SG    f  f       36   2.030   2.031
+Existing:   disulf  CYS   SG    f  f       22  CYS   SG    f  f       46   2.045   2.031
+Existing:   disulf  CYS   SG    f  f       26  CYS   SG    f  f       48   2.080   2.031
+Existing:   disulf  CYS   SG    g  g       12  CYS   SG    g  g       63   1.974   2.031
+Existing:   disulf  CYS   SG    g  g       16  CYS   SG    g  g       36   2.046   2.031
+Existing:   disulf  CYS   SG    g  g       22  CYS   SG    g  g       46   2.046   2.031
+Existing:   disulf  CYS   SG    g  g       26  CYS   SG    g  g       48   2.109   2.031
+Existing:   disulf  CYS   SG    h  h       12  CYS   SG    h  h       63   2.044   2.031
+Existing:   disulf  CYS   SG    h  h       16  CYS   SG    h  h       36   2.058   2.031
+Existing:   disulf  CYS   SG    h  h       22  CYS   SG    h  h       46   2.043   2.031
+Existing:   disulf  CYS   SG    h  h       26  CYS   SG    h  h       48   2.041   2.031
+Existing:   disulf  CYS   SG    i  i       12  CYS   SG    i  i       63   2.029   2.031
+Existing:   disulf  CYS   SG    i  i       16  CYS   SG    i  i       36   2.097   2.031
+Existing:   disulf  CYS   SG    i  i       22  CYS   SG    i  i       46   2.036   2.031
+Existing:   disulf  CYS   SG    i  i       26  CYS   SG    i  i       48   1.806   2.031
+Existing:   disulf  CYS   SG    j  j       12  CYS   SG    j  j       63   2.024   2.031
+Existing:   disulf  CYS   SG    j  j       16  CYS   SG    j  j       36   2.013   2.031
+Existing:   disulf  CYS   SG    j  j       22  CYS   SG    j  j       46   2.025   2.031
+Existing:   disulf  CYS   SG    j  j       26  CYS   SG    j  j       48   2.043   2.031
+Existing:   disulf  CYS   SG    k  k       12  CYS   SG    k  k       63   2.024   2.031
+Existing:   disulf  CYS   SG    k  k       16  CYS   SG    k  k       36   2.053   2.031
+Existing:   disulf  CYS   SG    k  k       22  CYS   SG    k  k       46   2.049   2.031
+Existing:   disulf  CYS   SG    k  k       26  CYS   SG    k  k       48   2.036   2.031
+Existing:   disulf  CYS   SG    l  l       12  CYS   SG    l  l       63   2.030   2.031
+Existing:   disulf  CYS   SG    l  l       16  CYS   SG    l  l       36   2.037   2.031
+Existing:   disulf  CYS   SG    l  l       22  CYS   SG    l  l       46   2.067   2.031
+Existing:   disulf  CYS   SG    l  l       26  CYS   SG    l  l       48   2.026   2.031
+Existing:   disulf  CYS   SG    m  m       12  CYS   SG    m  m       63   2.047   2.031
+Existing:   disulf  CYS   SG    m  m       16  CYS   SG    m  m       36   2.063   2.031
+Existing:   disulf  CYS   SG    m  m       22  CYS   SG    m  m       46   2.023   2.031
+Existing:   disulf  CYS   SG    m  m       26  CYS   SG    m  m       48   2.051   2.031
+Existing:   disulf  CYS   SG    n  n       12  CYS   SG    n  n       63   1.968   2.031
+Existing:   disulf  CYS   SG    n  n       16  CYS   SG    n  n       36   2.025   2.031
+Existing:   disulf  CYS   SG    n  n       22  CYS   SG    n  n       46   2.021   2.031
+Existing:   disulf  CYS   SG    n  n       26  CYS   SG    n  n       48   2.051   2.031
+Existing:   disulf  CYS   SG    o  o       12  CYS   SG    o  o       63   2.011   2.031
+Existing:   disulf  CYS   SG    o  o       16  CYS   SG    o  o       36   2.034   2.031
+Existing:   disulf  CYS   SG    o  o       22  CYS   SG    o  o       46   2.074   2.031
+Existing:   disulf  CYS   SG    o  o       26  CYS   SG    o  o       48   2.052   2.031
+Existing:   disulf  CYS   SG    p  p       12  CYS   SG    p  p       63   2.027   2.031
+Existing:   disulf  CYS   SG    p  p       16  CYS   SG    p  p       36   2.011   2.031
+Existing:   disulf  CYS   SG    p  p       22  CYS   SG    p  p       46   2.042   2.031
+Existing:   disulf  CYS   SG    p  p       26  CYS   SG    p  p       48   2.038   2.031
+Existing:   disulf  CYS   SG    q  q       12  CYS   SG    q  q       63   2.012   2.031
+Existing:   disulf  CYS   SG    q  q       16  CYS   SG    q  q       36   2.050   2.031
+Existing:   disulf  CYS   SG    q  q       22  CYS   SG    q  q       46   2.022   2.031
+Existing:   disulf  CYS   SG    q  q       26  CYS   SG    q  q       48   1.956   2.031
+Existing:   disulf  CYS   SG    r  r       12  CYS   SG    r  r       63   2.058   2.031
+Existing:   disulf  CYS   SG    r  r       16  CYS   SG    r  r       36   2.093   2.031
+Existing:   disulf  CYS   SG    r  r       22  CYS   SG    r  r       46   2.030   2.031
+Existing:   disulf  CYS   SG    r  r       26  CYS   SG    r  r       48   2.047   2.031
+Existing:   disulf  CYS   SG    s  s       12  CYS   SG    s  s       63   1.986   2.031
+Existing:   disulf  CYS   SG    s  s       16  CYS   SG    s  s       36   2.076   2.031
+Existing:   disulf  CYS   SG    s  s       22  CYS   SG    s  s       46   2.021   2.031
+Existing:   disulf  CYS   SG    s  s       26  CYS   SG    s  s       48   2.011   2.031
+Existing:   disulf  CYS   SG    t  t       12  CYS   SG    t  t       63   2.025   2.031
+Existing:   disulf  CYS   SG    t  t       16  CYS   SG    t  t       36   2.060   2.031
+Existing:   disulf  CYS   SG    t  t       22  CYS   SG    t  t       46   2.038   2.031
+Existing:   disulf  CYS   SG    t  t       26  CYS   SG    t  t       48   2.067   2.031
+Existing:   disulf  CYS   SG    u  u       12  CYS   SG    u  u       63   2.044   2.031
+Existing:   disulf  CYS   SG    u  u       16  CYS   SG    u  u       36   2.050   2.031
+Existing:   disulf  CYS   SG    u  u       22  CYS   SG    u  u       46   2.043   2.031
+Existing:   disulf  CYS   SG    u  u       26  CYS   SG    u  u       48   2.039   2.031
+Existing:   disulf  CYS   SG    v  v       12  CYS   SG    v  v       63   2.041   2.031
+Existing:   disulf  CYS   SG    v  v       16  CYS   SG    v  v       36   1.982   2.031
+Existing:   disulf  CYS   SG    v  v       22  CYS   SG    v  v       46   2.060   2.031
+Existing:   disulf  CYS   SG    v  v       26  CYS   SG    v  v       48   2.039   2.031
+  In create description
+  --------------------------------
+  --- title of input coord file ---
+
+  PDB_code:xxxx
+  PDB_name:----
+  PDB_date:01-SEP-25
+  --------------------------------
+  Number of chains                  :      49
+  Total number of monomers          :    3330
+  Number of atoms                   :   45762
+  Number of missing atoms           :       0
+  Number of rebuilt atoms           :       0
+  Number of unknown atoms           :       0
+  Number of deleted atoms           :       0
+
+  Number of bonds restraints    :   46176
+  Number of angles restraints   :   82992
+  Number of torsions restraints :   20400
+  Number of chiralities         :    3216
+  Number of planar groups       :    8064
+
+ Scattering factors file : /programs/ccp4-8.0/lib/data/atomsf.lib
+
+
+_ccp4_form_factor.scat_method    'Sum of Gaussians'
+_ccp4_form_factor.scat_data_source  X-ray
+
+
+ loop_
+     _atom_type_symbol
+     _atom_type_scat_Cromer_Mann_a1
+     _atom_type_scat_Cromer_Mann_b1
+     _atom_type_scat_Cromer_Mann_a2
+     _atom_type_scat_Cromer_Mann_b2
+     _atom_type_scat_Cromer_Mann_a3
+     _atom_type_scat_Cromer_Mann_b3
+     _atom_type_scat_Cromer_Mann_a4
+     _atom_type_scat_Cromer_Mann_b4
+     _atom_type_scat_Cromer_Mann_c
+
+
+  N     12.2220   0.0057   3.1346   9.8933   2.0141  28.9975   1.1672   0.5826 -11.5379
+  C      2.3103  20.8439   1.0201  10.2075   1.5888   0.5687   0.8651  51.6512   0.2156
+  O      3.0487  13.2771   2.2870   5.7011   1.5464   0.3239   0.8671  32.9089   0.2508
+  H      0.4930  10.5109   0.3229  26.1257   0.1402   3.1424   0.0408  57.7997   0.0030
+  S      6.9054   1.4679   5.2035  22.2151   1.4379   0.2536   1.5863  56.1720   0.8669
+
+
+ Number of distances         :           0
+ Number of angles            :           0
+ Number of torsions          :           0
+ Number of planes            :           0
+ Number of chirals           :           0
+ Number of intervals         :           0
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+                        Standard  External       All
+                Bonds:     46176         0     46176
+               Angles:     82992         0     82992
+              Chirals:      3216         0      3216
+               Planes:      8064         0      8064
+             Torsions:     20400         0     20400
+            Intervals:         0         0         0
+--------------------------------------------------------------------------------
+
+
+  Number of harmonic restraints       =            0
+  Number of atoms in special position =            0
+ -----------------------------------------------------
+
+
+    ****                           Info from mtz file                           ****
+
+FreeR flag                            0
+Number of "free" reflections       1767
+Number of   all  reflections      34623
+--------------------------------------------------------------------------------
+ Number of reflections in file      34623
+ Number of reflections read          34623
+
+   Current auto weighting coefficient =    4.91169405    
+
+
+
+######  TLS Group Definitions ######
+
+
+
+     CGMAT cycle number =        1
+
+ Limits of asymmetric unit      : 1.00 1.00 0.25
+ Grid spacing to be used        :   160  140  100
+ Maximuum H,K,L                 :    48   43   32
+ Minimum acceptable grid spacing:   101   90   66
+ Weight matrix    2.00000000    
+ Actual weight    12.8621311      is applied to the X-ray term
+Norm of X_ray positional gradient                15.4
+Norm of Geom. positional gradient                16.2
+Norm of X_ray B-factor gradient                  61.7
+Norm of Geom. B-factor gradient                  64.3
+Product of X_ray and Geom posit. gradients     -0.305E+08
+ Cosine of angle between them                      -0.891
+Product of X_ray and Geom B-fact gradients     -0.169E+09
+ Cosine of angle between them                      -0.930
+
+
+Residuals: XRAY=     0.1047E+07 GEOM=     0.2909E+05 TOTAL=     0.1076E+07
+ function value    1075627.50    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+Bond angles  : refined atoms                  33696     1.454     1.842
+Bond angles  : others                         49296     0.546     1.787
+Torsion angles, period  1. refined             3024     8.234     5.000
+Torsion angles, period  2. refined              144     8.126     5.000
+Torsion angles, period  3. refined             3792    14.817    10.000
+Torsion angles, period  6. refined             1248    15.886    10.000
+Chiral centres: refined atoms                  3216     0.077     0.200
+Planar groups: refined atoms                  30240     0.007     0.020
+Planar groups: others                          6144     0.000     0.020
+M. chain bond B values: refined atoms         12240     0.150     0.431
+M. chain bond B values: others                12240     0.150     0.431
+M. chain angle B values: refined atoms        15216     0.262     0.777
+M. chain angle B values: others               15217     0.262     0.777
+S. chain bond B values: refined atoms         12672     0.117     0.440
+S. chain bond B values: others                12673     0.117     0.440
+S. chain angle B values: refined atoms        18480     0.198     0.808
+S. chain angle B values: others               18481     0.198     0.808
+Long range B values: refined atoms            12768     0.327     3.443
+Long range B values: others                   12769     0.327     3.443
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0004
+Partial structure    1: scale =     0.9548, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+    ****                Things for loggraph, R factor and others                ****
+
+
+$TABLE: Cycle    1. Rfactor analysis, F distribution v resln  :
+$GRAPHS:Cycle    1. <Rfactor> v. resln :N:1,6,7,11,12:
+:Cycle    1. <Fobs> and <Fc> v. resln :N:1,4,5,9,10:
+:Cycle    1. % observed v. resln :N:1,3:
+$$
+M(4SSQ/LL) NR_used %_obs M(Fo_used) M(Fc_used) Rf_used WR_used
+NR_free M(Fo_free) M(Fc_free) Rf_free   WR_free $$
+$$
+ 0.031     405  86.30   154.3   169.4  0.16  0.18      17   159.7   180.8  0.19  0.20
+ 0.084     684  93.90   171.1   176.0  0.10  0.12      39   143.3   153.7  0.14  0.15
+ 0.138     922  98.67   123.1   125.2  0.09  0.11      46   138.9   137.4  0.08  0.11
+ 0.191    1032  98.37   102.5   102.3  0.08  0.09      57   102.8    99.8  0.10  0.13
+ 0.245    1192  98.59    84.3    82.9  0.07  0.07      66    94.7    93.4  0.08  0.10
+ 0.298    1260  97.30    66.6    65.4  0.06  0.07      75    70.0    68.3  0.08  0.08
+ 0.352    1380  96.33    54.0    52.5  0.06  0.06      64    54.4    52.1  0.08  0.08
+ 0.405    1475  96.88    47.3    46.0  0.06  0.06      76    47.2    45.8  0.10  0.10
+ 0.459    1538  96.63    41.2    40.1  0.06  0.05      96    41.8    40.9  0.07  0.06
+ 0.513    1616  95.34    36.0    35.1  0.05  0.05      84    34.8    33.6  0.09  0.08
+ 0.566    1696  94.68    31.6    31.1  0.05  0.04      84    27.3    26.7  0.09  0.08
+ 0.620    1729  94.12    29.5    29.1  0.05  0.04     112    29.8    29.4  0.08  0.08
+ 0.673    1796  94.21    27.5    27.2  0.05  0.04     106    26.6    26.5  0.09  0.08
+ 0.727    1873  93.28    26.3    26.3  0.05  0.04      99    25.3    24.9  0.10  0.07
+ 0.780    1895  91.66    23.9    24.1  0.07  0.05      95    25.3    25.9  0.11  0.08
+ 0.834    1859  87.09    21.6    21.8  0.12  0.09     104    23.6    24.2  0.14  0.11
+ 0.887    1868  84.19    18.6    18.9  0.15  0.11      97    18.7    19.3  0.21  0.15
+ 0.941    1821  80.46    16.5    16.7  0.19  0.13      94    16.1    16.1  0.22  0.16
+ 0.994    1862  79.72    15.0    15.1  0.21  0.16      99    15.4    15.2  0.22  0.18
+ 1.048    1495  63.32    13.9    14.0  0.24  0.19      93    13.7    13.9  0.27  0.23
+$$
+
+    ****                      Fom and SigmaA vs resolution                      ****
+
+ $TABLE: Cycle    1. FSC and  Fom(<cos(DelPhi)>-acentric, centric, overall v resln:
+ $GRAPHS:Cycle    1. M(Fom) v. resln :N:1,3,5,7,8,9,10,11,12:
+ $$
+ <4SSQ/LL> NREFa  FOMa  NREFc FOMc NREFall FOMall  SigmaA_Fc1 FSCfree  FSCwork CorrFoFcFree CorrFoFcWork$$
+ $$
+  0.0308    264   0.916    141   0.812    405   0.880  0.929  0.9918  0.9892  0.9846  0.9604
+  0.0843    531   0.942    153   0.876    684   0.927  0.956  0.9903  0.9931  0.9723  0.9747
+  0.1378    749   0.963    173   0.892    922   0.950  0.980  0.9955  0.9933  0.9790  0.9739
+  0.1913    874   0.969    158   0.923   1032   0.962  0.996  0.9949  0.9950  0.9797  0.9795
+  0.2449   1025   0.972    167   0.940   1192   0.968  1.009  0.9967  0.9969  0.9878  0.9881
+  0.2984   1095   0.971    165   0.957   1260   0.969  1.013  0.9956  0.9978  0.9715  0.9912
+  0.3519   1222   0.974    158   0.944   1380   0.970  1.019  0.9964  0.9981  0.9825  0.9925
+  0.4055   1319   0.970    156   0.954   1475   0.968  1.022  0.9883  0.9980  0.9463  0.9919
+  0.4590   1386   0.975    152   0.961   1538   0.974  1.020  0.9972  0.9982  0.9860  0.9921
+  0.5125   1463   0.977    153   0.959   1616   0.975  1.016  0.9953  0.9982  0.9767  0.9923
+  0.5660   1544   0.977    152   0.962   1696   0.976  1.008  0.9948  0.9983  0.9796  0.9924
+  0.6196   1583   0.973    146   0.968   1729   0.972  1.003  0.9956  0.9983  0.9803  0.9926
+  0.6731   1651   0.971    145   0.950   1796   0.969  1.000  0.9952  0.9982  0.9792  0.9919
+  0.7266   1734   0.970    139   0.940   1873   0.968  0.988  0.9928  0.9980  0.9703  0.9902
+  0.7802   1754   0.962    141   0.942   1895   0.960  0.974  0.9939  0.9963  0.9694  0.9814
+  0.8337   1734   0.934    125   0.922   1859   0.933  0.948  0.9882  0.9900  0.9344  0.9465
+  0.8872   1737   0.898    131   0.840   1868   0.894  0.923  0.9738  0.9854  0.8030  0.9213
+  0.9407   1700   0.869    121   0.753   1821   0.861  0.908  0.9662  0.9769  0.7965  0.8717
+  0.9943   1733   0.854    129   0.852   1862   0.854  0.892  0.9644  0.9704  0.7555  0.8294
+  1.0478   1394   0.809    101   0.714   1495   0.802  0.855  0.9496  0.9622  0.6689  0.7868
+ $$
+Resolution limits                    =     15.830     0.965
+Number of used reflections           =      29398
+Percentage observed                  =    89.4535
+Percentage of free reflections       =     5.1708
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9912
+AverageFree Fourier shell correlation=     0.9868
+Overall weighted R factor            =     0.0703
+Free weighted R factor               =     0.0955
+Overall weighted R2 factor           =     0.0932
+Free weighted R2 factor              =     0.1166
+Average correlation coefficient      =     0.9537
+Overall correlation coefficient      =     0.9888
+Free correlation coefficient         =     0.9845
+DPI based on free R factor           =     0.1025
+Overall figure of merit              =     0.9369
+ML based su of positional parameters =     0.0347
+ML based su of thermal parameters    =     0.6389
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    1.20866162E-08   1.02141907E-03   2.62950671E-05
+   1075627.50       0.00000000       1.00000000       1.00000000     T
+ fvalues    81365.7891       29090.0371       1075627.50       1.00000003E+32
+
+
+     CGMAT cycle number =        2
+
+ Weight matrix    2.00000000    
+ Actual weight    12.3994951      is applied to the X-ray term
+
+
+ function value    1032703.56    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0004
+Partial structure    1: scale =     0.9548, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9400
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    3.73743703E-08   9.16455989E-04   2.51611291E-05
+   1032703.56       1075627.50       1.00000000       1.00000000     F
+ fvalues    80940.7188       29079.5020       1032703.56       1075627.50    
+
+
+     CGMAT cycle number =        3
+
+ Weight matrix    2.00000000    
+ Actual weight    12.4022760      is applied to the X-ray term
+
+
+ function value    1032965.19    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0006
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    3.75602340E-08   9.29467846E-04   2.46483578E-05
+   1032965.19       1032703.56       1.00000000       1.00000000     F
+ fvalues    80944.5000       29069.1484       1032965.19       1032703.56    
+
+
+     CGMAT cycle number =        4
+
+ Weight matrix    2.00000000    
+ Actual weight    12.4056931      is applied to the X-ray term
+
+
+ function value    1033242.19    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0000
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    4.34271037E-08   8.55881255E-04   2.46686777E-05
+   1033242.19       1032965.19       1.00000000       1.00000000     F
+ fvalues    80945.3359       29059.2031       1033242.19       1032965.19    
+
+
+     CGMAT cycle number =        5
+
+ Weight matrix    2.00000000    
+ Actual weight    12.4020987      is applied to the X-ray term
+
+
+ function value    1032938.19    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0007
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    4.85977125E-08   1.49087317E-03   2.41064481E-05
+   1032938.19       1033242.19       1.00000000       1.00000000     F
+ fvalues    80945.0625       29049.5820       1032938.19       1033242.19    
+
+
+     CGMAT cycle number =        6
+
+ Weight matrix    1.99999988    
+ Actual weight    12.4036303      is applied to the X-ray term
+
+
+ function value    1033059.62    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0003
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    5.18327248E-08   8.52609170E-04   2.45517276E-05
+   1033059.62       1032938.19       1.00000000       1.00000000     F
+ fvalues    80945.5938       29040.4277       1033059.62       1032938.19    
+
+
+     CGMAT cycle number =        7
+
+ Weight matrix    2.00000000    
+ Actual weight    12.4012585      is applied to the X-ray term
+
+
+ function value    1032851.12    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0008
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    5.07129805E-08   9.10286151E-04   2.42340921E-05
+   1032851.12       1033059.62       1.00000000       1.00000000     F
+ fvalues    80944.9922       29031.4023       1032851.12       1033059.62    
+
+
+     CGMAT cycle number =        8
+
+ Weight matrix    2.00000000    
+ Actual weight    12.3998404      is applied to the X-ray term
+
+
+ function value    1032726.06    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0010
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    5.46985426E-08   1.50080293E-03   2.38410339E-05
+   1032726.06       1032851.12       1.00000000       1.00000000     F
+ fvalues    80944.8594       29022.7637       1032726.06       1032851.12    
+
+
+     CGMAT cycle number =        9
+
+ Weight matrix    2.00000000    
+ Actual weight    12.4012766      is applied to the X-ray term
+
+
+ function value    1032842.06    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0009
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0856
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    6.08653963E-08   8.54326354E-04   2.38381490E-05
+   1032842.06       1032726.06       1.00000000       1.00000000     F
+ fvalues    80945.5156       29014.3008       1032842.06       1032726.06    
+
+
+     CGMAT cycle number =       10
+
+ Weight matrix    2.00000000    
+ Actual weight    12.4057951      is applied to the X-ray term
+
+
+ function value    1033210.31    
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0000
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall R factor                     =     0.0857
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Average correlation coefficient      =     0.9537
+Overall figure of merit              =     0.9399
+-----------------------------------------------------------------------------
+  Convergence reached with no gamma cycles 
+  Convergence reached with no gamma cycles 
+ average, maximum and rms of positional shifts    6.73375311E-08   9.72443202E-04   2.39248966E-05
+   1033210.31       1032842.06       1.00000000       1.00000000     F
+ fvalues    80946.3906       29005.9707       1033210.31       1032842.06    
+
+ LABOUT FreeR_flag=FreeR_flag FP=FP SIGFP=SIGFP FC=FC PHIC=PHIC FC_ALL=FC_ALL PHIC_ALL=PHIC_ALL FWT=FWT PHWT=PHWT DELFWT=DELFWT PHDELWT=PHDELWT FOM=FOM FC_ALL_LS=FC_ALL_LS PHIC_ALL_LS=PHIC_ALL_LS
+           0           1           1   4.13210206E-02   6.30712658E-02   1.03671944    
+           0           2           0   4.91400473E-02   6.30712658E-02   1.03671944    
+           0           2           1   5.93168177E-02   6.30712658E-02   1.03671944    
+           1           0           1   3.97289805E-02   6.30712658E-02   1.03671944    
+           1           1           0   3.28380466E-02   6.30712658E-02   1.03671944    
+           1           1           1   4.67127152E-02   6.30712658E-02   1.03671944    
+           1           2           0   5.37530966E-02   6.30712658E-02   1.03671944    
+           2           0           0   4.35729846E-02   6.30712658E-02   1.03671944    
+           2           0           1   5.47936596E-02   6.30712658E-02   1.03671944    
+           2           1           0   5.00229038E-02   6.30712658E-02   1.03671944    
+           2           1           1   6.00502416E-02   6.30712658E-02   1.03671944    
+
+ WRITTEN OUTPUT MTZ FILE 
+ Logical Name: HKLOUT   Filename: ./refmacout.mtz 
+
+
+
+
+-------------------------------------------------------------------------------
+             Restraint type              N restraints   Rms Delta   Av(Sigma)
+Bond distances: refined atoms                 24912     0.005     0.012
+Bond distances: others                        21264     0.000     0.016
+Bond angles  : refined atoms                  33696     1.453     1.842
+Bond angles  : others                         49296     0.545     1.787
+Torsion angles, period  1. refined             3024     8.232     5.000
+Torsion angles, period  2. refined              144     8.120     5.000
+Torsion angles, period  3. refined             3792    14.814    10.000
+Torsion angles, period  6. refined             1248    15.879    10.000
+Chiral centres: refined atoms                  3216     0.077     0.200
+Planar groups: refined atoms                  30240     0.007     0.020
+Planar groups: others                          6144     0.000     0.020
+M. chain bond B values: refined atoms         12240     0.150     0.431
+M. chain bond B values: others                12240     0.150     0.431
+M. chain angle B values: refined atoms        15216     0.261     0.777
+M. chain angle B values: others               15217     0.261     0.777
+S. chain bond B values: refined atoms         12672     0.116     0.440
+S. chain bond B values: others                12673     0.116     0.440
+S. chain angle B values: refined atoms        18480     0.197     0.808
+S. chain angle B values: others               18481     0.197     0.808
+Long range B values: refined atoms            12768     0.326     3.442
+Long range B values: others                   12769     0.326     3.443
+-------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+Overall scale should be multiplied by       1.0000
+Overall               : scale =     1.0824, B  =   -0.0002
+Partial structure    1: scale =     0.9549, B  =    0.0000
+Overall anisotropic scale factors
+   B11 =   0.11 B22 =  -0.34 B33 =   0.23 B12 =  -0.00 B13 =  -0.00 B23 =   0.00
+-----------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------
+
+    ****                Things for loggraph, R factor and others                ****
+
+
+$TABLE: Cycle   11. Rfactor analysis, F distribution v resln  :
+$GRAPHS:Cycle   11. <Rfactor> v. resln :N:1,6,7,11,12:
+:Cycle   11. <Fobs> and <Fc> v. resln :N:1,4,5,9,10:
+:Cycle   11. % observed v. resln :N:1,3:
+$$
+M(4SSQ/LL) NR_used %_obs M(Fo_used) M(Fc_used) Rf_used WR_used
+NR_free M(Fo_free) M(Fc_free) Rf_free   WR_free $$
+$$
+ 0.031     405  86.30   154.3   169.4  0.16  0.18      17   159.7   180.8  0.19  0.20
+ 0.084     684  93.90   171.2   176.0  0.10  0.12      39   143.3   153.7  0.14  0.15
+ 0.138     922  98.67   123.1   125.2  0.09  0.11      46   138.9   137.4  0.08  0.11
+ 0.191    1032  98.37   102.5   102.3  0.08  0.09      57   102.8    99.7  0.10  0.13
+ 0.245    1192  98.59    84.3    82.9  0.07  0.07      66    94.7    93.4  0.08  0.10
+ 0.298    1260  97.30    66.6    65.4  0.06  0.07      75    70.0    68.3  0.08  0.08
+ 0.352    1380  96.33    54.0    52.5  0.06  0.06      64    54.4    52.1  0.08  0.08
+ 0.405    1475  96.88    47.3    46.0  0.06  0.06      76    47.2    45.8  0.10  0.10
+ 0.459    1538  96.63    41.2    40.1  0.06  0.05      96    41.8    40.9  0.07  0.06
+ 0.513    1616  95.34    36.0    35.1  0.05  0.05      84    34.8    33.6  0.09  0.08
+ 0.566    1696  94.68    31.6    31.1  0.05  0.04      84    27.3    26.7  0.09  0.08
+ 0.620    1729  94.12    29.5    29.1  0.05  0.04     112    29.8    29.4  0.08  0.08
+ 0.673    1796  94.21    27.5    27.2  0.05  0.04     106    26.6    26.5  0.09  0.08
+ 0.727    1873  93.28    26.3    26.3  0.05  0.04      99    25.3    24.9  0.10  0.07
+ 0.780    1895  91.66    23.9    24.1  0.07  0.05      95    25.3    25.9  0.11  0.08
+ 0.834    1859  87.09    21.6    21.8  0.12  0.09     104    23.6    24.2  0.14  0.11
+ 0.887    1868  84.19    18.6    18.9  0.15  0.11      97    18.7    19.3  0.21  0.15
+ 0.941    1821  80.46    16.5    16.7  0.19  0.13      94    16.1    16.1  0.22  0.16
+ 0.994    1862  79.72    15.0    15.1  0.20  0.16      99    15.4    15.2  0.22  0.18
+ 1.048    1495  63.32    13.9    14.0  0.24  0.19      93    13.7    13.9  0.27  0.23
+$$
+
+    ****                      Fom and SigmaA vs resolution                      ****
+
+ $TABLE: Cycle   11. FSC and  Fom(<cos(DelPhi)>-acentric, centric, overall v resln:
+ $GRAPHS:Cycle   11. M(Fom) v. resln :N:1,3,5,7,8,9,10,11,12:
+ $$
+ <4SSQ/LL> NREFa  FOMa  NREFc FOMc NREFall FOMall  SigmaA_Fc1 FSCfree  FSCwork CorrFoFcFree CorrFoFcWork$$
+ $$
+  0.0308    264   0.952    141   0.875    405   0.925  0.935  0.9920  0.9904  0.9846  0.9604
+  0.0843    531   0.957    153   0.899    684   0.944  0.957  0.9904  0.9933  0.9723  0.9747
+  0.1378    749   0.966    173   0.895    922   0.952  0.980  0.9955  0.9933  0.9790  0.9739
+  0.1913    874   0.968    158   0.922   1032   0.961  0.996  0.9949  0.9950  0.9797  0.9795
+  0.2449   1025   0.973    167   0.941   1192   0.968  1.009  0.9967  0.9969  0.9878  0.9881
+  0.2984   1095   0.973    165   0.959   1260   0.971  1.013  0.9956  0.9978  0.9715  0.9912
+  0.3519   1222   0.975    158   0.946   1380   0.972  1.019  0.9964  0.9981  0.9825  0.9924
+  0.4055   1319   0.972    156   0.956   1475   0.970  1.022  0.9883  0.9980  0.9463  0.9919
+  0.4590   1386   0.976    152   0.963   1538   0.975  1.020  0.9972  0.9983  0.9860  0.9920
+  0.5125   1463   0.977    153   0.959   1616   0.975  1.016  0.9953  0.9982  0.9767  0.9923
+  0.5660   1544   0.978    152   0.963   1696   0.976  1.008  0.9948  0.9983  0.9796  0.9924
+  0.6196   1583   0.973    146   0.968   1729   0.973  1.003  0.9956  0.9983  0.9804  0.9926
+  0.6731   1651   0.971    145   0.950   1796   0.969  1.000  0.9952  0.9982  0.9792  0.9919
+  0.7266   1734   0.970    139   0.941   1873   0.968  0.988  0.9928  0.9980  0.9703  0.9903
+  0.7802   1754   0.963    141   0.943   1895   0.961  0.974  0.9938  0.9963  0.9694  0.9814
+  0.8337   1734   0.938    125   0.927   1859   0.937  0.950  0.9882  0.9900  0.9343  0.9465
+  0.8872   1737   0.909    131   0.853   1868   0.905  0.926  0.9740  0.9856  0.8029  0.9214
+  0.9407   1700   0.873    121   0.759   1821   0.865  0.908  0.9663  0.9770  0.7965  0.8717
+  0.9943   1733   0.854    129   0.853   1862   0.854  0.892  0.9644  0.9704  0.7556  0.8294
+  1.0478   1394   0.813    101   0.718   1495   0.806  0.855  0.9497  0.9623  0.6690  0.7868
+ $$
+Resolution limits                    =     15.830     0.965
+Number of used reflections           =      29398
+Percentage observed                  =    89.4535
+Percentage of free reflections       =     5.1708
+Overall R factor                     =     0.0857
+Free R factor                        =     0.1102
+Average Fourier shell correlation    =     0.9913
+AverageFree Fourier shell correlation=     0.9868
+Overall weighted R factor            =     0.0703
+Free weighted R factor               =     0.0955
+Overall weighted R2 factor           =     0.0932
+Free weighted R2 factor              =     0.1166
+Average correlation coefficient      =     0.9537
+Overall correlation coefficient      =     0.9888
+Free correlation coefficient         =     0.9845
+DPI based on free R factor           =     0.1025
+Overall figure of merit              =     0.9399
+ML based su of positional parameters =     0.0341
+ML based su of thermal parameters    =     0.6274
+-----------------------------------------------------------------------------
+  Time in seconds: CPU =       451.79
+             Elapsed =         512.00
+
+    ****           Things for loggraph, R factor and others vs cycle            ****
+
+
+$TABLE: Rfactor analysis, stats vs cycle  :
+$GRAPHS:<Rfactor> vs cycle :N:1,2,3:
+:FOM vs cycle :N:1,4:
+:-LL vs cycle :N:1,5:
+:-LLfree vs cycle :N:1,6:
+:Geometry vs cycle:N:1,7,8,9,10,11:
+$$
+    Ncyc    Rfact    Rfree     FOM      -LL     -LLfree  rmsBOND  zBOND rmsANGL  zANGL rmsCHIRAL $$
+$$
+       0   0.0856   0.1102   0.937       81366.    4724.4   0.0047  0.401   1.454  0.758   0.077
+       1   0.0856   0.1102   0.940       80941.    4715.6   0.0047  0.401   1.454  0.758   0.077
+       2   0.0856   0.1102   0.940       80944.    4715.6   0.0047  0.401   1.454  0.758   0.077
+       3   0.0856   0.1102   0.940       80945.    4715.6   0.0047  0.401   1.454  0.758   0.077
+       4   0.0856   0.1102   0.940       80945.    4715.7   0.0047  0.400   1.454  0.758   0.077
+       5   0.0856   0.1102   0.940       80946.    4715.7   0.0047  0.400   1.454  0.757   0.077
+       6   0.0856   0.1102   0.940       80945.    4715.7   0.0047  0.400   1.454  0.757   0.077
+       7   0.0856   0.1102   0.940       80945.    4715.7   0.0047  0.400   1.454  0.757   0.077
+       8   0.0856   0.1102   0.940       80946.    4715.7   0.0047  0.399   1.453  0.757   0.077
+       9   0.0857   0.1102   0.940       80946.    4715.7   0.0047  0.399   1.453  0.757   0.077
+      10   0.0857   0.1102   0.940       80946.    4715.7   0.0047  0.399   1.453  0.757   0.077
+ $$
+ $TEXT:Result: $$ Final results $$
+                      Initial    Final
+           R factor    0.0856   0.0857
+             R free    0.1102   0.1102
+     Rms BondLength    0.0047   0.0047
+      Rms BondAngle    1.4544   1.4532
+     Rms ChirVolume    0.0770   0.0770
+ $$
+ Harvest: NO PNAME_KEYWRD given - no deposit file created
+<B><FONT COLOR="#FF0000"><!--SUMMARY_BEGIN-->
+ Refmac:  End of Refmac_5.8.0404   
+Times: User:     493.8s System:   35.2s Elapsed:     8:49  
+</pre>
+</html>
+<!--SUMMARY_END--></FONT></B>
+48 8.57 11.02 0.940 80946. 4715.7 0.0047 0.399 1.453 0.757 0.077 1.07563e+06  
+48 1.0824, -0.0002 0.9549, 0.0000 
+moved 0.004 A  0 occ 0.03 B (waiting for 0.01 0 1 )   HH22jARG j 56   SG ZCYS Z 63   O xHOH z 207
+checking 0.004 0 0.03 > 0.01 0 1 (0) 

@@ -13,6 +13,7 @@ These files reproduce the divergence behaviour reported in the top-level
 | `refme_real.mtz` | Real observed structure factors: `FP`, `SIGFP`, `FreeR_flag`, `Fpart`, `PHIpart` |
 | `run_gt48.sh` | Refine `gt48.pdb` against `refme.mtz` (synthetic data) |
 | `run_vs_real.sh` | Refine `gt48.pdb` against `refme_real.mtz` (real data) |
+| `logs/` | Trimmed example Refmac logs and full per-job R-factor trajectories from runs of both binaries on both drivers |
 
 ## Running
 
