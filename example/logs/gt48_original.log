@@ -12,7 +12,7 @@ refmac executable: ../refmac5_orig
  ###############################################################
  ### CCP4 8.0.019: Refmac          version 5.8.0404 : 12/20/22##
  ###############################################################
- User: jamesh  Run date: 29/ 4/2026 Run time: 16:32:09 
+ User: user    Run date: 29/ 4/2026 Run time: 16:32:09 
 
 
  Please reference: Collaborative Computational Project, Number 4. 2011.
@@ -86,8 +86,8 @@ Space group from mtz: number -   19; name - P 21 21 21
 
     ****                           Makecif parameters                           ****
 
-Dictionary files for restraints : /programs/ccp4-8.0/lib/data/monomers/mon*cif
-Parameters for neW entry and VDW: /programs/ccp4-8.0/lib/data/monomers/ener_lib.cif
+Dictionary files for restraints : $CCP4/lib/data/monomers/mon*cif
+Parameters for neW entry and VDW: $CCP4/lib/data/monomers/ener_lib.cif
     Apart from amino acids and DNA/RNA all monomers will be checked to see if atom names and connectivity is correct
     Hydrogens in input coordinate file will be kept
     hydrogens will be written to the output file
@@ -437,7 +437,7 @@ Existing:   disulf  CYS   SG    v  v       26  CYS   SG    v  v       48   2.039
   Number of chiralities         :    3216
   Number of planar groups       :    8064
 
- Scattering factors file : /programs/ccp4-8.0/lib/data/atomsf.lib
+ Scattering factors file : $CCP4/lib/data/atomsf.lib
 
 
 _ccp4_form_factor.scat_method    'Sum of Gaussians'
@@ -983,7 +983,7 @@ checking 0.090934 0 0.94 > 0.01 0 1 (1)
  ###############################################################
  ### CCP4 8.0.019: Refmac          version 5.8.0404 : 12/20/22##
  ###############################################################
- User: jamesh  Run date: 29/ 4/2026 Run time: 16:37:21 
+ User: user    Run date: 29/ 4/2026 Run time: 16:37:21 
 
 
  Please reference: Collaborative Computational Project, Number 4. 2011.

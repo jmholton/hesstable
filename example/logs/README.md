@@ -16,7 +16,8 @@ modified Refmac5 binaries.
 Each `.log` file contains the first 1000 lines and last 1000 lines of the full
 Refmac stdout, with a marker noting how many lines were elided in between.  Full
 logs were 50k–400k lines (3–37 MB) and were trimmed to keep the repository
-small.
+small.  The user name in the Refmac banner and the CCP4 install directory
+(now shown as `$CCP4`) were rewritten; nothing else was changed.
 
 ## `Rplot.txt` columns
 
